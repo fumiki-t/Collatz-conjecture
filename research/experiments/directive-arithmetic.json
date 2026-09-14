@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "directive-arithmetic",
-  "status": "RUNNING",
+  "status": "ACCEPTED",
   "claim_ids": ["P287", "P288", "E67", "NG52", "H112", "H72"],
   "objective": "Audit nonstationary binary uniform hierarchy rational-source exclusion, especially finite flatness and composition order.",
   "exact_scope": {
@@ -24,5 +24,22 @@
   "artifacts":["artifacts/directive_arithmetic_evidence.json","artifacts/directive_arithmetic_regressions.json","artifacts/directive_arithmetic_verifier.json","artifacts/SHA256SUMS"],
   "stop_conditions":["Reject unaccounted composition order or flatness endpoint loss", "No promotion of a special hierarchical language to all Collatz words"],
   "interpretation_boundary":["The new A5/B5/C8 maps are not the older adversarial A/B blocks", "No density premise or external transcendence theorem; EXT08 stays OPEN", "Written universal derivation, not independent authorship or machine formalization"],
-  "proves_collatz": false
+  "proves_collatz": false,
+  "recorded_result": {
+    "commit": "4b64605c6bf5c20009187297f0c9479219d8c4f1",
+    "manifest_sha256": "d16adb7b6dbee431d47e4ee958eb4edb7340c40c73db6a2b814fece9cd45d05e",
+    "verifier_valid": true,
+    "verifier": "valid=true; 5 auxiliaries; 20 source bounds; 10 distinct family/length prefixes; 121 schedules; 2667 finite FE point evaluations; 1206 small-degree and 80 full-degree flatness cases; 7 delayed splits; 65 family words; 315 rational presentations; 7875 heights; 62112 distinct and 32388 equal pairs; generator_imported=false; proves_collatz=false",
+    "regeneration": "All three JSON artifacts reproduced byte-for-byte in an isolated temporary directory. Supplied mathematical payload matches exactly; only evidence format/status metadata changes. Standalone verifier passes under -I -S -O without site-packages.",
+    "focused_tests": "58 passed in 46.41s. Optimized unittest subset: 35 passed in 40.168s. Counts overlap and are not additive independent experiments.",
+    "clean_worktree_tests": "646 passed in 96.14s in a clean detached worktree at the recorded commit.",
+    "clean_worktree_test_command": "python -m pytest -q tests/test_directive_arithmetic.py tests/test_substitution_arithmetic.py tests/test_phase20_properties.py tests/test_phase21_properties.py tests/test_safe_root_frontier.py tests/test_safe_root_boundaries.py tests/test_synchronized_shadow.py tests/test_phase41_properties.py tests/test_phase42_properties.py tests/test_phase43_properties.py tests/test_phase43_verifier.py tests/test_critical_safe_mass.py tests/test_transient_sparsity.py tests/test_ext08_scope.py tests/test_research_health.py",
+    "strict_research_health": "Clean recorded-commit worktree: valid=true; strict=true; errors=[]; warnings=[]; 386 claims; latest_phase=44; 320 artifact entries.",
+    "other_checks": "183 tracked Markdown files pass local-link checks; generated index matches ledger; compileall and Git diff checks pass. All 317 prior artifact hashes unchanged. Existing scratch preserved. Worktree remained clean after tests.",
+    "audit_corrections": "Shifted Q_s and rank-zero recurrence explicitly reconstructed; negative/zero delta and signed rational equal-state controls preserved. NG52 is an all-k counterfamily to a directive-uniform finite-match constant, with seven finite checks, not a counterexample to P288 or the permanent-safe subclass. Initial pytest discovery adaptation errors were corrected without dropping arithmetic tests.",
+    "runtime": "Python 3.13.0; generator SymPy 1.14.0/mpmath 1.3.0; standalone verifier standard-library only.",
+    "full_repository_suite": "Not run. Selected dependency regressions are not a full historical mathematical re-audit.",
+    "independence_boundary": "Supplied code adapted with logically different reconstructions, not independent authorship. Verifier imports no generator or computer algebra. Universal proofs are written mathematics, not proof-assistant formalization.",
+    "scope": "P287/P288/E67/NG52. Binary uniform hierarchies with |D_k|/R_k tending to zero; bounded lengths are a corollary. No arbitrary orbit coverage, cycle exclusion or Collatz proof. Safe A5/B5/C8 overlaps the earlier repeat method. H112/H72/H89/H133 and EXT08 stay OPEN; P119 stays CONDITIONAL."
+  }
 }

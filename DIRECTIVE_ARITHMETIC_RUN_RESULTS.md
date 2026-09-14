@@ -83,8 +83,14 @@ no arithmetic result or old test was dropped. Tests explicitly reject
 bool/float constants, common y factors, mutated source digests, changed
 composition/certificate data, oversized levels and flatness-premise failures.
 
-The final tested commit, test counts, clean-worktree health and SHA-256
-manifest are recorded in the experiment's `recorded_result` after validation.
+Tested implementation commit: `4b64605c6bf5c20009187297f0c9479219d8c4f1`.
+Focused tests: **58 passed** (46.41s); optimized unittest subset: **35 passed**
+(40.168s). The selected dependency suite in a clean detached worktree:
+**646 passed** (96.14s). These overlapping counts are not additive.
+Strict research health passed with no errors or warnings: 386 claims,
+320 artifacts; all 183 tracked Markdown documents passed link checks.
+The exact selected-suite command and further details are in the experiment's
+`recorded_result`. The worktree remained clean after validation.
 The 320-entry `artifacts/SHA256SUMS` manifest has SHA-256
 `d16adb7b6dbee431d47e4ee958eb4edb7340c40c73db6a2b814fece9cd45d05e`.
 All three new artifacts are byte-identical on isolated regeneration;
