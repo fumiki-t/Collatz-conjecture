@@ -1,0 +1,23 @@
+{
+  "EXT08_used": false,
+  "auxiliary_count": 5,
+  "composition_schedules": 121,
+  "distinct_finite_prefixes": 10,
+  "family_words": 65,
+  "flatness_cases": 1206,
+  "full_degree_flatness_cases": 80,
+  "functional_identity_checks": 2667,
+  "general_orbit_coverage_proved": false,
+  "generator_imported": false,
+  "infinite_proof_formalized": false,
+  "periodic_boundary_checks": 4,
+  "proves_collatz": false,
+  "rational_distinct_pairs": 62112,
+  "rational_equal_pairs": 32388,
+  "rational_height_checks": 7875,
+  "rational_source_presentations": 315,
+  "scope": "FINITE_ARITHMETIC_ONLY",
+  "source_exclusion_queries": 20,
+  "uniform_delay_cases": 7,
+  "valid": true
+}

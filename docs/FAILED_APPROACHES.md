@@ -1,5 +1,27 @@
 # Failed and deprioritized approaches
 
+## Directive arithmetic: unsupported generalizations
+
+NG52 strengthens one proposed open boundary: a common finite-match bound
+over all bounded-length directives is false. For any k, prepend k copies
+of sigma=(010,101) to the A5 nonperiodic fixed tail. The resulting hierarchy
+has r<=5 and mixing but agrees with source 1 for exactly 3^k bits, then
+splits; its two residues are 1 and 1+2^(3^k). Thus every proposed common
+constant fails. This does not refute individual irrationality or P286's
+word-dependent bound, and makes no claim for the permanent-safe subclass.
+The seven finite checks k=0..6 corroborate an explicit all-k proof.
+
+P287/P288 require an actual two-image hierarchy, not forward block
+concatenation or mere finite description. Pairing arbitrary bits can need
+four images; no theorem reduces every ordinary orbit to two at all depths.
+The first nonzero Q coefficient may be shifted: dividing by Q_0 would fail
+on Q=x^10. Periodic rational controls have identically zero residuals, so
+nonzero formal construction alone cannot justify specialization. The
+surviving flatness lemma uses Q_s, a finite recurrence window, and distinct
+states of a hypothetical nonperiodic rational source. The large-alphabet,
+nonuniform, and nonmixing unbounded-length extensions remain OPEN, not
+refuted by these local controls. See the [audit](../research/audits/directive-arithmetic/REPORT.md).
+
 ## Substitution-arithmetic scope traps (P285/P286/E66)
 
 The tempting extensions “distinct images imply aperiodicity”, “a nonzero

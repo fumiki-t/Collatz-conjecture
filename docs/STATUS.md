@@ -7,7 +7,7 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-09-13
+**Last updated:** 2026-09-14
 
 **Problem status:** `OPEN` — the Collatz conjecture is neither proved nor
 disproved by this repository.
@@ -15,7 +15,18 @@ disproved by this repository.
 For the self-contained research map, conventions, dependency branches, and
 proof obligations, read [`RESEARCH_SYNTHESIS.md`](RESEARCH_SYNTHESIS.md).
 
-Latest supplement: [substitution arithmetic](../SUBSTITUTION_ARITHMETIC_RUN_RESULTS.md).
+Latest supplement: [directive arithmetic](../DIRECTIVE_ARITHMETIC_RUN_RESULTS.md).
+P287 proves the finite flatness/ rational repeat separation needed for P288's
+nonstationary binary uniform hierarchy exclusion. Bounded image lengths
+imply the required mixing; general unbounded lengths require the explicit
+ratio condition. E67 checks 20 source bounds and shifted-leading-coefficient
+controls. The safe A5/B5/C8 class also has an earlier repeat-method proof.
+No general orbit coverage or directive-uniform prefix bound follows; the
+source/carry/lift bridge and positive-cycle branch remain open. NG52 proves
+that a common finite-match bound over all bounded-length directives is
+false: distinct irrational hierarchies can match source 1 for 3^k bits.
+
+Previous supplement: [substitution arithmetic](../SUBSTITUTION_ARITHMETIC_RUN_RESULTS.md).
 P285 excludes rational 2-adic sources of non-ultimately-periodic binary
 uniform fixed words (r>=2); P286 gives word-dependent exponential canonical
 residue growth. E66 reconstructs 32 source bounds and 21,168 functional

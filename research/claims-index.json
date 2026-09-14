@@ -1,5 +1,5 @@
 {
-  "claim_count": 382,
+  "claim_count": 386,
   "claims": [
     {
       "claim": "For a fixed parity word of length `k`, the shortcut iterate has exact affine form `(3^q n+B)/2^k`; on its residue cylinder it is `y+3^q t`.",
@@ -5604,9 +5604,65 @@
       "last_audited": "2026-09-13",
       "notes": "Supplied code adapted, not independently authored. No generator import; verifier standard-library only. Finite scope does not prove P285/P286 by extrapolation. proves_collatz=false.",
       "status": "VERIFIED_FINITE"
+    },
+    {
+      "claim": "For b!=0 rational, degree-at-most-ten P,Q with Q!=0 and weighted binary residual O(x^4096) force equal factors at 11<=i<j<=1035 of length n=4096-s-j>=3051, n-j>=2016, where s is the first nonzero Q degree. A nonperiodic rational shortcut source a/b with fixed odd b>=1 obeys 2^n<=abs(A_j-A_i)<=2(abs(a)+b)(3/2)^h(j) for every repeated n-factor.",
+      "collatz_implication": "Bounds specialized residual flatness under a hypothetical rational source without stationarity.",
+      "dependencies": "Direct normalized ten-bit state argument, including s=10/rank zero; common-denominator extension of P125/P126 separation. Nonperiodicity is needed only for distinct rational states, not the finite flatness lemma.",
+      "dependency_ids": [
+        "P125",
+        "P126"
+      ],
+      "evidence": "[`../research/audits/directive-arithmetic/REPORT.md`](../research/audits/directive-arithmetic/REPORT.md), Sections 2--3; E67 finite checks.",
+      "first_introduced": "Directive-arithmetic supplement",
+      "id": "P287",
+      "last_audited": "2026-09-14",
+      "notes": "4096 coefficients are not an infinite recurrence; bounds are not claimed sharp. Signed sources and equal-state periodic controls retained. Written derivation, not proof-assistant formalization.",
+      "status": "VERIFIED_THEOREM"
+    },
+    {
+      "claim": "Every non-ultimately-periodic binary hierarchy w_k=sigma_k(w_(k+1)), with equal image lengths r_k>=2 and abs(D_k)/R_k tending to zero, has irrational inverse shortcut-parity source. Bounded r_k implies the ratio condition. Every shift/finite prefix of a shift is also excluded. The arbitrary A5/B5/C8 directive class in the report is nonperiodic and permanently coefficient-safe, hence excluded.",
+      "collatz_implication": "Extends stationary rational-source exclusion to a nonstationary two-image hierarchical class.",
+      "dependencies": "P287; exact stagewise functional equation and tower/population identities, rederived from the local P285 audit. No external theorem or density premise.",
+      "dependency_ids": [
+        "P285",
+        "P287"
+      ],
+      "evidence": "[`../research/audits/directive-arithmetic/REPORT.md`](../research/audits/directive-arithmetic/REPORT.md), Sections 4--7; E67.",
+      "first_introduced": "Directive-arithmetic supplement",
+      "id": "P288",
+      "last_audited": "2026-09-14",
+      "notes": "No arbitrary-orbit coverage, larger-alphabet/nonuniform extension, or directive-uniform finite-match constant. Safe A5/B5/C8 also follows from the simpler low-density repeat bound; no novelty claim. EXT08 unused.",
+      "status": "VERIFIED_THEOREM"
+    },
+    {
+      "claim": "Checks 5 auxiliaries, 20 source-range queries, 10 distinct family/length prefixes, 121 composition schedules and 2667 rational-point FE evaluations; 1206 supplied small-degree flatness cases, 80 full-degree shifted-Q cases, 7 NG52 delayed splits, 65 family words, 315 rational presentations with 7875 heights, 62112 distinct pairs and 32388 equal pairs.",
+      "collatz_implication": "Verifies exact finite certificates and boundary arithmetic, not the universal theorem by extrapolation.",
+      "dependencies": "Declared finite domains and source bounds 2^8,2^32,2^128,2^512; mixed-radix/carry/direct composition reconstruction independent of nullspace/expansion/count recurrence generator.",
+      "dependency_ids": [],
+      "evidence": "[`../DIRECTIVE_ARITHMETIC_RUN_RESULTS.md`](../DIRECTIVE_ARITHMETIC_RUN_RESULTS.md); `verifier/verify_directive_arithmetic.py`; tests and SHA-256 manifest.",
+      "first_introduced": "Directive-arithmetic supplement",
+      "id": "E67",
+      "last_audited": "2026-09-14",
+      "notes": "Same supplied authorship adapted; verifier imports no generator/computer algebra. The 2^21 auxiliary catalog was not enumerated; original unbundled repeat-survivor search is unaccepted. proves_collatz=false.",
+      "status": "VERIFIED_FINITE"
+    },
+    {
+      "claim": "One finite constant C bounds every positive-source prefix match by N<=C(1+log2(S+1)) uniformly over all nonperiodic binary uniform hierarchies with r_k<=5.",
+      "collatz_implication": "Prevents an invalid uniform finite stopping bound from being inferred from P288's all-directive irrationality.",
+      "dependencies": "Common constants across directives; contrast P286's word-dependent constants.",
+      "dependency_ids": [
+        "P286"
+      ],
+      "evidence": "[`../research/audits/directive-arithmetic/REPORT.md`](../research/audits/directive-arithmetic/REPORT.md), Section 8; E67 checks k=0..6.",
+      "first_introduced": "Directive-arithmetic supplement",
+      "id": "NG52",
+      "last_audited": "2026-09-14",
+      "notes": "Put k copies of (010,101) before the A5 fixed tail. The resulting aperiodic hierarchy matches source 1 for exactly 3^k bits; residues are 1 then 1+2^(3^k). These words are not permanent-safe for k>=1; no no-go for that narrower subclass is claimed.",
+      "status": "REFUTED"
     }
   ],
   "generated_from": "docs/CLAIMS_LEDGER.md",
   "schema_version": 1,
-  "source_sha256": "de3ba30e7762dda3e81151b30c7f109ddc64024513371b655f77da41e316d4c4"
+  "source_sha256": "83e6d31f47e1d2369e78ad37945d8cb00ed18bb25d5604c267ecab5c5b48c025"
 }

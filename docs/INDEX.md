@@ -15,6 +15,14 @@ This is the canonical map of the research archive. Start with
 ## Canonical layer
 
 Latest unnumbered mathematical supplement:
+[directive-arithmetic results](../DIRECTIVE_ARITHMETIC_RUN_RESULTS.md),
+[proof audit](../research/audits/directive-arithmetic/REPORT.md),
+[proposal](../research/audits/directive-arithmetic/PROPOSAL.md),
+[experiment](../research/experiments/directive-arithmetic.json).
+P287/P288/E67 concern nonstationary binary uniform hierarchies, not arbitrary
+orbits; NG52 refutes a directive-uniform finite-match bound.
+
+Previous supplement:
 [substitution-arithmetic results](../SUBSTITUTION_ARITHMETIC_RUN_RESULTS.md),
 [proof audit](../research/audits/substitution-arithmetic/REPORT.md),
 [proposal](../research/audits/substitution-arithmetic/PROPOSAL.md),

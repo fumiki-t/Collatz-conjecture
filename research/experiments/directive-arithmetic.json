@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "directive-arithmetic",
+  "status": "RUNNING",
+  "claim_ids": ["P287", "P288", "E67", "NG52", "H112", "H72"],
+  "objective": "Audit nonstationary binary uniform hierarchy rational-source exclusion, especially finite flatness and composition order.",
+  "exact_scope": {
+    "quantifiers": ["Binary hierarchical words w_k=sigma_k(w_{k+1}) with r_k>=2 and |D_k|/R_k tending to zero", "Five concrete schedules and four source bounds; all three-rule schedules through four levels"],
+    "bounds": {"auxiliary_degree":10,"flatness_coefficients":4096,"source_bound_powers":[8,32,128,512],"composition_depth":4,"rational_source_numerator_bound":31,"rational_source_denominator_bound":9,"rational_source_steps":24,"uniform_delay_max_k":6},
+    "completeness": "Finite evidence is not the universal proof. No arbitrary orbit coverage or uniform directive-wide finite-match bound."
+  },
+  "arithmetic":{"proof_decisions":"exact","floating_point_role":"None in acceptance."},
+  "commands": {
+    "generator":[".venv/bin/python -m src.directive_arithmetic_search --artifact-dir artifacts"],
+    "verifier":[".venv/bin/python verifier/verify_directive_arithmetic.py --artifact-dir artifacts --output artifacts/directive_arithmetic_verifier.json"],
+    "tests":[".venv/bin/python -m pytest -q tests/test_directive_arithmetic.py", ".venv/bin/python scripts/research_health.py --strict"]
+  },
+  "independence": {
+    "verifier_reconstructs":["Sparse polynomial arithmetic versus fraction-free nullspace", "Mixed-radix digits and carry lifting versus expansion/affine inverse", "Direct composite images versus population recurrence", "Shifted-Q normalized state flatness and signed rational repeat separation"],
+    "forbidden_imports":["src", "sympy", "directive_arithmetic_search"],
+    "tamper_tests":["tests/test_directive_arithmetic.py"]
+  },
+  "adversarial_families":["2^m-1","8^m-5","(110|111)^*","A=11101","B=1100","A^rB^s","negative/zero delta","periodic rational sources","shifted leading Q","late split","NG45","NG46","NG51","NG52"],
+  "artifacts":["artifacts/directive_arithmetic_evidence.json","artifacts/directive_arithmetic_regressions.json","artifacts/directive_arithmetic_verifier.json","artifacts/SHA256SUMS"],
+  "stop_conditions":["Reject unaccounted composition order or flatness endpoint loss", "No promotion of a special hierarchical language to all Collatz words"],
+  "interpretation_boundary":["The new A5/B5/C8 maps are not the older adversarial A/B blocks", "No density premise or external transcendence theorem; EXT08 stays OPEN", "Written universal derivation, not independent authorship or machine formalization"],
+  "proves_collatz": false
+}

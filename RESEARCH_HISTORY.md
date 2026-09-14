@@ -1,5 +1,19 @@
 # Collatz conjecture research history
 
+## 2026-09-14 — nonstationary binary directive arithmetic
+
+P287/P288 audit the 2026-09-12 directive proposal against the now-accepted
+stationary supplement. A finite normalized-state flatness lemma controls
+the varying auxiliary residual, including leading Q at x^s with s>0.
+Exact composition/population and height bounds give rational-source
+exclusion when abs(D_k)/R_k tends to zero, automatically for bounded image
+lengths. E67 rebuilds 20 source queries, 121 schedules and 2667 FE point
+checks, with additional full-degree and signed rational controls. The safe
+A5/B5/C8 class also falls to the simpler repeat argument; general coverage
+and all global obligations stay OPEN. NG52 additionally refutes a uniform
+finite-match bound by the sigma^k(A5-tail) family matching source 1 for
+exactly 3^k bits. See the [run record](DIRECTIVE_ARITHMETIC_RUN_RESULTS.md).
+
 ## 2026-09-13 — binary uniform substitution arithmetic
 
 P285/P286 audit the 2026-09-12 proposal's rational-source exclusion and

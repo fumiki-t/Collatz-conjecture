@@ -11,6 +11,17 @@ The ranking is by closeness to a complete Collatz implication, not by ease of
 computation. Every proposal begins with a small exact falsification test and
 the mandatory adversarial families.
 
+[Directive arithmetic](../DIRECTIVE_ARITHMETIC_RUN_RESULTS.md): P287/P288
+remove stationarity in the binary uniform hierarchy under the explicit
+mixing condition (automatic for bounded lengths). The 4096-coefficient
+flatness obstruction is rational-source-dependent, not a claim that every
+formal residual has uniformly bounded order. Next force such a hierarchy
+or another arithmetic obstruction from ordinary source/carry/lifts. More
+directive tables, larger finite root sets or critical density alone do not
+prove the missing coverage. Preserve composition order and shifted Q.
+NG52 forbids uniform finite-match constants across all bounded-length
+directives; any effective bound needs further structure or directive data.
+
 [Substitution arithmetic](../SUBSTITUTION_ARITHMETIC_RUN_RESULTS.md): P285/P286
 give irrationality and exponential canonical residues for binary uniform
 aperiodic fixed words. Seek an ordinary-source/carry/lift bridge forcing a
