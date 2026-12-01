@@ -1,5 +1,23 @@
 # Collatz conjecture research history
 
+## 2026-12-02 — transport of the odd-step budget through a mixed prefix
+
+The [Japanese proof notebook](research/notes/ANCESTOR_BUDGET_TRANSPORT_JA.md)
+derives a criterion for an arbitrary fixed word using inverse slopes at one
+ordinary endpoint. A 765-source finite certificate at 1552 protects the
+first 18 prefixes of suitable lifts of 763 against smaller ancestors with
+Q≤q+a, at unrestricted path length. Constructed lifts have a finite minimum
+odd cost between a+13 and 6a+12 at step 18, exactly one at step 19, and
+can even be selected to reach a power of two there. Finite prefix protection
+can coexist with convergence. Fixed positive source, unbounded prefix length
+and escape from compatible ternary classes remain the open issues.
+
+The [bounded-odd minimum-source formula](research/notes/ANCESTOR_ENVELOPE_JA.md)
+computes the least ancestor at every positive endpoint. On Y=r+3^D k it is
+exactly affine once k≥1 and 2k≥D, uniformly in the least positive residue r.
+The small-k remainder has a finite algorithm. Fixed Y eventually lies in
+the k=0 regime as D increases.
+
 ## 2026-12-02 — bounded-width safe hierarchy notebook
 
 A [Japanese elementary derivation](research/notes/ODD_RUN_ANCESTORS_JA.md)

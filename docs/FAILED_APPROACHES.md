@@ -1,5 +1,15 @@
 # Failed and deprioritized approaches
 
+## Extrapolating bounded ancestor costs across an additional safe step
+
+In the [763 construction](../research/notes/ANCESTOR_BUDGET_TRANSPORT_JA.md)
+two successive above-source endpoints of the same safe prefix admit finite
+minimum odd costs differing by arbitrarily much. Even convergence to 1 is
+compatible with the obstruction. A fixed odd-count budget can miss every
+smaller source at the earlier endpoint and find a one-step peer immediately
+afterwards. Repeating this same anchor at higher ternary precision fails
+already modulo 3 since its exit 776 differs from 763 by 13.
+
 ## Three distinct aligned blocks need not supply descent at the observed endpoint
 
 In the [bounded-width notebook](../research/notes/SAFE_HIERARCHY_WIDTH_2026_12_02.md),

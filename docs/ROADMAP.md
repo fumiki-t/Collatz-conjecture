@@ -11,6 +11,12 @@ The ranking is by closeness to a complete Collatz implication, not by ease of
 computation. Every proposal begins with a small exact falsification test and
 the mandatory adversarial families.
 
+The [budget transport notebook](../research/notes/ANCESTOR_BUDGET_TRANSPORT_JA.md)
+requires consecutive high-precision anchors to agree modulo a shared power
+of three. A finite repertoire with precisions tending to infinity forces
+exact joins and eventual periodicity. Test growing anchor families against
+both this congruence and the original ordinary source order.
+
 The [bounded-width notebook](../research/notes/SAFE_HIERARCHY_WIDTH_2026_12_02.md)
 reduces each aligned obstruction to triples of ordinary-state residues.
 Test a delayed join using positive literal ancestors or a hypothesis on a

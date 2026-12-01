@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-02
 
+The latest [working derivation](../research/notes/ANCESTOR_BUDGET_TRANSPORT_JA.md)
+extends the odd-run investigation to arbitrary finite words. Mixed prefixes
+from lifts of 763 exhibit arbitrarily large finite drops in the minimum
+number of odd steps needed by a smaller ancestor. A subfamily reaches a
+power of two at step 19. The finite seed has an independent reverse replay.
+An accompanying [minimum-source formula](../research/notes/ANCESTOR_ENVELOPE_JA.md)
+gives an effective last change of slope for each fixed odd budget D and
+varying endpoint within one ternary residue class.
+
 Current exploratory work examines [finite separation at bounded directive
 width](../research/notes/SAFE_HIERARCHY_WIDTH_2026_12_02.md). Its ordinary
 residue witnesses provide a test case for the missing descent implication.

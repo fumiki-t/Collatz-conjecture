@@ -7,6 +7,20 @@ independently reproduced here.
 
 ## Foundational and structural
 
+### Bounded odd-budget ancestor search (2026-12-02)
+
+David Applegate and Jeffrey C. Lagarias, *Density Bounds for the 3x+1
+Problem I. Tree-Search Method*, Mathematics of Computation 64 (1995).
+Their pruned trees of bounded depth depend on ternary residue classes.
+[Publisher DOI](https://doi.org/10.1090/S0025-5718-1995-1270612-0).
+Kenneth M. Monks, *The sufficiency of arithmetic progressions for the
+3x+1 conjecture*, Proceedings of the American Mathematical Society (2006),
+studies orbit intersection through arithmetic progressions.
+[Publisher DOI](https://doi.org/10.1090/S0002-9939-06-08567-4).
+Both are context for the [mixed-prefix notebook](../research/notes/ANCESTOR_BUDGET_TRANSPORT_JA.md).
+Its odd-count transport, source comparison and convergent examples are
+derived there directly.
+
 ### Substitution arithmetic: Mahler-method context (checked 2026-09-13)
 
 M. Sharpe, *Rung One of the Word-Complexity Ladder: a Machine-Verified
