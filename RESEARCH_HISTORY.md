@@ -1,5 +1,26 @@
 # Collatz conjecture research history
 
+## 2026-12-02 — bounded-width safe hierarchy notebook
+
+A [Japanese elementary derivation](research/notes/ODD_RUN_ANCESTORS_JA.md)
+studies a related obstacle to smaller-source joins. After t initial odd
+steps from S, a smaller source requires at least t+v3(S)+1 odd steps to
+reach the endpoint. A forced inverse even step preserves the bound after
+one halving for t>=2. For S=64k+15, two halvings after four odd steps
+instead admit the one-step peer 54k+13 throughout a coefficient-safe
+prefix. The gap between these endpoints is unbounded in required odd
+count. This working derivation is pending independent review.
+
+An [exploratory derivation and replay](research/notes/SAFE_HIERARCHY_WIDTH_2026_12_02.md)
+turn membership in an aligned hierarchy into a path through strides having
+at most two ordinary-state residues. Combined with P288, the argument gives
+a computable finite separation length at fixed width and source height.
+Allowing width to grow with the observation recovers the full safe-prefix
+language. Source 27 gives a three-stride obstruction within 14 safe steps.
+Every positive source below 27 misses this entire witness window, even with
+unrestricted travel time. A 34-state closed set certifies that the first
+smaller-source join occurs at step 59. The note records the proof for review.
+
 ## 2026-09-14 — nonstationary binary directive arithmetic
 
 P287/P288 audit the 2026-09-12 directive proposal against the now-accepted

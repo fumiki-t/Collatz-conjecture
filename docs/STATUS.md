@@ -7,7 +7,16 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-09-14
+**Last updated:** 2026-12-02
+
+Current exploratory work examines [finite separation at bounded directive
+width](../research/notes/SAFE_HIERARCHY_WIDTH_2026_12_02.md). Its ordinary
+residue witnesses provide a test case for the missing descent implication.
+The note is pending mathematical review.
+
+A [Japanese elementary notebook](../research/notes/ODD_RUN_ANCESTORS_JA.md)
+derives a lower bound on odd steps needed by smaller sources at an all-odd
+peak and exhibits an explicit one-step join two halvings later.
 
 **Problem status:** `OPEN` — the Collatz conjecture is neither proved nor
 disproved by this repository.

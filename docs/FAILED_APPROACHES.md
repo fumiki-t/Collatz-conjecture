@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Three distinct aligned blocks need not supply descent at the observed endpoint
+
+In the [bounded-width notebook](../research/notes/SAFE_HIERARCHY_WIDTH_2026_12_02.md),
+27 has an aligned obstruction for every stage length from 2 to 4 by step
+14. The forward-closed set of every positive source below 27 misses even
+the first 59 states (times 0 through 58). The first join is at step 59.
+Any improvement rule using this cut needs additional hypotheses or later
+target states.
+
 ## Directive arithmetic: unsupported generalizations
 
 NG52 strengthens one proposed open boundary: a common finite-match bound

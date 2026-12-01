@@ -517,6 +517,11 @@ must not be confused with adversarial A=11101 and B=1100. No Collatz proof.
 
 ## Status-change procedure
 
+Working derivations awaiting independent audit (2026-12-02) are indexed
+in the [research history](../RESEARCH_HISTORY.md). They concern finite
+separation at bounded hierarchy width and the odd-count cost of an ancestor
+at a peak. H72 and H112 are OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

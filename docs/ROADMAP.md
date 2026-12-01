@@ -11,6 +11,12 @@ The ranking is by closeness to a complete Collatz implication, not by ease of
 computation. Every proposal begins with a small exact falsification test and
 the mandatory adversarial families.
 
+The [bounded-width notebook](../research/notes/SAFE_HIERARCHY_WIDTH_2026_12_02.md)
+reduces each aligned obstruction to triples of ordinary-state residues.
+Test a delayed join using positive literal ancestors or a hypothesis on a
+global minimizer. At source 27 the first join is 45 steps after the
+width-four cut. A descent rule confined to the cut window fails.
+
 [Directive arithmetic](../DIRECTIVE_ARITHMETIC_RUN_RESULTS.md): P287/P288
 remove stationarity in the binary uniform hierarchy under the explicit
 mixing condition (automatic for bounded lengths). The 4096-coefficient
