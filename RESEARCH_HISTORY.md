@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-02 — the first nonzero ternary digit
+
+The [digit-split notebook](research/notes/TERNARY_ESCAPE_SPLIT_JA.md)
+derives exact best-case escape budgets and first-budget residue coverage.
+Among endpoints 7 mod 9 only 205 mod 2187 admit a smaller positive source
+within seven odd steps; among 4 mod 9 every endpoint does within two.
+Independent forward replay checks the 39 low endpoints of the general
+budget derivation. This is not coverage of any prescribed orbit.
+
 ## 2026-12-02 — the first lift and the last return
 
 A [follow-up derivation](research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)

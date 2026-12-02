@@ -1,5 +1,12 @@
 # Failed and deprioritized approaches
 
+## Transferring the first escape budget to a sibling digit
+
+Already at the first ternary split, 4 mod 9 admits smaller sources at two
+odd steps and 7 mod 9 needs seven. Even then the latter class covers only
+one lift in 243. The [repair rule](../research/notes/TERNARY_ESCAPE_SPLIT_JA.md)
+bounds the cost of extending a prefix; it does not ensure source coverage.
+
 ## Long holes in an exact-odd search
 
 At target 1 the least inverse slope for exactly d odd steps exceeds 33

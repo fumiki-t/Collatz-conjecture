@@ -9,6 +9,11 @@
 
 **Last updated:** 2026-12-02
 
+The [ternary digit split](../research/notes/TERNARY_ESCAPE_SPLIT_JA.md)
+identifies which lifts attain a class's first escape budget. Coverage can
+drop from all targets to one in 243 between siblings. It supplies no hit
+on a prescribed nonperiodic trajectory; H112 and H72 remain OPEN.
+
 The [odd-budget follow-up](../research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)
 derives validity at the first positive lift via EXT05 and an exact escape
 threshold for the class 1 modulo 3^D. The threshold's excess tends to

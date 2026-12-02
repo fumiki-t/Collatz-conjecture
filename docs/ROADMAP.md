@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+For [first-budget residue classes](../research/notes/TERNARY_ESCAPE_SPLIT_JA.md)
+the next question is whether successive endpoints of one ordinary orbit
+can systematically avoid the required lift residues. More digit tables
+alone cannot turn existential coverage into a hit on that orbit.
+
 > 2026-09-10 [EXT08 scope audit](../EXT08_SCOPE_AUDIT_RESULTS.md): EXT08 is now `OPEN`,
 > not an accepted external premise and not a refuted theorem statement.
 > P119/P121/P123/P124/P128 retain their conditional historical routes;

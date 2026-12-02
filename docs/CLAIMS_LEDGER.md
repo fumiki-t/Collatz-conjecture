@@ -517,6 +517,10 @@ must not be confused with adversarial A=11101 and B=1100. No Collatz proof.
 
 ## Status-change procedure
 
+The [ternary escape split](../research/notes/TERNARY_ESCAPE_SPLIT_JA.md)
+is a follow-up working derivation, not an accepted H112 implication.
+No canonical claim ID or status changed.
+
 The [first-lift and last-return derivations](../research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)
 use EXT05 for the unrestricted exponent gap and P270 for the computability
 implication. They are indexed as research notes pending independent
