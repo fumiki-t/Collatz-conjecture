@@ -7,6 +7,21 @@ independently reproduced here.
 
 ## Foundational and structural
 
+The December [odd-budget notebook](../research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)
+uses Rozier–Terracol, Lemma B.1 (EXT05), for exponent differences above 18,
+and computes smaller exponents separately. Applegate and Lagarias,
+*Lower bounds for the total stopping time of 3x+1 iterates*, Mathematics of
+Computation 72 (2003), study the ones-ratio up to the first arrival at 1.
+Their bounds give context for the distinction between first hits and
+cycle-padded paths. [Author manuscript](https://arxiv.org/abs/math/0103054).
+
+Seymour Ginsburg and Edwin H. Spanier, *Semigroups, Presburger formulas,
+and languages*, Pacific Journal of Mathematics 16 (1966), Theorem 1.3,
+identify Presburger sets with semilinear sets. Section 6 of the same
+notebook combines their characterization with Monks's Theorem 1.1 to bound
+the scope of inductive nonreachability certificates.
+[Publisher text](https://msp.org/pjm/1966/16-2/pjm-v16-n2-p09-p.pdf).
+
 ### Bounded odd-budget ancestor search (2026-12-02)
 
 David Applegate and Jeffrey C. Lagarias, *Density Bounds for the 3x+1

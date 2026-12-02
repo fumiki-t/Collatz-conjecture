@@ -11,6 +11,13 @@ The ranking is by closeness to a complete Collatz implication, not by ease of
 computation. Every proposal begins with a small exact falsification test and
 the mandatory adversarial families.
 
+The [last-return notebook](../research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)
+distinguishes fixed-budget slope stabilization from a modulus for exact-odd
+inverse slopes as the budget grows. To go beyond the latter equivalence,
+seek an exclusion condition on an undecided source without waiting for its
+first hit. For H=33 the exact-odd slope misses the height window for 28
+consecutive budgets before returning.
+
 The [budget transport notebook](../research/notes/ANCESTOR_BUDGET_TRANSPORT_JA.md)
 requires consecutive high-precision anchors to agree modulo a shared power
 of three. A finite repertoire with precisions tending to infinity forces

@@ -9,6 +9,12 @@
 
 **Last updated:** 2026-12-02
 
+The [odd-budget follow-up](../research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)
+derives validity at the first positive lift via EXT05 and an exact escape
+threshold for the class 1 modulo 3^D. The threshold's excess tends to
+infinity. The notebook identifies the missing effective rate with a
+decision procedure for the basin of 1 using P270; its existence is open.
+
 The latest [working derivation](../research/notes/ANCESTOR_BUDGET_TRANSPORT_JA.md)
 extends the odd-run investigation to arbitrary finite words. Mixed prefixes
 from lifts of 763 exhibit arbitrarily large finite drops in the minimum

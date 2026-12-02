@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Long holes in an exact-odd search
+
+At target 1 the least inverse slope for exactly d odd steps exceeds 33
+through d=13 to 40, then returns below 33 at d=41. At target 46 the minimum
+source stays 46 until d=35, drops again at d=37, and stabilizes at 27.
+The all-future cutoffs use finite source exhaustion and cycle behavior.
+[Proof and replay](../research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md).
+
 ## Extrapolating bounded ancestor costs across an additional safe step
 
 In the [763 construction](../research/notes/ANCESTOR_BUDGET_TRANSPORT_JA.md)

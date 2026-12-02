@@ -517,6 +517,11 @@ must not be confused with adversarial A=11101 and B=1100. No Collatz proof.
 
 ## Status-change procedure
 
+The [first-lift and last-return derivations](../research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)
+use EXT05 for the unrestricted exponent gap and P270 for the computability
+implication. They are indexed as research notes pending independent
+mathematical audit.
+
 Working derivations awaiting independent audit (2026-12-02) are indexed
 also in the [mixed-prefix ancestor budget notebook](../research/notes/ANCESTOR_BUDGET_TRANSPORT_JA.md) and
 in the [research history](../RESEARCH_HISTORY.md). They concern finite

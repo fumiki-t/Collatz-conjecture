@@ -1,5 +1,18 @@
 # Collatz conjecture research history
 
+## 2026-12-02 — the first lift and the last return
+
+A [follow-up derivation](research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)
+settles the previous first-lift question using EXT05. Distinct integer slopes
+are separated by at least 2^(D−2), attainable at a common endpoint. The final
+minimum-source line applies for all k≥1 and already at Y≥2D(3/2)^D.
+For endpoints 1 mod 3^D, the first possible escape budget is exactly D+r,
+where r is obtained from the shortest exact-D-odd path to 1. The excess
+tends to infinity. A closed-graph verifier reconstructs 64 lengths and 12
+all-future height cutoffs. Effective divergence for every height would
+decide membership in the basin of 1 using P270. Both new general derivations
+are notebook results. The positive-orbit conjecture remains OPEN.
+
 ## 2026-12-02 — transport of the odd-step budget through a mixed prefix
 
 The [Japanese proof notebook](research/notes/ANCESTOR_BUDGET_TRANSPORT_JA.md)
