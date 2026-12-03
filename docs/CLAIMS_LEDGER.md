@@ -517,6 +517,9 @@ must not be confused with adversarial A=11101 and B=1100. No Collatz proof.
 
 ## Status-change procedure
 
+The [first-switch note](../research/notes/FIRST_SWITCH_SHADOW_JA.md)
+records a working derivation of single-edge propagation, not a change to any accepted claim.
+
 The [five-shadow kernel](../research/notes/FIVE_SHADOW_COALESCENCE_JA.md)
 is a research-note derivation with finite tests, pending independent
 mathematical audit. It changes no accepted claim or status.

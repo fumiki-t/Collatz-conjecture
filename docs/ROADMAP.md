@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+The [first-switch analysis](../research/notes/FIRST_SWITCH_SHADOW_JA.md)
+transports the *same ordinary source* across one deviation. For a second
+deviation first classify the other incoming edge's signed endpoint as
+transient or cyclic. Only the transient case permits the distinct-input
+product bound; do not assume independence between successive turns.
+
 The [five-cycle cut](../research/notes/FIVE_SHADOW_COALESCENCE_JA.md)
 bounds the possible negative mirror sources independently of repetition
 count for a fixed extra odd budget. Try transporting their ordinary-source

@@ -1,5 +1,12 @@
 # Failed and deprioritized approaches
 
+## Ignoring budgets or run lengths at a change of parity
+
+A halving immediately after nine 110 blocks can create a genuine new
+smaller source even when four extra odds failed before the switch.
+After ten or more blocks the modest-budget result reverses, but alternate
+entry cannot be excluded at every budget. [Examples and exact scope](../research/notes/FIRST_SWITCH_SHADOW_JA.md).
+
 ## Treating a forced 4 mod 9 encounter as descent
 
 At a switch from odd exponent 1 to exponent at least 2, the familiar

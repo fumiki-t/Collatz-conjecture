@@ -1,5 +1,15 @@
 # Collatz conjecture research history
 
+## 2026-12-03 — first deviation from the negative-five shadow
+
+The [first-switch notebook](research/notes/FIRST_SWITCH_SHADOW_JA.md)
+covers all three phases. For long repeats and bounded excess, the smaller
+sources at the new endpoint are exactly those inherited from the preceding
+one. The competing transient shadows end at 2 or 29. Their nonreturn and
+finite-segment sparsity force an unbounded additive premium over the
+linear slope threshold. An explicit ordinary-source family prevents
+extension to all budgets. This remains a research notebook.
+
 ## 2026-12-03 — when an unavoidable ancestor retraces the orbit
 
 The [negative-five mirror](research/notes/FIVE_SHADOW_COALESCENCE_JA.md)

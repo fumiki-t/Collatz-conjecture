@@ -9,6 +9,11 @@
 
 **Last updated:** 2026-12-03
 
+At the [first bit departing from 110](../research/notes/FIRST_SWITCH_SHADOW_JA.md),
+all three phases preserve the exact set of smaller sources for m>=10
+and up to 4+floor((m-10)/4) extra odd steps. Larger budgets can enter by
+a different edge. The result does not iterate through a mixed trajectory.
+
 The [five-shadow notebook](../research/notes/FIVE_SHADOW_COALESCENCE_JA.md)
 shows that a nonconvergent orbit must visit 4 mod 9 repeatedly, but the
 short ancestor at the forced visits is an earlier orbit state. For a
