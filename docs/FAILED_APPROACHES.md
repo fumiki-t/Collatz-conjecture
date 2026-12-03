@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Propagating the first-switch no-entry result to every later edge
+
+The fourth bit of 0100 after a 110 run permits a genuine smaller source,
+already 37 versus 51 for one repeat. Three discounted sources for long
+runs have the same ternary obstruction to reusing the earlier prefix:
+trying them successively does not repair a failed lift.
+[Proof and literal controls](../research/notes/FOUR_BIT_SHADOW_RETURN_JA.md).
+
 ## Ignoring budgets or run lengths at a change of parity
 
 A halving immediately after nine 110 blocks can create a genuine new

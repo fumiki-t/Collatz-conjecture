@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-03 — a four-bit return that actually beats the source
+
+The [four-bit classification](research/notes/FOUR_BIT_SHADOW_RETURN_JA.md)
+finds exactly one successful tail, 0100, after m>=40 repeats of 110 at
+the reference odd budget. It gives three exact minimum sources by budget.
+The rewrite itself holds for all m>=1. Carrying it back through an
+unchanged prefix needs exactly one ternary divisibility condition, shared
+by all three discounts. This does not prove eventual occurrence or coverage.
+
 ## 2026-12-03 — first deviation from the negative-five shadow
 
 The [first-switch notebook](research/notes/FIRST_SWITCH_SHADOW_JA.md)

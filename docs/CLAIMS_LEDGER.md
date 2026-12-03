@@ -517,6 +517,10 @@ must not be confused with adversarial A=11101 and B=1100. No Collatz proof.
 
 ## Status-change procedure
 
+The [four-bit mirror return](../research/notes/FOUR_BIT_SHADOW_RETURN_JA.md)
+is a working derivation with an independently replayed finite table, not
+an accepted change to H112 or H72.
+
 The [first-switch note](../research/notes/FIRST_SWITCH_SHADOW_JA.md)
 records a working derivation of single-edge propagation, not a change to any accepted claim.
 

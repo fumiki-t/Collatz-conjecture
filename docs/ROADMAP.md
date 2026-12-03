@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+After the [four-bit classification](../research/notes/FOUR_BIT_SHADOW_RETURN_JA.md),
+seek a changed earlier prefix when the three discounted sources all fail
+the identical ternary lift. Increasing the discount search inside the
+same return is not a substitute for beating the original fixed source.
+
 The [first-switch analysis](../research/notes/FIRST_SWITCH_SHADOW_JA.md)
 transports the *same ordinary source* across one deviation. For a second
 deviation first classify the other incoming edge's signed endpoint as

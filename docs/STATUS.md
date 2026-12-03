@@ -9,6 +9,11 @@
 
 **Last updated:** 2026-12-03
 
+The [four-bit return](../research/notes/FOUR_BIT_SHADOW_RETURN_JA.md)
+classifies all tails of length at most four after m>=40 repeats at the
+original odd budget. Tail 0100 alone provides a smaller source. Reusing
+the preceding ordinary prefix has a precise, height-limited ternary test.
+
 At the [first bit departing from 110](../research/notes/FIRST_SWITCH_SHADOW_JA.md),
 all three phases preserve the exact set of smaller sources for m>=10
 and up to 4+floor((m-10)/4) extra odd steps. Larger budgets can enter by
