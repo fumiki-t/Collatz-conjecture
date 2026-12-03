@@ -517,6 +517,10 @@ must not be confused with adversarial A=11101 and B=1100. No Collatz proof.
 
 ## Status-change procedure
 
+The [five-shadow kernel](../research/notes/FIVE_SHADOW_COALESCENCE_JA.md)
+is a research-note derivation with finite tests, pending independent
+mathematical audit. It changes no accepted claim or status.
+
 The [ternary escape split](../research/notes/TERNARY_ESCAPE_SPLIT_JA.md)
 is a follow-up working derivation, not an accepted H112 implication.
 No canonical claim ID or status changed.

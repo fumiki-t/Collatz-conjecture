@@ -7,7 +7,14 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-03
+
+The [five-shadow notebook](../research/notes/FIVE_SHADOW_COALESCENCE_JA.md)
+shows that a nonconvergent orbit must visit 4 mod 9 repeatedly, but the
+short ancestor at the forced visits is an earlier orbit state. For a
+literal (110)^m prefix from a multiple of three, it characterizes exactly
+when four extra odd steps suffice to beat the original source. There is
+no uniform extension through changes of block; H112/H72 remain OPEN.
 
 The [ternary digit split](../research/notes/TERNARY_ESCAPE_SPLIT_JA.md)
 identifies which lifts attain a class's first escape budget. Coverage can

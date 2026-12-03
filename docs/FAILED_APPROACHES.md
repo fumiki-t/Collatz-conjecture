@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Treating a forced 4 mod 9 encounter as descent
+
+At a switch from odd exponent 1 to exponent at least 2, the familiar
+three-step ancestor of the forced 4 mod 9 state is exactly the state three
+steps earlier. Even unrestricted-length competition at the same odd count
+cannot improve the start of a literal (110)^m. [Proof and four-extra
+exception](../research/notes/FIVE_SHADOW_COALESCENCE_JA.md).
+
 ## Transferring the first escape budget to a sibling digit
 
 Already at the first ternary split, 4 mod 9 admits smaller sources at two

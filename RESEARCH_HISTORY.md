@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-03 — when an unavoidable ancestor retraces the orbit
+
+The [negative-five mirror](research/notes/FIVE_SHADOW_COALESCENCE_JA.md)
+separates unavoidable 4 mod 9 visits from actual source improvement.
+On (110)^m prefixes a fixed excess odd budget reduces to a finite set of
+mirror sources, uniformly in m. At excess four, multiples of three admit
+a smaller ancestor exactly for m>=2 and S=60 mod 81. The finite kernel
+and 1275/1007 witness have exact replay. This is not an all-word theorem.
+
 ## 2026-12-02 — the first nonzero ternary digit
 
 The [digit-split notebook](research/notes/TERNARY_ESCAPE_SPLIT_JA.md)

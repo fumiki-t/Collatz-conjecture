@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+The [five-cycle cut](../research/notes/FIVE_SHADOW_COALESCENCE_JA.md)
+bounds the possible negative mirror sources independently of repetition
+count for a fixed extra odd budget. Try transporting their ordinary-source
+constraints across a block change; counting more identical blocks cannot
+settle compatibility along a single infinite trajectory.
+
 For [first-budget residue classes](../research/notes/TERNARY_ESCAPE_SPLIT_JA.md)
 the next question is whether successive endpoints of one ordinary orbit
 can systematically avoid the required lift residues. More digit tables
