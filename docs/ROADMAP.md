@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+The [discounted-target test](../research/notes/DISCOUNT_PREFIX_COMPILER_JA.md)
+repairs some failed ternary lifts with a different prefix. Seek an ordinary
+source constraint on words avoiding every useful shifted target; a longer
+success dictionary alone does not show an orbit must meet it.
+
 After the [four-bit classification](../research/notes/FOUR_BIT_SHADOW_RETURN_JA.md),
 seek a changed earlier prefix when the three discounted sources all fail
 the identical ternary lift. Increasing the discount search inside the

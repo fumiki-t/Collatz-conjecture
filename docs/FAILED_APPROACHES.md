@@ -1,5 +1,12 @@
 # Failed and deprioritized approaches
 
+## Testing only the smallest local source
+
+For the 11-bit bridge 01000000111, R0 has no returning signature, but R1
+admits a global quarter-sized source within the total budget. Failure to
+replay the original prefix is not failure of all changed prefixes.
+[Proof and literal witnesses](../research/notes/DISCOUNT_PREFIX_COMPILER_JA.md).
+
 ## Propagating the first-switch no-entry result to every later edge
 
 The fourth bit of 0100 after a 110 run permits a genuine smaller source,

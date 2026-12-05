@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-05 — changing the prefix before a four-bit descent
+
+The [discounted-target notebook](research/notes/DISCOUNT_PREFIX_COMPILER_JA.md)
+gives an all-length minimum-source test for a long initial one-run and a
+shifted affine target. It exhibits a family where the ordinary prefix cannot
+be replayed, the cheapest local source cannot be reached within budget, but
+the next local source admits a quarter-sized global source. No accepted
+claim changed.
+
 ## 2026-12-03 — a four-bit return that actually beats the source
 
 The [four-bit classification](research/notes/FOUR_BIT_SHADOW_RETURN_JA.md)

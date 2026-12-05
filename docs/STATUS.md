@@ -7,7 +7,13 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-03
+**Last updated:** 2026-12-05
+
+A [changed-prefix test](../research/notes/DISCOUNT_PREFIX_COMPILER_JA.md)
+gives an exact all-length obstruction or a minimum source for sufficiently
+long initial one-runs at specified local targets. A larger local source
+can admit a strictly smaller global one when the least local target fails.
+No universal occurrence or arbitrary-source descent is proved.
 
 The [four-bit return](../research/notes/FOUR_BIT_SHADOW_RETURN_JA.md)
 classifies all tails of length at most four after m>=40 repeats at the

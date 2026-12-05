@@ -517,6 +517,11 @@ must not be confused with adversarial A=11101 and B=1100. No Collatz proof.
 
 ## Status-change procedure
 
+The [discounted-target prefix test](../research/notes/DISCOUNT_PREFIX_COMPILER_JA.md)
+is a working derivation. The same-signature construction is related to
+P238/P249; the target-specific all-length exclusion is not an accepted
+resolution of an open obligation.
+
 The [four-bit mirror return](../research/notes/FOUR_BIT_SHADOW_RETURN_JA.md)
 is a working derivation with an independently replayed finite table, not
 an accepted change to H112 or H72.
