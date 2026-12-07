@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-07 — a stopping rule for literal 110 repeats
+
+The [return notebook](research/notes/UNIFORM_RETURN_CUTOFF_JA.md)
+cuts the final 3j steps against the negative-five cycle. A first arrival
+bound turns an unbounded index search into a finite one. Among 2048 short
+bridges four admit the specified global descent for long enough initial
+one-runs. Two first succeed at index three, beyond the smaller local targets.
+This is not a mixed-orbit stopping rule.
+
 ## 2026-12-05 — changing the prefix before a four-bit descent
 
 The [discounted-target notebook](research/notes/DISCOUNT_PREFIX_COMPILER_JA.md)

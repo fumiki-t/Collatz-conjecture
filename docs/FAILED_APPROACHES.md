@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Keeping only locally smaller return targets
+
+After bridge 01000000100 the first three local targets all fail under the
+specified budget, while R3>S admits a quarter-sized global source. The
+[all-index test](../research/notes/UNIFORM_RETURN_CUTOFF_JA.md) also gives
+a plateau followed by a strict update at B=4, R=229371. Stop by a proven
+first-arrival bound, not by local ordering or a single flat step.
+
 ## Testing only the smallest local source
 
 For the 11-bit bridge 01000000111, R0 has no returning signature, but R1

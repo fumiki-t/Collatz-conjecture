@@ -517,6 +517,10 @@ must not be confused with adversarial A=11101 and B=1100. No Collatz proof.
 
 ## Status-change procedure
 
+The [uniform return cutoff](../research/notes/UNIFORM_RETURN_CUTOFF_JA.md)
+is a notebook derivation pending independent mathematical audit. Its
+last-update bound is specific to 110 repeats, not a change to P244 or H112.
+
 The [discounted-target prefix test](../research/notes/DISCOUNT_PREFIX_COMPILER_JA.md)
 is a working derivation. The same-signature construction is related to
 P238/P249; the target-specific all-length exclusion is not an accepted

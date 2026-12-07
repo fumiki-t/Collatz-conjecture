@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+Use the [uniform return cutoff](../research/notes/UNIFORM_RETURN_CUTOFF_JA.md)
+for literal 110 runs. At block changes, test whether odd-budget slack can
+be replenished without abandoning the same ordinary source. Increasing
+the return index alone no longer addresses this question.
+
 The [discounted-target test](../research/notes/DISCOUNT_PREFIX_COMPILER_JA.md)
 repairs some failed ternary lifts with a different prefix. Seek an ordinary
 source constraint on words avoiding every useful shifted target; a longer

@@ -7,7 +7,14 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-05
+**Last updated:** 2026-12-07
+
+The [uniform return cutoff](../research/notes/UNIFORM_RETURN_CUTOFF_JA.md)
+bounds strict updates along literal 110 repeats with two extra odds per
+repeat by j<10B for initial budget B. All indices are classified for the
+specified short bridges with long initial runs. A target larger than the
+local source can be the first successful one. Mixed-block propagation
+and universal occurrence remain open.
 
 A [changed-prefix test](../research/notes/DISCOUNT_PREFIX_COMPILER_JA.md)
 gives an exact all-length obstruction or a minimum source for sufficiently
