@@ -1,5 +1,11 @@
 # Failed and deprioritized approaches
 
+## A global last-update time from initial budget and prefix safety
+
+Even at initial budget zero, (110)^m 00001 keeps the minimum unchanged for
+3m+4 steps before an exponential drop. All prefixes are coefficient-safe
+for m>=40. [Exact construction and surviving local bound](../research/notes/MIXED_RETURN_BARRIER_JA.md).
+
 ## Keeping only locally smaller return targets
 
 After bridge 01000000100 the first three local targets all fail under the

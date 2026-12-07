@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-08 — an arbitrarily late drop between two 110 runs
+
+The [mixed-return analysis](research/notes/MIXED_RETURN_BARRIER_JA.md)
+distinguishes the 0100 and 0000 bridges for all m>=40 and all positive
+second-run lengths. In the latter case, the first step after the bridge
+cuts the shifted minimum by an exponential factor. The signed -1 match
+classifies this behavior for fixed tails. A separate conditional bound
+controls later changes. This is a working derivation.
+
 ## 2026-12-07 — a stopping rule for literal 110 repeats
 
 The [return notebook](research/notes/UNIFORM_RETURN_CUTOFF_JA.md)

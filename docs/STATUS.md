@@ -7,7 +7,13 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-07
+**Last updated:** 2026-12-08
+
+The [mixed-return notebook](../research/notes/MIXED_RETURN_BARRIER_JA.md)
+exhibits an arbitrarily late exponential drop after a safe plateau and
+gives a second-run cutoff for bridges with positive shifted correction
+and sufficient incoming growth. It does not iterate without checking
+the incoming source and budget.
 
 The [uniform return cutoff](../research/notes/UNIFORM_RETURN_CUTOFF_JA.md)
 bounds strict updates along literal 110 repeats with two extra odds per

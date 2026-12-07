@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+For [mixed returns](../research/notes/MIXED_RETURN_BARRIER_JA.md), carry
+the actual incumbent across a second switch. Determine whether consecutive
+exponential improvements can sustain the incoming growth condition at
+one fixed ordinary source, including the case of nonpositive bridge shift.
+
 Use the [uniform return cutoff](../research/notes/UNIFORM_RETURN_CUTOFF_JA.md)
 for literal 110 runs. At block changes, test whether odd-budget slack can
 be replenished without abandoning the same ordinary source. Increasing

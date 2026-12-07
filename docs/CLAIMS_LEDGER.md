@@ -517,6 +517,10 @@ must not be confused with adversarial A=11101 and B=1100. No Collatz proof.
 
 ## Status-change procedure
 
+The [two-run cutoff and jump](../research/notes/MIXED_RETURN_BARRIER_JA.md)
+are notebook derivations awaiting mathematical audit. The pure-run result
+is not retracted. No accepted claim status changes.
+
 The [uniform return cutoff](../research/notes/UNIFORM_RETURN_CUTOFF_JA.md)
 is a notebook derivation pending independent mathematical audit. Its
 last-update bound is specific to 110 repeats, not a change to P244 or H112.
