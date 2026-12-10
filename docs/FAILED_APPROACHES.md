@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Detecting every strict ancestor with the target orbit's own suffixes
+
+Already at 5→8 the strict competitor 3→5→8 cannot be recovered from a
+later suffix into 8. The [two constructions](../research/notes/SELF_SAMPLED_ANCESTORS_JA.md)
+give arbitrary safe prefix lengths, and separately arbitrarily large later
+gain with every ternary return to the selected endpoint blocked modulo 27.
+The latter is finite and the source varies. Neither excludes a different
+target or an externally supplied ancestor.
+
 ## Forcing a finite anchor by budgeted ancestry alone
 
 Even simultaneous coefficient and ordinary-source optimality at every prefix

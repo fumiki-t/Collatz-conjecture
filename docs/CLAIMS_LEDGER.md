@@ -566,6 +566,10 @@ Audit link (2026-12-10; no row changed): the
 separates the finite obstruction from P243 and H112. The new one-cycle
 budget law is recorded as a working derivation, not an accepted artifact.
 
+The [first-join follow-up](../research/notes/SELF_SAMPLED_ANCESTORS_JA.md)
+uses P247/P270 to distinguish strict ancestors from witnesses sampled on
+the same orbit. Its finite counterfamilies do not change H112 or P243.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

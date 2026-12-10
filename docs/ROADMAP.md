@@ -1,5 +1,12 @@
 # Proof-oriented research roadmap
 
+The [first-join criterion](../research/notes/SELF_SAMPLED_ANCESTORS_JA.md)
+reduces self-sampling of a strict ancestor to occurrence of its initial
+parity word. Do not try to force it from large later gain alone: a safe
+CRT family blocks the needed ternary residue. Prioritize a supply of external
+ordinary ancestors, or a recurrence theorem for actual first-join cylinders
+that uses one fixed source and nonperiodicity.
+
 For H112, test whether a later expanding suffix can be lifted into an
 earlier **intermediate** state with coefficient exceeding the *entire*
 incumbent prefix to that state. A return modulo the suffix's ternary

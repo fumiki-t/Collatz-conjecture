@@ -9,6 +9,12 @@
 
 **Last updated:** 2026-12-10
 
+The [self-sampled ancestor note](../research/notes/SELF_SAMPLED_ANCESTORS_JA.md)
+separates an improving ancestor from one whose word occurs later on the same
+orbit. Even arbitrary later gain and prefix safety on a finite positive trace
+do not force a ternary return to the chosen endpoint. The nonperiodic,
+fixed-source supply question is open.
+
 The [precision-rigidity audit](../research/notes/PRECISION_RIGIDITY_AUDIT_JA.md)
 confirms finite-anchor avoidance at every budgeted prefix, with growing
 ordinary sources. Within a fixed cycle's ternary precision, another period

@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-10 — why an existing ancestor may never be sampled
+
+The [first-join analysis](research/notes/SELF_SAMPLED_ANCESTORS_JA.md)
+identifies the exact interval of lengths that copy a given improving
+ancestor. Two elementary families separate existence from observation:
+one has permanent invisibility at a chosen endpoint of a convergent orbit;
+the other has arbitrarily high later gain but no eligible ternary return
+on an arbitrarily long safe finite trace. No accepted claim changed.
+
 ## 2026-12-10 — finite anchor avoidance versus unbounded odd budget
 
 The [independent proof audit](research/notes/PRECISION_RIGIDITY_AUDIT_JA.md)
