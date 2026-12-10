@@ -9,6 +9,12 @@
 
 **Last updated:** 2026-12-10
 
+The [precision-rigidity audit](../research/notes/PRECISION_RIGIDITY_AUDIT_JA.md)
+confirms finite-anchor avoidance at every budgeted prefix, with growing
+ordinary sources. Within a fixed cycle's ternary precision, another period
+of budget eventually contracts the translated minimum ancestor exactly.
+No recurrence of the required precision at one fixed source is established.
+
 The [general-repeat audit](../research/notes/RATIONAL_REPEAT_SWITCH_AUDIT_JA.md)
 checks the proposed pure-run cutoff for every expanding word. A positive
 gap between rational mirrors gives a conditional mixed cutoff tracking the

@@ -561,6 +561,11 @@ in the [research history](../RESEARCH_HISTORY.md). They concern finite
 separation at bounded hierarchy width and the odd-count cost of an ancestor
 at a peak. H72 and H112 are OPEN.
 
+Audit link (2026-12-10; no row changed): the
+[finite-anchor and budget audit](../research/notes/PRECISION_RIGIDITY_AUDIT_JA.md)
+separates the finite obstruction from P243 and H112. The new one-cycle
+budget law is recorded as a working derivation, not an accepted artifact.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

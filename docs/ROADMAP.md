@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+For H112, test whether a later expanding suffix can be lifted into an
+earlier **intermediate** state with coefficient exceeding the *entire*
+incumbent prefix to that state. A return modulo the suffix's ternary
+modulus and enough coefficient gain are required at the same pair of times.
+See the [precision audit](../research/notes/PRECISION_RIGIDITY_AUDIT_JA.md).
+
 For general [expanding-word switches](../research/notes/RATIONAL_REPEAT_SWITCH_AUDIT_JA.md),
 separate stopping from ancestor supply. Test whether avoiding faster
 equal-denominator matches forces an accumulating ternary or height cost at

@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Forcing a finite anchor by budgeted ancestry alone
+
+Even simultaneous coefficient and ordinary-source optimality at every prefix
+admits arbitrarily long positive finite paths avoiding any fixed finite list,
+in both valuations. The source varies. Conversely a construction with one
+extra period of precision loses optimality when that budget is made available.
+See the [proof and scope](../research/notes/PRECISION_RIGIDITY_AUDIT_JA.md).
+
 ## Reusing positive integer backtracking on a rational comparison state
 
 For denominator 11 the positive numerator 4 has the legal odd predecessor

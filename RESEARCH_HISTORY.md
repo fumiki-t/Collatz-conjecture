@@ -1,5 +1,15 @@
 # Collatz conjecture research history
 
+## 2026-12-10 — finite anchor avoidance versus unbounded odd budget
+
+The [independent proof audit](research/notes/PRECISION_RIGIDITY_AUDIT_JA.md)
+checks the four precision-rigidity theorems and the finite/infinite quantifier
+boundary. A finite set of normalized candidate slopes gives an exact
+one-cycle budget law at a single endpoint. Reduced denominators must grow
+for fixed-source full-budget lifts in the explicit family; suffix transfer
+instead removes the denominator and exposes a missing joint recurrence.
+No accepted status changed.
+
 ## 2026-12-10 — auditing rational repeats and changing cycles
 
 The [audit and proofs](research/notes/RATIONAL_REPEAT_SWITCH_AUDIT_JA.md)
