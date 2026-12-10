@@ -517,6 +517,11 @@ must not be confused with adversarial A=11101 and B=1100. No Collatz proof.
 
 ## Status-change procedure
 
+The [general rational repeat audit](../research/notes/RATIONAL_REPEAT_SWITCH_AUDIT_JA.md)
+separates confirmed notebook derivations, conditional mixed results, a
+refuted sign shortcut, and missing coverage. It is not a new accepted
+claim or a status transition.
+
 The [two-run cutoff and jump](../research/notes/MIXED_RETURN_BARRIER_JA.md)
 are notebook derivations awaiting mathematical audit. The pure-run result
 is not retracted. No accepted claim status changes.

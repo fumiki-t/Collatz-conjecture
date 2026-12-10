@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+For general [expanding-word switches](../research/notes/RATIONAL_REPEAT_SWITCH_AUDIT_JA.md),
+separate stopping from ancestor supply. Test whether avoiding faster
+equal-denominator matches forces an accumulating ternary or height cost at
+one original positive source. Neither a catalogue of negative cycles nor
+a better single-word cutoff supplies the missing coverage.
+
 For [mixed returns](../research/notes/MIXED_RETURN_BARRIER_JA.md), carry
 the actual incumbent across a second switch. Determine whether consecutive
 exponential improvements can sustain the incoming growth condition at

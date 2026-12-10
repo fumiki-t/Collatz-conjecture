@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Reusing positive integer backtracking on a rational comparison state
+
+For denominator 11 the positive numerator 4 has the legal odd predecessor
+−1. Thus positive terminal sign alone does not justify a positive initial
+numerator or the integer inverse-slope proof. A single sign crossing and
+a transient-product bound repair it. The [audit](../research/notes/RATIONAL_REPEAT_SWITCH_AUDIT_JA.md)
+also gives an actual local descent that fails against its earlier ordinary source.
+
 ## A global last-update time from initial budget and prefix safety
 
 Even at initial budget zero, (110)^m 00001 keeps the minimum unchanged for

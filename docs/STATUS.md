@@ -7,7 +7,14 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-08
+**Last updated:** 2026-12-10
+
+The [general-repeat audit](../research/notes/RATIONAL_REPEAT_SWITCH_AUDIT_JA.md)
+checks the proposed pure-run cutoff for every expanding word. A positive
+gap between rational mirrors gives a conditional mixed cutoff tracking the
+same original source. In a negative-gap example a faster cycle supplies a
+smaller literal ancestor; denominator compatibility and ordinary order are
+separate conditions. No universal descent or cycle exclusion follows.
 
 The [mixed-return notebook](../research/notes/MIXED_RETURN_BARRIER_JA.md)
 exhibits an arbitrarily late exponential drop after a safe plateau and

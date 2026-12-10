@@ -1,5 +1,16 @@
 # Collatz conjecture research history
 
+## 2026-12-10 — auditing rational repeats and changing cycles
+
+The [audit and proofs](research/notes/RATIONAL_REPEAT_SWITCH_AUDIT_JA.md)
+recover all three proposed bounds and 114 finite minima independently.
+Two different expanding words with a positive transported gap have a
+second-run cutoff under an explicit incoming growth test. The rational
+sign-crossing repair is essential. A separate matched-tail construction
+transfers from the negative-17 to the negative-7 phase and gives a
+negative-gap descent with an exact test against the original source.
+These are research notes; no accepted status changed.
+
 ## 2026-12-08 — an arbitrarily late drop between two 110 runs
 
 The [mixed-return analysis](research/notes/MIXED_RETURN_BARRIER_JA.md)
