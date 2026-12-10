@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-10 — external ancestors sorted by conserved odd-step offset
+
+The [proof and regressions](research/notes/COHERENT_TERNARY_ANCESTORS_JA.md)
+give an exact ordinary-lift cost formula in the nonperiodic case and
+unconditional divergence of minimum excess for any fixed positive source.
+An inverse-word mass estimate gives simultaneous stability of coherent
+ternary lifts, despite dense exceptions. It does not transfer Haar claims
+to ordinary source counts. Recorded as working derivations.
+
 ## 2026-12-10 — why an existing ancestor may never be sampled
 
 The [first-join analysis](research/notes/SELF_SAMPLED_ANCESTORS_JA.md)

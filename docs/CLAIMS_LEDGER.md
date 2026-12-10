@@ -570,6 +570,10 @@ The [first-join follow-up](../research/notes/SELF_SAMPLED_ANCESTORS_JA.md)
 uses P247/P270 to distinguish strict ancestors from witnesses sampled on
 the same orbit. Its finite counterfamilies do not change H112 or P243.
 
+The [coherent external-ancestor note](../research/notes/COHERENT_TERNARY_ANCESTORS_JA.md)
+uses the P247 first-join invariants and P270 source bound to control
+additional odd steps in perturbed endpoints. No accepted row changes.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

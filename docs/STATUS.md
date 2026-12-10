@@ -9,6 +9,13 @@
 
 **Last updated:** 2026-12-10
 
+The [external-ancestor note](../research/notes/COHERENT_TERNARY_ANCESTORS_JA.md)
+shows that for any fixed ordinary source, even optimally chosen endpoint lifts
+eventually need unbounded odd-step excess beyond the matched precision to
+beat the original endpoint optimum. On a nonperiodic orbit, conserved odd
+offsets bound exceptions simultaneously over endpoints. No ancestor on the
+unchanged orbit is supplied.
+
 The [self-sampled ancestor note](../research/notes/SELF_SAMPLED_ANCESTORS_JA.md)
 separates an improving ancestor from one whose word occurs later on the same
 orbit. Even arbitrary later gain and prefix safety on a finite positive trace

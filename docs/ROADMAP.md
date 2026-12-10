@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+For an [external-ancestor construction](../research/notes/COHERENT_TERNARY_ANCESTORS_JA.md),
+control which ordinary first-join sources realize large odd-count offsets
+and their coefficient loss. The best cost with freely chosen higher digits
+already diverges at fixed source. A bounded excess or Haar argument cannot
+select an improving ancestor for the unchanged endpoint.
+
 The [first-join criterion](../research/notes/SELF_SAMPLED_ANCESTORS_JA.md)
 reduces self-sampling of a strict ancestor to occurrence of its initial
 parity word. Do not try to force it from large later gain alone: a safe

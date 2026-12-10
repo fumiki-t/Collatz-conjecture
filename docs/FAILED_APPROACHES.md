@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## A fixed number of free high ternary digits for an external ancestor
+
+Even if the endpoint lift and the target time can be chosen favorably, a
+bounded number of extra odds beyond matched precision cannot keep beating
+the original all-Q optimum as the offset grows at one fixed source. The
+[cut-source proof](../research/notes/COHERENT_TERNARY_ANCESTORS_JA.md)
+allows growing excess; one-centre data already refute monotonicity in the
+precision. Dense 3-adic exceptions supply no designated ordinary lift.
+
 ## Detecting every strict ancestor with the target orbit's own suffixes
 
 Already at 5→8 the strict competitor 3→5→8 cannot be recovered from a
