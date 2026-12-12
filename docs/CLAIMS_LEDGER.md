@@ -582,6 +582,10 @@ manuscripts and proof drafts do not change any accepted status.
 and [column tests](../research/notes/ratio-20261212/COLUMN_TEST_JA.md):
 local G labels are working proofs only. No accepted status changes.
 
+2026-12-13 [G7–G10 window note](../research/notes/ratio-20261212/WINDOW_DECODER_JA.md):
+inverse-path factor restrictions, not a change to P127 or H112.
+Working proofs only; no accepted status changes.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

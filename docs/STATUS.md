@@ -17,7 +17,10 @@ linear or prescribed polynomial maximum length. For a fixed real source,
 charge repeated discretionary jumps, not forced precision.
 [G5–G6](../research/notes/ratio-20261212/COLUMN_TEST_JA.md) reduce linear
 length to missing columns of positive lower density. Exact returns in
-the large-row range are uncontrolled. Working proofs only.
+the large-row range are uncontrolled. The [window decoder](../research/notes/ratio-20261212/WINDOW_DECODER_JA.md)
+rules out superlinear crossings in uniformly linear factor-complexity
+families at fixed algebraic thresholds. Sparse high-complexity paths
+remain open. These are working proofs, not forward-orbit exclusions.
 
 The [external-ancestor note](../research/notes/COHERENT_TERNARY_ANCESTORS_JA.md)
 shows that for any fixed ordinary source, even optimally chosen endpoint lifts

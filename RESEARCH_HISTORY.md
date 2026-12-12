@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-13 — decoding inverse positions from parity factors
+
+[G7–G10](research/notes/ratio-20261212/WINDOW_DECODER_JA.md) use nested
+denominators and a bound on high residuals to restrict finite rational
+crossings. A separate subspace argument handles algebraic irrational
+thresholds at a longer scale. The general linear bound remains open.
+
 ## 2026-12-13 — repeated recovery and column coverage
 
 [Recovery and packing](research/notes/ratio-20261212/RECOVERY_PACKING_JA.md)

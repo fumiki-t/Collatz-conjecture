@@ -7,6 +7,13 @@ independently reproduced here.
 
 ## Foundational and structural
 
+Yuri Bilu, “The many faces of the subspace theorem [after Adamczewski,
+Bugeaud, Corvaja, Zannier…]”, Astérisque 317 (2008), Séminaire Bourbaki,
+Exp. 967, [Numdam, Theorem 2.3, p. 4](https://www.numdam.org/item/AST_2008__317__1_0.pdf).
+Schlickewei's integer-vector subspace theorem at the real, 2-adic and
+3-adic places is an external input to the [G10 working proof](../research/notes/ratio-20261212/WINDOW_DECODER_JA.md)
+and the earlier R1/R3 notes, not to G7–G9. Checked 2026-12-13.
+
 The December [odd-budget notebook](../research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)
 uses Rozier–Terracol, Lemma B.1 (EXT05), for exponent differences above 18,
 and computes smaller exponents separately. Applegate and Lagarias,

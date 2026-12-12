@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Dropping one bit from the local residual decoder
+
+At threshold 74351755, row 17, columns 21 and 428 both pass the local
+D=6 filters but agree for 20 bits and differ on bit 21. [G8](../research/notes/ratio-20261212/WINDOW_DECODER_JA.md)
+uses the full bit budget. This falsifies universal local shortening,
+not shortening on one verified root path. Conversely, an inverse ray
+extracted by compactness need not inherit the finite paths' growth rate.
+
 ## Ruling out long crossings by forbidding discretionary jumps
 
 [G1–G4](../research/notes/ratio-20261212/RECOVERY_PACKING_JA.md) allow

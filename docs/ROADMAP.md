@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+Use the [G8–G9 decoder](../research/notes/ratio-20261212/WINDOW_DECODER_JA.md)
+to test compatibility of sparse distinct windows along one path. At fixed
+rational threshold, repetitions at the decoding scale already cost
+exceptional columns. The challenge is an arithmetic obstruction to
+overlapping windows that do **not** repeat.
+
 For [prescribed rational thresholds](../research/notes/ratio-20261212/COLUMN_TEST_JA.md),
 seek positive lower density of columns t failing every return test in
 c sqrt(t) <= i <= delta t. Keep the prescribed root and match the middle
