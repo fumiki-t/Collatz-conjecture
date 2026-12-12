@@ -574,6 +574,10 @@ The [coherent external-ancestor note](../research/notes/COHERENT_TERNARY_ANCESTO
 uses the P247 first-join invariants and P270 source bound to control
 additional odd steps in perturbed endpoints. No accepted row changes.
 
+2026-12-12 [ratio-frontier working notes](../research/notes/ratio-20261212/README.md):
+constructed thresholds and fixed-source restrictions are distinct. The raw
+manuscripts and proof drafts do not change any accepted status.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

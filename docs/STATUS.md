@@ -7,7 +7,14 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-10
+**Last updated:** 2026-12-13
+
+The [ratio-frontier handoff](../research/notes/ratio-20261212/README.md)
+separates choosing a threshold from hitting a prescribed source coordinate.
+The same ordinary inverse tree can supply crossings at every depth with
+linear or prescribed polynomial maximum length. For a fixed real source,
+the missing step is controlling alternative paths after their first
+disagreement, especially exponent-one recoveries. Working proofs only.
 
 The [external-ancestor note](../research/notes/COHERENT_TERNARY_ANCESTORS_JA.md)
 shows that for any fixed ordinary source, even optimally chosen endpoint lifts

@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-12/13 — ordinary inverse trees and prescribed ratio thresholds
+
+[Proofs, dependencies, source manuscripts and controls](research/notes/ratio-20261212/README.md).
+Sibling crossings and a counting argument prescribe maximum lengths while
+controlling competing roots. Separate fixed-threshold arguments retain
+the rational subquadratic restriction and isolate an inverse-limit
+coincidence problem. No accepted claim changed.
+
 ## 2026-12-10 — external ancestors sorted by conserved odd-step offset
 
 The [proof and regressions](research/notes/COHERENT_TERNARY_ANCESTORS_JA.md)

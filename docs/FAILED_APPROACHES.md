@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Inferring superlinear length just from crossings at every depth
+
+[S1/S2](../research/notes/ratio-20261212/SUPPLY_JA.md) give every-depth
+crossings with linear maximum and, separately, polynomial maxima even at
+root 5. The threshold is chosen, not prescribed. Comparing the first
+different edge alone also fails: into 5, the inverse exponents 5,1,1
+cross the coordinate of 13 (exponent 3) at depth three. See
+[R4](../research/notes/ratio-20261212/RATIONAL_JA.md) for the surviving cost.
+
 ## A fixed number of free high ternary digits for an external ancestor
 
 Even if the endpoint lift and the target time can be chosen favorably, a

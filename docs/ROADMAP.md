@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+For [prescribed ratio thresholds](../research/notes/ratio-20261212/RATIONAL_JA.md),
+test whether the first disagreement cost in R4 can be charged again after
+paths separate. R2 gives a limiting inverse ray, not its rate of growth.
+Free threshold selection already works in the tree of 5.
+
 For an [external-ancestor construction](../research/notes/COHERENT_TERNARY_ANCESTORS_JA.md),
 control which ordinary first-join sources realize large odd-count offsets
 and their coefficient loss. The best cost with freely chosen higher digits
