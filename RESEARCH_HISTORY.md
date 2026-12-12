@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-13 — fixed-root recovery and two completions
+
+[Archive and restart](research/notes/ratio-20261212/README.md).
+Audited the supplied greedy dominance and one-recovery manuscripts.
+At one fixed reference, one recovery gives a finite list of deterministic
+tails with exact exit rules. A separate subspace argument gives a
+repetition obstruction for the explicit 3-adic root and a conditional
+forward analogue. No decision of the explicit root or accepted status change.
+
 ## 2026-12-13 — decoding inverse positions from parity factors
 
 [G7–G10](research/notes/ratio-20261212/WINDOW_DECODER_JA.md) use nested

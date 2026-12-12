@@ -1,5 +1,14 @@
 # Proof-oriented research roadmap
 
+For [OR3 and J4](../research/notes/ratio-20261212/DUAL_LIMIT_JA.md), a repeat
+ending at s<t needs length at least epsilon*t infinitely often in the
+expanded bits, not merely long blocks in exponent indices. If repetition
+fails, seek an obstruction specific to ordinary integers, not algebraicity.
+For general R=1 retain mixed deterministic tails and test the J2 exits.
+For forward J6, remove the normalized-height assumption or rule out the
+remaining transcendental case. Never infer a forward counterexample
+from an infinite inverse ray.
+
 Use the [G8–G9 decoder](../research/notes/ratio-20261212/WINDOW_DECODER_JA.md)
 to test compatibility of sparse distinct windows along one path. At fixed
 rational threshold, repetitions at the decoding scale already cost

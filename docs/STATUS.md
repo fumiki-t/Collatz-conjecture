@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-13
 
+The [one-recovery audit](../research/notes/ratio-20261212/ONE_RECOVERY_JA.md)
+reduces fixed-reference R=1 to finitely many deterministic continuations.
+The [dual-limit working proof](../research/notes/ratio-20261212/DUAL_LIMIT_JA.md)
+would exclude an ordinary OR3 root given proportional repeats in its
+expanded word. Those repeats are **not** established. The forward J6
+result needs algebraic normalized height and control of the real error;
+neither OR3 nor J6 eliminates H112 or cycles. The raw manuscripts and
+43 related regression tests are indexed in the [handoff](../research/notes/ratio-20261212/README.md).
+
 The [ratio-frontier handoff](../research/notes/ratio-20261212/README.md)
 separates choosing a threshold from hitting a prescribed source coordinate.
 The same ordinary inverse tree can supply crossings at every depth with

@@ -13,6 +13,9 @@ Exp. 967, [Numdam, Theorem 2.3, p. 4](https://www.numdam.org/item/AST_2008__317_
 Schlickewei's integer-vector subspace theorem at the real, 2-adic and
 3-adic places is an external input to the [G10 working proof](../research/notes/ratio-20261212/WINDOW_DECODER_JA.md)
 and the earlier R1/R3 notes, not to G7–G9. Checked 2026-12-13.
+The [J4–J6 working proof](../research/notes/ratio-20261212/DUAL_LIMIT_JA.md)
+uses the same theorem, including a fixed algebraic coefficient at the
+3-adic place in J4. The elementary GD/OR audit and J1–J3 do not.
 
 The December [odd-budget notebook](../research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)
 uses Rozier–Terracol, Lemma B.1 (EXT05), for exponent differences above 18,

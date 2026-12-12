@@ -7,6 +7,15 @@ H112/H72 と非自明周期は OPEN、`proves_collatz=false`。
 
 ## 最短の読み方
 
+**12月13日追補から再開する場合**：[回復1回の分類 J1–J3](ONE_RECOVERY_JA.md)
+→ [二重極限と反復 J4–J6](DUAL_LIMIT_JA.md)。先に読む原稿は
+[貪欲支配](raw/chatgpt/collatz_greedy_dominance_2026-12-13.md) と
+[1回回復](raw/chatgpt/collatz_one_recovery_obstruction_2026-12-13.md)。
+両原稿は提供時のまま保存した歴史資料。原稿の付属検証器は未提供。
+J1–J3 は初等的、J4–J6 は部分空間定理を使用。次は OR3 の具体的な展開語で
+比例長の反復を導くか、反復不要の通常整数排除を探す。OR3 は全ての尾ではない。
+順軌道には J6 の仮定を確認すること。いずれも査読前。
+
 1. [S1/S2](SUPPLY_JA.md)：単元の正整数根を先に選び、閾値を後から作る。
    毎深さに横断があっても最大長は一次にできる。逆に任意の固定整数
    $d\ge2$ で最大長を $q^d$ と漸近的に一致させられる。
@@ -51,13 +60,15 @@ S/R は本文の局所節名であり、正本の新しい ID ではない。
 ## 再現（リポジトリ直下）
 
     python3 research/notes/ratio-20261212/controls.py | python3 -I -S -O research/notes/ratio-20261212/verify.py
-    .venv/bin/python -m pytest -q tests/test_ratio_supply.py tests/test_precision_rigidity.py tests/test_coherent_ternary.py tests/test_self_sampled.py tests/test_recovery_packing.py tests/test_window_decoder.py
+    .venv/bin/python -m pytest -q tests/test_ratio_supply.py tests/test_precision_rigidity.py tests/test_coherent_ternary.py tests/test_self_sampled.py tests/test_recovery_packing.py tests/test_window_decoder.py tests/test_dual_limit.py
     shasum -a 256 -c research/notes/ratio-20261212/SHA256SUMS
 
 独立の順再生で根5,7,11、次数1,2,3、各3経路の6段を確認。各段で兄弟による
 横断と、順方向の整数補正を検査する。有限接頭辞27本・162横断。
-2026-12-13 時点で関連テスト38件が通過。欠落・長さ・兄弟・順序改変の拒否と R4 の反例、
+2026-12-13 時点で関連テスト43件が通過。欠落・長さ・兄弟・順序改変の拒否と R4 の反例、
 G1 の二回の超過、G3 の格子、G5 の順再生と終端等号、G8 の復号と短窓衝突を含む。
 既存の反例族の終端等号では主に G7 を確認し、G8 は別の非空例で検算。
 G6・G10 は解析証明案のみ。
+追補では GD1 残余、OR3 の3進持ち上げと兄弟の順再生、混合指数例、J2 出口、
+J4 の有限合同を検査。部分空間定理の適用、超越性、無限安定性の検証ではない。
 無限選択の計算量、実際の非周期 basin、全競合の漸近上界は検算対象外。

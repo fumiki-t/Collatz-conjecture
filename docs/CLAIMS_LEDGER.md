@@ -586,6 +586,11 @@ local G labels are working proofs only. No accepted status changes.
 inverse-path factor restrictions, not a change to P127 or H112.
 Working proofs only; no accepted status changes.
 
+2026-12-13 [GD/OR audit and J1–J3](../research/notes/ratio-20261212/ONE_RECOVERY_JA.md),
+[J4–J6](../research/notes/ratio-20261212/DUAL_LIMIT_JA.md): local working labels,
+not accepted rows. OR3 ordinary integrality, H112 and cycle exclusion remain
+open; no change to P127, P221 or P242.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

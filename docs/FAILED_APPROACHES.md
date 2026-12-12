@@ -1,5 +1,15 @@
 # Failed and deprioritized approaches
 
+## Bounding depth by one recovery without fixing the root
+
+[OR1–OR3](../research/notes/ratio-20261212/raw/chatgpt/collatz_one_recovery_obstruction_2026-12-13.md)
+permit arbitrary finite depths even with reference exponent 3 and only
+one recovery, by changing the root within the basin of 5. A single root
+for all depths does not follow. Nor is the all-odd tail forced: root 23
+has the [mixed exit 5,1,2,2](../research/notes/ratio-20261212/ONE_RECOVERY_JA.md).
+Odd exponents and isolated ones alone do not imply low complexity;
+retain the actual real residual recurrence.
+
 ## Dropping one bit from the local residual decoder
 
 At threshold 74351755, row 17, columns 21 and 428 both pass the local
