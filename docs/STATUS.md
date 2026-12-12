@@ -13,8 +13,11 @@ The [ratio-frontier handoff](../research/notes/ratio-20261212/README.md)
 separates choosing a threshold from hitting a prescribed source coordinate.
 The same ordinary inverse tree can supply crossings at every depth with
 linear or prescribed polynomial maximum length. For a fixed real source,
-the missing step is controlling alternative paths after their first
-disagreement, especially exponent-one recoveries. Working proofs only.
+[G1–G4](../research/notes/ratio-20261212/RECOVERY_PACKING_JA.md)
+charge repeated discretionary jumps, not forced precision.
+[G5–G6](../research/notes/ratio-20261212/COLUMN_TEST_JA.md) reduce linear
+length to missing columns of positive lower density. Exact returns in
+the large-row range are uncontrolled. Working proofs only.
 
 The [external-ancestor note](../research/notes/COHERENT_TERNARY_ANCESTORS_JA.md)
 shows that for any fixed ordinary source, even optimally chosen endpoint lifts

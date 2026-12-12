@@ -1,9 +1,10 @@
 # Proof-oriented research roadmap
 
-For [prescribed ratio thresholds](../research/notes/ratio-20261212/RATIONAL_JA.md),
-test whether the first disagreement cost in R4 can be charged again after
-paths separate. R2 gives a limiting inverse ray, not its rate of growth.
-Free threshold selection already works in the tree of 5.
+For [prescribed rational thresholds](../research/notes/ratio-20261212/COLUMN_TEST_JA.md),
+seek positive lower density of columns t failing every return test in
+c sqrt(t) <= i <= delta t. Keep the prescribed root and match the middle
+of the forward trace. Low rows alone defeat short initial tests.
+Even linear length would still require a bridge to H112.
 
 For an [external-ancestor construction](../research/notes/COHERENT_TERNARY_ANCESTORS_JA.md),
 control which ordinary first-join sources realize large odd-count offsets

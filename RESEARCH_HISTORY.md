@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-13 — repeated recovery and column coverage
+
+[Recovery and packing](research/notes/ratio-20261212/RECOVERY_PACKING_JA.md)
+separate forced precision from choices after a split. A single superlinear
+path would [cover almost every column along a subsequence](research/notes/ratio-20261212/COLUMN_TEST_JA.md)
+by exact returns. Short local tests can pass on irrelevant low rows.
+Elementary working proofs; neither branch excluded.
+
 ## 2026-12-12/13 — ordinary inverse trees and prescribed ratio thresholds
 
 [Proofs, dependencies, source manuscripts and controls](research/notes/ratio-20261212/README.md).

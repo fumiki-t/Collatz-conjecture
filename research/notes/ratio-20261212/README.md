@@ -14,10 +14,11 @@ H112/H72 と非自明周期は OPEN、`proves_collatz=false`。
 2. [R1–R4](RATIONAL_JA.md)：閾値を先に指定する場合。固定窓の二次未満性、
    極限逆経路の必要性、代数的閾値の大跳躍後の回復条件、実源の最初の
    不一致での指数1の必要数。R1・R3 は Schlickewei、R2 は P267、R4 は初等的。
-3. **次の課題**：R2 の極限経路で指定した実源座標を得るには、普通整数へ
-   到達する有限参照語と無限の別経路が同じ実数補正を持つ必要がある。
-   R4 の指数1の回復費用を一度だけでなく繰り返し課せるか。共通接頭辞を
-   一度失うと同じ節点での比較は使えない。ここが未解決。R2 で抽出した経路が
+3. [G1–G4](RECOVERY_PACKING_JA.md)：各節点で比較を更新し、指数1の
+   二重使用なしに超過を合計。共有される経路は格子上で一回だけ数える。
+4. [G5–G6](COLUMN_TEST_JA.md)：固定閾値の一次上界を、全手数の正の
+   下密度で指定整数が根に戻れないことに帰着。次は平方根未満の行を除き、
+   順経路の中間まで使って不合格列を残す。R2 の極限抽出だけでは
    有限横断列の成長率まで保存するとは限らない。
 
 深さ $q$ は奇数手数、$L$ は全手数、$a,b$ は基準源との手数差。
@@ -48,10 +49,11 @@ S/R は本文の局所節名であり、正本の新しい ID ではない。
 ## 再現（リポジトリ直下）
 
     python3 research/notes/ratio-20261212/controls.py | python3 -I -S -O research/notes/ratio-20261212/verify.py
-    .venv/bin/python -m pytest -q tests/test_ratio_supply.py tests/test_precision_rigidity.py tests/test_coherent_ternary.py tests/test_self_sampled.py
+    .venv/bin/python -m pytest -q tests/test_ratio_supply.py tests/test_precision_rigidity.py tests/test_coherent_ternary.py tests/test_self_sampled.py tests/test_recovery_packing.py
     shasum -a 256 -c research/notes/ratio-20261212/SHA256SUMS
 
 独立の順再生で根5,7,11、次数1,2,3、各3経路の6段を確認。各段で兄弟による
 横断と、順方向の整数補正を検査する。有限接頭辞27本・162横断。
-2026-12-13 時点で関連テスト30件が通過。欠落・長さ・兄弟・順序改変の拒否と R4 の反例を含む。
+2026-12-13 時点で関連テスト35件が通過。欠落・長さ・兄弟・順序改変の拒否と R4 の反例、
+G1 の二回の超過、G3 の格子、G5 の順再生と終端等号を含む。G6 は解析証明案のみ。
 無限選択の計算量、実際の非周期 basin、全競合の漸近上界は検算対象外。

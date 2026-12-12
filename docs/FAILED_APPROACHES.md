@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Ruling out long crossings by forbidding discretionary jumps
+
+[G1–G4](../research/notes/ratio-20261212/RECOVERY_PACKING_JA.md) allow
+quadratic sibling crossings with zero discretionary cost at root 5 for
+a constructed threshold. The cost controls excess, not forced lengths.
+For prescribed rational thresholds, [G6](../research/notes/ratio-20261212/COLUMN_TEST_JA.md)
+also rules out a positive density of holes from the local digit test alone
+when logarithmic rows are retained. It does not cover square-root rows.
+
 ## Inferring superlinear length just from crossings at every depth
 
 [S1/S2](../research/notes/ratio-20261212/SUPPLY_JA.md) give every-depth

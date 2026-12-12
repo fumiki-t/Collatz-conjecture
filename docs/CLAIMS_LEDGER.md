@@ -578,6 +578,10 @@ additional odd steps in perturbed endpoints. No accepted row changes.
 constructed thresholds and fixed-source restrictions are distinct. The raw
 manuscripts and proof drafts do not change any accepted status.
 
+2026-12-13 [recovery](../research/notes/ratio-20261212/RECOVERY_PACKING_JA.md)
+and [column tests](../research/notes/ratio-20261212/COLUMN_TEST_JA.md):
+local G labels are working proofs only. No accepted status changes.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;
