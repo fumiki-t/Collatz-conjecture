@@ -1,5 +1,15 @@
 # Failed and deprioritized approaches
 
+## Transferring arbitrary basin points to high points of a fixed orbit
+
+[D4](../research/notes/residue-20261213/DISTRIBUTED_JA.md) puts points congruent to
+1 at high ternary precision in every basin, but [D7](../research/notes/residue-20261213/OFFSETS_JA.md)
+forbids these at strict records with a past. Conversely, forbidding
+**all** positive rational limits using the backward coefficient bound fails:
+[179/64](../research/notes/residue-20261213/RECORD_LIMIT_JA.md) has a negative-cycle tail
+and a finite exceptional prefix. Moving finite records realize it; a
+fixed nonperiodic orbit is not supplied.
+
 ## Bounding depth by one recovery without fixing the root
 
 [OR1–OR3](../research/notes/ratio-20261212/raw/chatgpt/collatz_one_recovery_obstruction_2026-12-13.md)

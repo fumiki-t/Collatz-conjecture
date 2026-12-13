@@ -9,6 +9,14 @@
 
 **Last updated:** 2026-12-13
 
+The [residue handoff](../research/notes/residue-20261213/README.md) distinguishes
+moving ancestors from records of one orbit. The new working proofs give
+subexponential shortcut cost in ternary precision (not contraction),
+separation of high-floor offsets, and a restriction on rational 3-adic
+limits of high points. The positive even-denominator exception 179/64
+is realizable with moving starts. A fixed source could still have irrational
+limits or long negative-cycle shadows. Neither branch is excluded.
+
 The [one-recovery audit](../research/notes/ratio-20261212/ONE_RECOVERY_JA.md)
 reduces fixed-reference R=1 to finitely many deterministic continuations.
 The [dual-limit working proof](../research/notes/ratio-20261212/DUAL_LIMIT_JA.md)

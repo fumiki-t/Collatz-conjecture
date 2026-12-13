@@ -591,6 +591,10 @@ Working proofs only; no accepted status changes.
 not accepted rows. OR3 ordinary integrality, H112 and cycle exclusion remain
 open; no change to P127, P221 or P242.
 
+2026-12-13 [UAC review and D1–D9](../research/notes/residue-20261213/README.md):
+working derivations, supplied finite checks and an even-denominator
+counterexample. No accepted claim changes. H112 and cycles remain open.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

@@ -1,5 +1,15 @@
 # Collatz conjecture research history
 
+## 2026-12-13 — distributed ternary precision and high-point limits
+
+[Archive, audit, proofs and checks](research/notes/residue-20261213/README.md).
+All eleven supplied scripts reran, including the previously missing
+GD/OR checks. D1–D4 distribute the ternary condition across parity positions.
+D5–D7 separate time offsets from multiplicity and transfer strict records.
+D8–D9 classify rational limit exceptions via signed periodic tails.
+The original positive-rational exclusion was too broad; retain 179/64.
+Working results only.
+
 ## 2026-12-13 — fixed-root recovery and two completions
 
 [Archive and restart](research/notes/ratio-20261212/README.md).

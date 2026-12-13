@@ -1,5 +1,13 @@
 # Proof-oriented research roadmap
 
+For [D8–D9](../research/notes/residue-20261213/RECORD_LIMIT_JA.md), determine which
+backward limit words can recur at high points of **one** ordinary orbit.
+Eliminate irrational limits or force a long negative-cycle shadow to fail
+using fixed source arithmetic. For [D6](../research/notes/residue-20261213/OFFSETS_JA.md),
+control intervening drops; many nearby common-time siblings are not many
+independent offsets. [D1](../research/notes/residue-20261213/DISTRIBUTED_JA.md) addresses
+ternary precision, not near-critical slopes.
+
 For [OR3 and J4](../research/notes/ratio-20261212/DUAL_LIMIT_JA.md), a repeat
 ending at s<t needs length at least epsilon*t infinitely often in the
 expanded bits, not merely long blocks in exponent indices. If repetition
