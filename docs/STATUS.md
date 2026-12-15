@@ -7,7 +7,15 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-13
+**Last updated:** 2026-12-16
+
+[D10–D13](../research/notes/residue-20261213/SHORT_RETURNS_JA.md) (working proofs)
+force short returns to one ternary residue to follow powers of one word.
+In windows of sublinear log-record gain, a positive time fraction near
+the running maximum forces uncountably many irrational ternary limits.
+Sparse records and rapid escape remain possible. A negative-cycle match
+can miss arbitrarily many digits on moving records, at a drawdown cost.
+Four new regression tests are finite only; no accepted status changes.
 
 The [residue handoff](../research/notes/residue-20261213/README.md) distinguishes
 moving ancestors from records of one orbit. The new working proofs give

@@ -595,6 +595,10 @@ open; no change to P127, P221 or P242.
 working derivations, supplied finite checks and an even-denominator
 counterexample. No accepted claim changes. H112 and cycles remain open.
 
+2026-12-16 [D10–D13](../research/notes/residue-20261213/SHORT_RETURNS_JA.md):
+local proof notes on short returns, shell concentration and shadow deficits.
+No new accepted rows. H112, H72 and cycle exclusion remain open.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

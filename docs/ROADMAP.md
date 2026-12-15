@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+[Short returns](../research/notes/residue-20261213/SHORT_RETURNS_JA.md):
+seek a bound on compatible D10 lifts across successive windows on one
+orbit. A fixed-source argument must handle sparse records, not just D12's
+positive occupancy case. D13 charges missed digits to the drawdown at
+entry, not the height at the final record.
+
 For [D8–D9](../research/notes/residue-20261213/RECORD_LIMIT_JA.md), determine which
 backward limit words can recur at high points of **one** ordinary orbit.
 Eliminate irrational limits or force a long negative-cycle shadow to fail

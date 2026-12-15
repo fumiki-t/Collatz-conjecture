@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-16 — short returns and negative-cycle mismatches
+
+[D10–D13](research/notes/residue-20261213/SHORT_RETURNS_JA.md) derive the
+common primitive return word and a sharp shell bound for variable starts.
+Time-average nonconcentration at high points is conditional on low record
+gain. Exact matching of all digits fails, but lost precision costs a past
+drawdown. Working proofs, four additional finite controls, no claim promotion.
+
 ## 2026-12-13 — distributed ternary precision and high-point limits
 
 [Archive, audit, proofs and checks](research/notes/residue-20261213/README.md).

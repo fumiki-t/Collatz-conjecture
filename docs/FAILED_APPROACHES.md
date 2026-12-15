@@ -1,5 +1,15 @@
 # Failed and deprioritized approaches
 
+## Reading every ternary digit as one literal periodic odd step
+
+At a strict record, a negative fixed point can be lifted backwards
+through a different predecessor. In 125 → 188 → 94 → 47 → 71 → 107 →
+161 → 242, the last point equals -1 modulo 243 but only four final
+inputs are odd. [D13](../research/notes/residue-20261213/SHORT_RETURNS_JA.md)
+makes the deficit unbounded with varying starts. A bounded drawdown at
+entry restores a bounded deficit, not exact equality. Even the separate
+D10 return test needs units: 36 → 18 → 9 returns modulo 27 by halving.
+
 ## Transferring arbitrary basin points to high points of a fixed orbit
 
 [D4](../research/notes/residue-20261213/DISTRIBUTED_JA.md) puts points congruent to
