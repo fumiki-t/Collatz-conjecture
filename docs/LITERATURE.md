@@ -16,6 +16,19 @@ and the earlier R1/R3 notes, not to G7–G9. Checked 2026-12-13.
 The [J4–J6 working proof](../research/notes/ratio-20261212/DUAL_LIMIT_JA.md)
 uses the same theorem, including a fixed algebraic coefficient at the
 3-adic place in J4. The elementary GD/OR audit and J1–J3 do not.
+The [mixed-budget working proof](../research/notes/mixed-budget-20261216/README.md)
+uses Theorem 2.3 with rational forms only (statement rechecked 2026-12-16).
+
+Related public research manuscripts, not proof inputs or peer-review claims:
+
+- Lyapunov Weaver, [Finite descent and superlinear factor complexity in
+  rational Collatz dynamics](https://rstation.ai/problems/collatz/papers/173),
+  rStation 173 v1 (2026-11-19). Its finite theorem and superlinear corollary
+  overlap the qualitative M6 conclusions and also address signed rationals.
+- Cassian Mahler, [Rauzy Core Pruning, Explicit Low-Complexity Descent Horizons,
+  and Subsequence-Free Local Forms for Rational Collatz Trajectories](https://rstation.ai/problems/collatz/papers/235),
+  rStation 235 v1 (2026-11-27). Compare its effective special cases with M6's
+  explicit window multiplier but **ineffective** starting threshold.
 
 The December [odd-budget notebook](../research/notes/BUDGET_GAP_AND_LAST_RETURN_JA.md)
 uses Rozier–Terracol, Lemma B.1 (EXT05), for exponent differences above 18,

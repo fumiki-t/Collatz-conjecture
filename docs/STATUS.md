@@ -9,6 +9,14 @@
 
 **Last updated:** 2026-12-16
 
+[M1–M6](../research/notes/mixed-budget-20261216/README.md) (working proofs)
+charge the starting height once across a bounded number of switches.
+M5 charges each distinct word once on a high segment. M6 proposes a
+local complexity bound with an explicit horizon multiplier, not an
+effective starting threshold. Superlinear global complexity overlaps
+Weaver 173. High-complexity escape and dispersed cycles remain open.
+Four new finite tests do not audit the asymptotic arguments.
+
 [D10–D13](../research/notes/residue-20261213/SHORT_RETURNS_JA.md) (working proofs)
 force short returns to one ternary residue to follow powers of one word.
 In windows of sublinear log-record gain, a positive time fraction near

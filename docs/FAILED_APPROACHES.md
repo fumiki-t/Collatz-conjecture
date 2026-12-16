@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Charging a fixed dictionary without bounding the number of pieces
+
+The two-letter dictionary costs zero in [M5](../research/notes/mixed-budget-20261216/README.md).
+Yet the first n + floor(n/2) steps from 2^n - 1 stay exponentially high
+with only n initial bits. The number of pieces matters. Even for two
+powers, [M2](../research/notes/mixed-budget-20261216/SWITCH_JA.md) cannot
+use bounded additive error: the same family with n a power of two saves
+an unbounded logarithmic number of bits.
+
 ## Reading every ternary digit as one literal periodic odd step
 
 At a strict record, a negative fixed point can be lifted backwards

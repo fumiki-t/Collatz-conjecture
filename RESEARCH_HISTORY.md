@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-16 — mixed precision and local dictionary cost
+
+[Proof notes and handoff](research/notes/mixed-budget-20261216/README.md).
+M1–M3 combine separate periodic pieces and reuse a cycle to remove
+initial cost. M4–M6 count copies by degree cuts at high states and
+give a local factor bound. The qualitative superlinear corollary was
+also stated in Weaver 173. Four new regression tests; no claim promotion.
+
 ## 2026-12-16 — short returns and negative-cycle mismatches
 
 [D10–D13](research/notes/residue-20261213/SHORT_RETURNS_JA.md) derive the

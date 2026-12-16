@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[Mixed precision](../research/notes/mixed-budget-20261216/README.md):
+audit the M5 two-basis argument. Seek repeated affine coefficients even
+without repeated words, preserving the degree cuts. Do not just increase
+the number of pieces or assume a high-complexity orbit is impossible.
+
 [Short returns](../research/notes/residue-20261213/SHORT_RETURNS_JA.md):
 seek a bound on compatible D10 lifts across successive windows on one
 orbit. A fixed-source argument must handle sparse records, not just D12's

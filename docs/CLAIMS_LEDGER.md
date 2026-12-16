@@ -599,6 +599,10 @@ counterexample. No accepted claim changes. H112 and cycles remain open.
 local proof notes on short returns, shell concentration and shadow deficits.
 No new accepted rows. H112, H72 and cycle exclusion remain open.
 
+2026-12-16 [M1–M6](../research/notes/mixed-budget-20261216/README.md):
+working labels, not accepted rows. Local dictionary and repetition costs
+use Schlickewei; no change to P127, H72, H112, H133 or EXT08.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;
