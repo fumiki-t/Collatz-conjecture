@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Inferring a contradiction from hard-to-predict coefficients
+
+[M12](../research/notes/valuation-20261218/BARRIER_JA.md) gives critical,
+permanently safe irrational 2-adic models meeting the prediction bounds.
+They lack the true-source exception. [M13](../research/notes/valuation-20261218/SOURCE_JA.md)
+also shows why arbitrarily sparse successes with moving sources need not
+give an ordinary integer. In [M7](../research/notes/valuation-20261218/ENERGY_JA.md)
+sampling a single all-ones run twice can overcharge the same exit by n bits.
+
 ## Charging a fixed dictionary without bounding the number of pieces
 
 The two-letter dictionary costs zero in [M5](../research/notes/mixed-budget-20261216/README.md).

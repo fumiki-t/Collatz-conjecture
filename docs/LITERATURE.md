@@ -18,6 +18,10 @@ uses the same theorem, including a fixed algebraic coefficient at the
 3-adic place in J4. The elementary GD/OR audit and J1–J3 do not.
 The [mixed-budget working proof](../research/notes/mixed-budget-20261216/README.md)
 uses Theorem 2.3 with rational forms only (statement rechecked 2026-12-16).
+The [M7–M11 extension](../research/notes/valuation-20261218/README.md)
+uses the same statement at any fixed finite set of primes plus the real
+place (rechecked 2026-12-18). The variable finite set in M13 uses only
+elementary divisibility; neither M12 nor M13 uses the Subspace Theorem.
 
 Related public research manuscripts, not proof inputs or peer-review claims:
 

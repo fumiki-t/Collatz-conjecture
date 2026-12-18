@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[Ordinary-source exception](../research/notes/valuation-20261218/README.md):
+test whether M13 clusters at the true source and all-Q maximality can
+force a competing ancestor. M12 shows why a proof must use more than
+critical drift and prediction lower bounds. Do not count one exit twice.
+
 [Mixed precision](../research/notes/mixed-budget-20261216/README.md):
 audit the M5 two-basis argument. Seek repeated affine coefficients even
 without repeated words, preserving the degree cuts. Do not just increase

@@ -603,6 +603,10 @@ No new accepted rows. H112, H72 and cycle exclusion remain open.
 working labels, not accepted rows. Local dictionary and repetition costs
 use Schlickewei; no change to P127, H72, H112, H133 or EXT08.
 
+2026-12-18 [M7–M13](../research/notes/valuation-20261218/README.md):
+local working labels only. Simultaneous valuation bounds and an elementary
+ordinary-source criterion. No change to H72, H112, H133 or accepted claims.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

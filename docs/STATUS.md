@@ -7,7 +7,15 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-16
+**Last updated:** 2026-12-18
+
+[M7–M13 working proofs](../research/notes/valuation-20261218/README.md):
+M13 gives an elementary ordinary-source test by clustering small residuals
+in each dyadic range of a permanent-safe word. M12 constructs critical
+formal words surviving the M10 prediction lower bound without an ordinary
+source. The missing step is to use the true-source exception to obtain
+an all-budget improvement, or contradict it by other arithmetic. Sparse
+scales need not fix a source. Eight new finite controls, no promotion.
 
 [M1–M6](../research/notes/mixed-budget-20261216/README.md) (working proofs)
 charge the starting height once across a bounded number of switches.

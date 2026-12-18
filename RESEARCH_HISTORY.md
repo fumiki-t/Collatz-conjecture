@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-18 — simultaneous valuations, affine prediction and source recovery
+
+[Working proofs and restart](research/notes/valuation-20261218/README.md).
+M7–M8 charge separated observations jointly; M9–M11 extend the dictionary
+argument to signed residuals and distinguish a true source. M12 constructs
+a formal obstruction. M13 recovers an ordinary source from clustered
+exceptions across scales. Eight new regression tests; no claim promotion.
+
 ## 2026-12-16 — mixed precision and local dictionary cost
 
 [Proof notes and handoff](research/notes/mixed-budget-20261216/README.md).
