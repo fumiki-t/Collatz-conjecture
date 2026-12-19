@@ -611,6 +611,10 @@ ordinary-source criterion. No change to H72, H112, H133 or accepted claims.
 working labels only. Denominator minima, endpoint overshoots and return
 gaps; no accepted row or H112/H72/H133 status changes.
 
+2026-12-20 [M20–M23](../research/notes/ordinary-bridge-20261220/README.md):
+working labels only. Shared-prefix integer ancestors, a first-join height
+barrier and rational approximation to the source. No accepted status changes.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

@@ -9,6 +9,14 @@
 
 **Last updated:** 2026-12-20
 
+[M20–M23](../research/notes/ordinary-bridge-20261220/README.md) (working proofs):
+one extra odd step supplies smaller integer ancestors with growing shared
+prefixes and many distinct odd budgets at every sufficiently late post-odd
+point of a hypothetical escaping orbit. Even accidental extra ternary
+digits cannot move this construction back to its first join. Rational
+approximation to the fixed source is not integer descent. Four new finite
+controls; no change to H112 or cycles.
+
 [M14–M19](../research/notes/rational-gap-20261220/README.md) (working proofs):
 in one hypothetical nonperiodic class the minimum normalized height with
 denominator dividing 3^k tends to one, but its excess eventually exceeds

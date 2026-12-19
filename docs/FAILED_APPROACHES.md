@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Pulling gains on a late tail all the way back
+
+[M22](../research/notes/ordinary-bridge-20261220/RETURN_JA.md) bounds even
+accidental extra ternary precision: for the M21 height band the earliest
+possible matching start is still logarithmically many odd steps after the
+join. In the finite 27 example, 4616 minus 3488 is divisible by 3 but not 9.
+Distinct budgets do not repair the missing digits. M23 also separates
+simultaneous real and binary convergence from integer realization.
+
 ## Returning a rational coefficient gain to an integer
 
 [M16](../research/notes/rational-gap-20261220/GAP_JA.md): at endpoint 3

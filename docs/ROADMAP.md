@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[One-odd bridges](../research/notes/ordinary-bridge-20261220/README.md):
+above the M22 height threshold, test whether the required exponent residue
+can be reached before losing the coefficient gain. Keep the original
+fixed source and first join. More low targets cannot fix this.
+
 [Rational minima](../research/notes/rational-gap-20261220/README.md):
 compare an M15 strict-update minimizer with the transported preceding
 minimizer at the same threshold. Control their first join and odd-count

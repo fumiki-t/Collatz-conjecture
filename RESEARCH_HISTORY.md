@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-20 — ordinary one-odd bridges and a first-join barrier
+
+[M20–M23](research/notes/ordinary-bridge-20261220/README.md) construct
+multiple odd-budget improvements over the empty word late on one orbit,
+bound their backward reach and determine a rational approximation limit.
+Elementary after P221. Four finite controls, no promotion.
+
 ## 2026-12-20 — rational sources versus ordinary height
 
 [M14–M19](research/notes/rational-gap-20261220/README.md) reduce a
