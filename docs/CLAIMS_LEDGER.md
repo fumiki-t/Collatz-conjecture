@@ -607,6 +607,10 @@ use Schlickewei; no change to P127, H72, H112, H133 or EXT08.
 local working labels only. Simultaneous valuation bounds and an elementary
 ordinary-source criterion. No change to H72, H112, H133 or accepted claims.
 
+2026-12-20 [M14–M19](../research/notes/rational-gap-20261220/README.md):
+working labels only. Denominator minima, endpoint overshoots and return
+gaps; no accepted row or H112/H72/H133 status changes.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

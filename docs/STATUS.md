@@ -7,7 +7,14 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-18
+**Last updated:** 2026-12-20
+
+[M14–M19](../research/notes/rational-gap-20261220/README.md) (working proofs):
+in one hypothetical nonperiodic class the minimum normalized height with
+denominator dividing 3^k tends to one, but its excess eventually exceeds
+(3/2)^(-(1+epsilon)k) for every fixed epsilon > 0. Rational coefficients
+above the endpoint are rare along one escaping orbit. P243's integer
+threshold is lower. Neither H112 nor cycles are settled; four finite controls.
 
 [M7–M13 working proofs](../research/notes/valuation-20261218/README.md):
 M13 gives an elementary ordinary-source test by clustering small residuals

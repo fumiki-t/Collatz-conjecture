@@ -22,6 +22,9 @@ The [M7–M11 extension](../research/notes/valuation-20261218/README.md)
 uses the same statement at any fixed finite set of primes plus the real
 place (rechecked 2026-12-18). The variable finite set in M13 uses only
 elementary divisibility; neither M12 nor M13 uses the Subspace Theorem.
+[M17–M19](../research/notes/rational-gap-20261220/GAP_JA.md) use just the
+two-variable rational case at infinity, 2 and 3 (rechecked 2026-12-20).
+M14–M16 are independent of that theorem.
 
 Related public research manuscripts, not proof inputs or peer-review claims:
 

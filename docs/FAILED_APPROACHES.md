@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Returning a rational coefficient gain to an integer
+
+[M16](../research/notes/rational-gap-20261220/GAP_JA.md): at endpoint 3
+the only integer inverse steps are doublings, yet 31/81 follows 11110
+with coefficient 81/32. No denominator-free rounding preserves the gain.
+Even excluding every overshoot above the endpoint would leave gains
+approaching it from below. The integer cut still needs a P243 comparison.
+
 ## Inferring a contradiction from hard-to-predict coefficients
 
 [M12](../research/notes/valuation-20261218/BARRIER_JA.md) gives critical,

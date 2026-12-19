@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-20 — rational sources versus ordinary height
+
+[M14–M19](research/notes/rational-gap-20261220/README.md) reduce a
+denominator cap to an integer threshold, characterize equal minima across
+one step and derive a separation law for rational overshoots. Four new
+finite controls; no claim promotion.
+
 ## 2026-12-18 — simultaneous valuations, affine prediction and source recovery
 
 [Working proofs and restart](research/notes/valuation-20261218/README.md).

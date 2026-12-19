@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[Rational minima](../research/notes/rational-gap-20261220/README.md):
+compare an M15 strict-update minimizer with the transported preceding
+minimizer at the same threshold. Control their first join and odd-count
+difference. M18 concerns one orbit and cannot be summed over moving roots.
+
 [Ordinary-source exception](../research/notes/valuation-20261218/README.md):
 test whether M13 clusters at the true source and all-Q maximality can
 force a competing ancestor. M12 shows why a proof must use more than
