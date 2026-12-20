@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[Variable-budget rigidity](../research/notes/variable-budget-20261220/README.md):
+target sparse isolated improvements. Linear concentration would force a
+long short-period factor; neither its necessity for a fixed-source gain
+nor the elimination of sparse defects is known.
+
 [Return incidence](../research/notes/bridge-incidence-20261220/README.md):
 vary the odd budget at fixed source, keeping the first-join gain. M27
 prevents positive-density supply per large fixed budget for the one-odd

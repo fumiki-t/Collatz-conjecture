@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Assuming uniform sparsity across budgets at every site
+
+[M29](../research/notes/variable-budget-20261220/MODEL_JA.md) uses the
+negative rational cycle of 111100 to realize every budget 4 through 4N
+divisible by four, at one chosen positive site. The site changes with N.
+Fixed-budget bounds cannot be transposed pointwise. M33–M34 instead limit
+the number of concentrated sites. Sparse isolated returns are not excluded.
+
 ## Uniqueness and dense supply of shared-prefix returns
 
 At 33215, the six-ones continuation admits two different seven-odd returns

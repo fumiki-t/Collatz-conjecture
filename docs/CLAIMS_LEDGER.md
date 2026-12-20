@@ -619,6 +619,10 @@ barrier and rational approximation to the source. No accepted status changes.
 working labels only. Return multiplicity, two-window incidence, fixed-label
 spacing. H112, H72, H133 and accepted rows unchanged.
 
+2026-12-20 [M29–M34](../research/notes/variable-budget-20261220/README.md):
+working labels only. Variable-budget concentration, rational models and
+fixed-source frequency consequences. H72/H112/H133 and accepted rows unchanged.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2026-12-20 — variable odd budgets on a single orbit
+
+[M29–M34](research/notes/variable-budget-20261220/README.md) distinguish
+linear concentration at a moving site from sparse locations of concentrated
+returns on a fixed path. Four new finite controls; no claim promotion.
+
 ## 2026-12-20 — concentration of shared-prefix returns
 
 [M24–M28](research/notes/bridge-incidence-20261220/README.md) limit return

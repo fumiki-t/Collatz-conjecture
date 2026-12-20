@@ -9,6 +9,14 @@
 
 **Last updated:** 2026-12-20
 
+[M29–M34](../research/notes/variable-budget-20261220/README.md) (working proofs):
+in the one-extra-odd model, dense success across budgets at one site forces
+a long periodic factor and a long arithmetic progression of hits. In Q
+consecutive sites at most O((Q/R)^2) have R or more successful budgets
+in [Q,2Q). A moving-source example realizes linear concentration at a site.
+Sparse gains against the fixed source and cycles remain unresolved.
+Four new finite controls; no promotion.
+
 [M24–M28](../research/notes/bridge-incidence-20261220/README.md) (working
 proofs): for one extra odd step, at most two improving returns per site
 and O(sqrt(q log(2q))) in q consecutive post-odd sites, with q total odd
