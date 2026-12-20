@@ -615,6 +615,10 @@ gaps; no accepted row or H112/H72/H133 status changes.
 working labels only. Shared-prefix integer ancestors, a first-join height
 barrier and rational approximation to the source. No accepted status changes.
 
+2026-12-20 [M24–M28](../research/notes/bridge-incidence-20261220/README.md):
+working labels only. Return multiplicity, two-window incidence, fixed-label
+spacing. H112, H72, H133 and accepted rows unchanged.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

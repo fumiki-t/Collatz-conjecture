@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[Return incidence](../research/notes/bridge-incidence-20261220/README.md):
+vary the odd budget at fixed source, keeping the first-join gain. M27
+prevents positive-density supply per large fixed budget for the one-odd
+bridge. M28 does not bound a linear range of log-gains for general tails.
+
 [One-odd bridges](../research/notes/ordinary-bridge-20261220/README.md):
 above the M22 height threshold, test whether the required exponent residue
 can be reached before losing the coefficient gain. Keep the original

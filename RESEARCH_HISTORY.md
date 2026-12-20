@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2026-12-20 — concentration of shared-prefix returns
+
+[M24–M28](research/notes/bridge-incidence-20261220/README.md) limit return
+sites for one fixed odd budget even above the M22 height barrier. Sharp
+two-hit example at 33215; five finite controls. No status changes.
+
 ## 2026-12-20 — ordinary one-odd bridges and a first-join barrier
 
 [M20–M23](research/notes/ordinary-bridge-20261220/README.md) construct

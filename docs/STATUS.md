@@ -9,6 +9,13 @@
 
 **Last updated:** 2026-12-20
 
+[M24–M28](../research/notes/bridge-incidence-20261220/README.md) (working
+proofs): for one extra odd step, at most two improving returns per site
+and O(sqrt(q log(2q))) in q consecutive post-odd sites, with q total odd
+steps and all lengths combined. More general tails have an elementary
+fixed-length separation. This limits uniform supply, not a single gain
+against the original source. Five new finite controls; no promotion.
+
 [M20–M23](../research/notes/ordinary-bridge-20261220/README.md) (working proofs):
 one extra odd step supplies smaller integer ancestors with growing shared
 prefixes and many distinct odd budgets at every sufficiently late post-odd

@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Uniqueness and dense supply of shared-prefix returns
+
+At 33215, the six-ones continuation admits two different seven-odd returns
+from 31103 and 15551, of lengths 11 and 10. This refutes uniqueness when
+length varies, not M28 fixed-length spacing. [M24–M27](../research/notes/bridge-incidence-20261220/README.md)
+still rule out uniform positive density at large fixed odd budgets in the
+one-extra-odd model. Neither fact forces an improvement over a fixed source.
+
 ## Pulling gains on a late tail all the way back
 
 [M22](../research/notes/ordinary-bridge-20261220/RETURN_JA.md) bounds even
