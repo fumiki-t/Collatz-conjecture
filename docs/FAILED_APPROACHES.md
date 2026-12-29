@@ -11,6 +11,10 @@ one. A separate obstruction to pointwise conditioning is a single
 00 pair with no orientation choice. Retain the average in M120
 and the strictly supercritical range in M129.
 
+[M132](../research/notes/frequency-blocks-20261229/AVERAGE_JA.md) controls the proportion of exceptional
+prior counts over a full period. That period is exponential, so this
+does not bound the exceptions in a polynomial initial segment.
+
 ## Counting ternary positions in pairs
 
 [M107](../research/notes/local-peaks-20261229/COUNT_JA.md) must allow five pairs when the first

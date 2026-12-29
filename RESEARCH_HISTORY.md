@@ -8,6 +8,12 @@ an elementary selected-scale argument, and a critical counterexample
 to arbitrary-past prediction. Fifteen regressions, OPEN,
 proves_collatz=false.
 
+## 2026-12-29 — averaging prior odd counts
+
+[M132](research/notes/frequency-blocks-20261229/AVERAGE_JA.md) controls the average prediction error
+over powers of three using finite orthogonality. One additional
+regression. OPEN, proves_collatz=false.
+
 ## 2026-12-29 — frequency of local peaks and reciprocal loss
 
 [M106–M116](research/notes/local-peaks-20261229/README.md) counts excursions by height,

@@ -365,3 +365,26 @@ def test_rotations_and_conditional_occupancy():
                 weight = sum(comb(j, k)*comb(n-j, q-k)*(1 << k)
                              for k in range(min(j, q)+1))
                 assert F(weight, comb(n, q)) <= (1+F(q, n))**j
+
+
+def test_three_power_orbit_and_energy():
+    assert F(87, 100)**5 < F(1, 2)
+    assert (1-F(13*9, 400))**2 > F(1, 2)
+    for m in range(3, 11):
+        period = 1 << (m-2)
+        orbit = {pow(3, -b, 2**m) for b in range(period)}
+        assert len(orbit) == period and pow(3, period, 2**m) == 1
+    for J in product(range(3), repeat=3):
+        n, r = 6, 3
+        mod = 2**(n+r)
+        words = [w for w in product((0, 1), repeat=n)
+                 if tuple(w[j]+w[j+1] for j in range(0, n, 2)) == J]
+        S = {source(w+(0,)*r) for w in words}
+        assert len({z % 2**n for z in S}) == 2**J.count(1)
+        for v in product((0, 1), repeat=r):
+            shift = 2**n*pow(3, -sum(J), mod)*source(v)
+            assert {source(w+v) for w in words} == {(z+shift) % mod for z in S}
+        for j in range(n+r):
+            size = mod >> j
+            pairs = sum((x-y) % size == 0 for x, y in product(S, repeat=2))
+            assert pairs <= len(S)*2**max(j-r, 0)

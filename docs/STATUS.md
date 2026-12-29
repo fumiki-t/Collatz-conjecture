@@ -17,6 +17,9 @@ intervals with a much smaller saving. For arbitrarily long histories,
 prediction above critical drift separates from the critical regime.
 A fixed fast orbit and a single cycle can still survive.
 
+[M132](../research/notes/frequency-blocks-20261229/AVERAGE_JA.md) (OPEN) complements M130 with
+a typical prior-count estimate over a full period of powers of three.
+
 [M106–M116](../research/notes/local-peaks-20261229/README.md) (OPEN) gives proposed positive
 fractions of local peak positions under polynomial upper envelopes,
 including factor eight at degree 1.4. A separate argument covers

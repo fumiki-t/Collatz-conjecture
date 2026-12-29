@@ -6,6 +6,9 @@ and the common time in M122. Locate the transition between linear
 and exponential prior word lengths in the critical case. M130 rules
 out a universal extension to every past length.
 
+[M132](../research/notes/frequency-blocks-20261229/AVERAGE_JA.md) gives the full period benchmark.
+Investigate how short an interval of prior counts still suffices.
+
 [M106–M116](../research/notes/local-peaks-20261229/README.md) calls for checking the variable floor,
 trimming, overlap at 9/2 and reciprocal weights. Test simultaneous
 congruences at many high positions using both flanking words.

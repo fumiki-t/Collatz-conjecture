@@ -736,6 +736,11 @@ M115–M116 extend the range via overlapping pairs and finite matrices.
 Twelve regressions, no independent audit or change to accepted claims.
 H72 and H133 OPEN.
 
+2026-12-29 [M132](../research/notes/frequency-blocks-20261229/AVERAGE_JA.md), OPEN. The average
+over a full period of prior odd counts gives near-uniform prediction
+for almost all such counts, even at critical drift. No uniformity
+for one specified count. Exact residue checks, no independent audit.
+
 2026-12-29 [M117–M131](../research/notes/frequency-blocks-20261229/README.md), OPEN working labels only.
 M117–M119 bound a sum over frequencies via Schlickewei. M120–M121
 treat prediction and large odd counts after a specified past.
