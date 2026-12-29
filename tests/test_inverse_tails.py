@@ -276,3 +276,33 @@ def test_m192_pointwise_copy_budget():
                     assert groups.setdefault(label, u) == u
                     events["prefix"] += 1
     assert set(events) == {"left", "right", "short", "prefix"}
+
+
+def test_m193_center_and_both_budgets():
+    groups = defaultdict(set)
+    for u in range(1, 161):
+        for t in range(1, 20):
+            d, w = offsets(u, t)
+            for dist in (d, d/2):
+                if dist < 1:
+                    continue
+                h = int(dist).bit_length()-1
+                v, prefix = trace(u, h)
+                a = prefix.count("1")
+                center = u+dist
+                transformed = center*gain(prefix)
+                delta, suffix = offsets(v, t-h)
+                assert F(2, 3)*3**a < transformed-v < 2*3**a
+                assert transformed-v <= delta
+                assert v/gain(prefix)-u == offsets(u, h)[0]
+                assert h-a+suffix.count("0") == w.count("0")
+                groups[center, h, a, v].add(u)
+    assert max(map(len, groups.values())) > 1
+
+
+def test_m194_strict_entropy_bound():
+    assert 7**80 < 2**39 * 5**80 and 5**40 < 2**93
+    assert 3**12 > 2**19 and 3**5 < 2**8
+    a, b, c = F(19, 12), F(39, 80), F(53, 40)
+    disc = (c-a*b+F(2, 3))**2 + 4*a*c*(b-F(2, 3))
+    assert disc == F(-1599, 102400)

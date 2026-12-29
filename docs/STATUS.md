@@ -9,6 +9,11 @@
 
 **Last updated:** 2026-12-29
 
+[M193–M194](../research/notes/inverse-tails-20261230/RECURSION_JA.md) improve the elementary
+pointwise visitor bound by counting both sides of a merger.
+The exponent per extra step is strictly below one quarter
+under nonrepetition.
+
 [M181–M192](../research/notes/inverse-tails-20261230/README.md) strengthen the fixed-integer sum to
 fractional powers, express the maximal gain tail constant through a
 canonical survival probability, and bound visitor counts. The weak

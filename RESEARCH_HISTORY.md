@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — recursive inverse offsets
+
+[M193–M194](research/notes/inverse-tails-20261230/RECURSION_JA.md) sharpen the exponential rate
+from [M191–M192](research/notes/inverse-tails-20261230/POINT_JA.md) while retaining the earlier
+explicit finite bound. Independent review pending. proves_collatz=false.
+
 ## 2026-12-30 — inverse coefficients and visitor counts
 
 [M181–M192](research/notes/inverse-tails-20261230/README.md) treat fixed inputs, canonical maximizers,

@@ -1,5 +1,9 @@
 # Proof-oriented research roadmap
 
+[M193–M194](../research/notes/inverse-tails-20261230/RECURSION_JA.md) suggest studying which
+intermediate states can have a large preimage count simultaneously.
+The recursive bound uses a supremum separately at every such state.
+
 [M181–M185](../research/notes/inverse-tails-20261230/FIXED_JA.md) reduce the lower bound needed on
 failure fractions to divergence after a fractional power. Look for
 an improvement at the integer itself or joint coverage from many

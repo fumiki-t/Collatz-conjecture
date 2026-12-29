@@ -805,6 +805,12 @@ Theorem 3 for matching visitor lower bounds. M191–M192 OPEN give
 a separate elementary pointwise count. Twelve finite regressions.
 No independent verification or acceptance change. H72, H112, H133 OPEN.
 
+2026-12-30 [M193–M194](../research/notes/inverse-tails-20261230/RECURSION_JA.md), OPEN working arguments.
+Split the offset count at its distance scale and preserve the
+remaining distance band. This reduces the visitor exponent below
+one quarter for a nonrepeating reference. Two finite regressions,
+no status change to prior claims. H72, H112, H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

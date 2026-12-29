@@ -1,5 +1,12 @@
 # Failed and deprioritized approaches
 
+## Forgetting distance after the first parity prefix
+
+[M193](../research/notes/inverse-tails-20261230/RECURSION_JA.md) splits the even budget exactly.
+Multiplying two exponential estimates at the same rate gives no
+saving. Tracking the largest normalized distance among sequences
+of maximal exponential rate supplies the extra constraint.
+
 ## Summing single-root tail bounds over all possible cuts
 
 [M187](../research/notes/inverse-tails-20261230/COUNT_JA.md) requires a saving across a block of
