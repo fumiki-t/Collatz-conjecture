@@ -9,6 +9,12 @@
 
 **Last updated:** 2026-12-29
 
+[M181–M192](../research/notes/inverse-tails-20261230/README.md) strengthen the fixed-integer sum to
+fractional powers, express the maximal gain tail constant through a
+canonical survival probability, and bound visitor counts. The weak
+second-moment route assumes a capped ternary density estimate.
+The [pointwise count](../research/notes/inverse-tails-20261230/POINT_JA.md) is elementary.
+
 [M171–M180](../research/notes/maximal-prefix-20261229/README.md) count ordinary starts that maximize
 the coefficient against paths of every length and odd count.
 [Fixed-source transfer](../research/notes/maximal-prefix-20261229/FIXED_JA.md) compares the maximum

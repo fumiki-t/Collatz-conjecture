@@ -796,6 +796,15 @@ the maximum coefficient at a fixed integer and its simultaneous
 binary and ternary lifts. Ten small regressions, no acceptance
 change or independent audit. H72, H112, H133 OPEN.
 
+2026-12-30 [M181–M192](../research/notes/inverse-tails-20261230/README.md), working arguments.
+M181–M182 OPEN give fractional summability for fixed-source lifts.
+M183–M185 OPEN use M172–M174 for the canonical maximal gain tail
+and a shortest-cut lower bound. M186–M190 CONDITIONAL use Weaver
+146 v1 (3) for weak second-moment estimates, with Weaver 207 v1
+Theorem 3 for matching visitor lower bounds. M191–M192 OPEN give
+a separate elementary pointwise count. Twelve finite regressions.
+No independent verification or acceptance change. H72, H112, H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

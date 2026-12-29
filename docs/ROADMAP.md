@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+[M181–M185](../research/notes/inverse-tails-20261230/FIXED_JA.md) reduce the lower bound needed on
+failure fractions to divergence after a fractional power. Look for
+an improvement at the integer itself or joint coverage from many
+different cuts. A single shortest cut cannot force divergence by
+the inverse square lower bound alone.
+
 [M179–M180](../research/notes/maximal-prefix-20261229/FIXED_JA.md) motivate a lower bound on failure
 in one prescribed class modulo 6^j. Control the source x across j.
 Separate the finite comparison from the unbounded competitor

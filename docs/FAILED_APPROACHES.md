@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Summing single-root tail bounds over all possible cuts
+
+[M187](../research/notes/inverse-tails-20261230/COUNT_JA.md) requires a saving across a block of
+translated roots. Individual weak second-moment bounds lead to a
+harmonic series. Early crossings have sparse support on the common
+short modulus. Late crossings instead have small tilted probability.
+A separate failure is the overlap of first-crossing cylinders at
+the positive root 20, recorded in the [checks](../research/notes/inverse-tails-20261230/AUDIT_JA.md).
+
 ## Ignoring the correlation between binary and ternary coordinates
 
 [M174](../research/notes/maximal-prefix-20261229/FORMAL_JA.md) permits all-prefix maximality with positive

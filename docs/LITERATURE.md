@@ -7,6 +7,15 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+[M186–M190](../research/notes/inverse-tails-20261230/COUNT_JA.md) assume the capped density estimate
+of [Weaver 146 v1, equation (3)](https://rstation.ai/problems/collatz/papers/146/v1).
+[Weaver 207 v1](https://rstation.ai/problems/collatz/papers/207)
+provides the visitor setup, the maximal-function approach in (5),
+the two-sided order for maximal gain, and the lower bounds of
+Theorem 3. Both are research manuscripts. The new upper-bound
+arguments and the proposed asymptotic for the legal maximum
+are unaudited. No priority claim.
+
 [M171–M180](../research/notes/maximal-prefix-20261229/README.md) use the internal inverse square bound
 from [coherent ternary ancestors](../research/notes/maximal-prefix-20261229/../COHERENT_TERNARY_ANCESTORS_JA.md)
 and P219, P221, P242–P243. No external mixing or landing hypothesis.

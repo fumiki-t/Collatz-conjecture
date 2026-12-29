@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — inverse coefficients and visitor counts
+
+[M181–M192](research/notes/inverse-tails-20261230/README.md) treat fixed inputs, canonical maximizers,
+and visitor counts under short and long deadlines. M186–M190 are
+conditional. [Self-checks](research/notes/inverse-tails-20261230/AUDIT_JA.md) separate small finite
+regressions from general arguments. Independent review pending.
+proves_collatz=false.
+
 ## 2026-12-29 — maximal coefficient at every prefix
 
 [M171–M180](research/notes/maximal-prefix-20261229/README.md) prove working bounds in a product space,
