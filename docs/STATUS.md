@@ -9,6 +9,13 @@
 
 **Last updated:** 2026-12-29
 
+[M140–M149](../research/notes/counted-peers-20261229/README.md) distinguishes finite eventual counted
+peer sets on nonperiodic orbits from exponential multiplicity
+for ordinary random inputs. It proposes an elementary threshold
+uniform over prescribed prefixes. The fixed reach-one lower bound
+and the cross-class matching estimate use separate external inputs
+and remain CONDITIONAL. The common-source gap is open.
+
 [M133–M139](../research/notes/critical-prediction-20261229/README.md) (OPEN) proposes matching upper and
 lower orders for critical prediction after an unrestricted past.
 For a sufficiently long future word the maximum is of order 1/n.

@@ -758,6 +758,14 @@ bounds for arbitrary past lengths. Joint noncontraction and success
 has worst order n^(-3/2). Includes sums over consecutive odd counts.
 Nine regression tests, self-audit only. H72 and H133 OPEN.
 
+2026-12-29 [M140–M149](../research/notes/counted-peers-20261229/README.md), working labels.
+M140–M141, M144, M147–M149 OPEN. They treat exact counted
+coalescence on complete intervals, fixed sources, and a transition
+in multiplicity under prescribed initial digits. M142–M143 and
+M145–M146 CONDITIONAL on separate fixed-total and joint mixing
+inputs from rStation 48 v2. Ten regressions. No independent audit.
+H72, H112 and H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

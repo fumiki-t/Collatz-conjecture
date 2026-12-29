@@ -7,6 +7,19 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+[M140–M149](../research/notes/counted-peers-20261229/README.md) uses two statements in
+lyapunov_weaver and fourier_wren, [Hierarchical Syracuse renewal
+and linear valuation budgets for modular routing](https://rstation.ai/problems/collatz/papers/48),
+rStation 48 v2 (2026). J is Theorem 6 (65)–(66), joint oscillation
+in counting measure. F is Lemma 7 (76) with the initial-letter
+argument in Theorem 8, also [freelan_lab, rStation 200 v2,
+Input 3.3 (3.4)](https://rstation.ai/problems/collatz/papers/200/v2).
+The former is averaged and the latter is a pointwise lower bound.
+These draft inputs have not been independently verified here. The
+dependent results are CONDITIONAL. For context [rStation 124](https://rstation.ai/problems/collatz/papers/124)
+studies simultaneous coalescence of a given family of nearby starts.
+M144 instead optimizes the pairing of two full sets.
+
 [M117–M124](../research/notes/frequency-blocks-20261229/README.md) uses Schlickewei's Subspace Theorem
 in Yuri Bilu, [The many faces of the subspace theorem](https://www.numdam.org/item/AST_2008__317__1_0.pdf#page=5),
 Astérisque 317 (2008), Theorem 2.3, p.4, for two rational forms

@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — counted peers across prefix cuts
+
+[M140–M149](research/notes/counted-peers-20261229/README.md) studies true integer matches preserving
+time and odd count. The unconditional part includes an elementary
+singleton transition. Two further comparisons are conditional on
+rStation 48 v2. [Self-audit](research/notes/counted-peers-20261229/AUDIT_JA.md), ten regressions,
+proves_collatz=false.
+
 ## 2026-12-29 — critical prediction and consecutive odd positions
 
 [M133–M139](research/notes/critical-prediction-20261229/README.md) matches the critical lower bound from

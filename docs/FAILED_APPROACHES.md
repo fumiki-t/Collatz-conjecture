@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Replacing nested counted peers by unrestricted coincidences
+
+[M140–M149](../research/notes/counted-peers-20261229/AUDIT_JA.md) require both the clock and the
+odd count. Inputs 1 and 4 have equal output after two shortcuts
+but different odd counts. The affine offset at one input controls
+larger peers only. The rank argument for smaller peers averages
+over a full class and cannot be used on a prescribed input.
+
 ## Counting the critical endpoint alone
 
 [M137](../research/notes/critical-prediction-20261229/LOWER_JA.md) shows why the central endpoint alone

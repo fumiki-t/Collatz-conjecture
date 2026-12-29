@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M140–M149](../research/notes/counted-peers-20261229/README.md) proposes an elementary threshold
+for singletons and simultaneous prefix cuts. Inspect the extreme
+odd-count layers at an ordinary source. Audit F and J separately.
+Uniform averages leave every fixed early seed potentially exceptional.
+
 [M133–M139](../research/notes/critical-prediction-20261229/README.md) calls for checking the first loss of
 precision, barrier crossing, stopped tilt and both endpoint laws.
 Try to track a common comparison set across successive times.
