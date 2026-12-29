@@ -855,6 +855,36 @@ no role as asymptotic evidence.
 All general results await independent review. H72, H112, H133
 remain OPEN. proves_collatz=false.
 
+2026-12-30 [M233–M280](../research/notes/ordinary-traces-20261230/README.md), working arguments.
+M233–M276 and M278–M280 OPEN. M277 CONDITIONAL on joint singularity S.
+No prior claim status changes. First introduced in this note series.
+
+- M233–M235 bound the joint ternary and total-time law with additional
+  ternary digits. M236–M239 treat the ordinary first-entry tree,
+  its measure, reciprocal sum, density and clock. Internal routes to
+  F and R are pending review.
+- M240–M241 treat simultaneous binary and ternary classes.
+  M256–M258 sum first landings, obtain two-sided estimates and
+  include a coprime modulus subject to the stated growth bounds.
+- M242–M245 bound the tail of the number of coefficient improvements.
+  M253–M255 give local dimension formulae using the M197, M219–M221
+  branch. M260–M261 impose the real bound on every competing path.
+  M265–M266 give decreasing sums and distinguish their limiting tests.
+- M246–M249 give a cycle odd range bound above 8/3 minus 2^(-32),
+  using exact finite inequalities and Lagarias for large denominators.
+- M250–M252 and M259 give random observations, local clock estimates
+  and a peak criterion for almost every inverse path at a fixed root.
+  M276 gives real interval bounds. M277 uses Weaver 19 v2 for S.
+- M262–M264 and M270 concern moving targets. M267–M269 separate
+  cycle and escape class masses by time-lag collision tests.
+- M271–M275 give critical parity threshold criteria and the upper
+  growth exponent from the positive-side deficit. M278–M280 relate
+  existence of a weak limit to existence of all individual growth rates.
+
+[Checks and dependencies](../research/notes/ordinary-traces-20261230/AUDIT_JA.md).
+The required limits are undetermined. H72, H112, H133 remain OPEN.
+proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

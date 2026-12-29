@@ -1,5 +1,17 @@
 # Failed and deprioritized approaches
 
+## Inferring a short interval lower bound from all parity words
+
+[M272](../research/notes/ordinary-traces-20261230/PARITY_JA.md) uses only about 3^(-n)
+of a complete binary residue system. The binomial law for the full
+period does not extend directly. The central test cannot distinguish a
+nontrivial cycle from the cycle of 1. The right test misses zero-rate
+escape. [M255](../research/notes/ordinary-traces-20261230/SPECTRUM_JA.md) and
+[M261](../research/notes/ordinary-traces-20261230/POSITIVE_JA.md) also show why all
+real entrance inequalities and fractional summability can leave a
+large set of ternary targets. None of these obstructions supplies
+an ordinary integer counterexample.
+
 ## Counting all possible cut entrances separately
 
 [M225](../research/notes/visitor-moments-20261230/PASSAGE_JA.md) stops at the first gain

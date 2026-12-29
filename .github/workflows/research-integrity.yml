@@ -69,6 +69,13 @@ jobs:
           tests/test_inverse_tails.py
           tests/test_cut_mass.py
           tests/test_visitor_moments.py
+          tests/test_ordinary_traces.py
+          tests/test_trace_defect.py
+          tests/test_trace_marks.py
+          tests/test_trace_peaks.py
+          tests/test_trace_positive.py
+          tests/test_trace_spectrum.py
+          tests/test_trace_tails.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

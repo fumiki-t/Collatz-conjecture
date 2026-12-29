@@ -1,5 +1,15 @@
 # Proof-oriented research roadmap
 
+[M272](../research/notes/ordinary-traces-20261230/PARITY_JA.md) isolates a one-sided
+lower bound at a single negative threshold. Test mechanisms that
+use the location of the representative in the actual initial interval.
+For escape alone, [M274](../research/notes/ordinary-traces-20261230/FASTCLOCK_JA.md)
+detects arbitrarily sparse exponential rises. A bound on all shorter
+initial segments excluding the central time scale would leave the
+last part of this test open. [M279](../research/notes/ordinary-traces-20261230/LIMITS_JA.md)
+identifies oscillating individual growth as an obstruction to weak
+convergence.
+
 [M225](../research/notes/visitor-moments-20261230/PASSAGE_JA.md) permits dependence across
 different times. Look for an actual common-source construction
 with enough varying ternary digits for this estimate to apply.

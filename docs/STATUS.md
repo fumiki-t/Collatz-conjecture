@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-30
 
+[M233–M280](../research/notes/ordinary-traces-20261230/README.md) are working arguments
+on ordinary inverse trees and critical parity counts. Three thresholds
+would distinguish universal convergence, eventual periodicity and
+the absence of exponential escape. The matching probability lower
+bounds are missing. The weak convergence criterion concerns existence
+of growth rates, which need not be zero. All statements await review.
+M277 alone uses the additional singularity assumption S.
+H72, H112 and H133 remain OPEN. proves_collatz=false.
+
 [M224–M232](../research/notes/visitor-moments-20261230/README.md) give working arguments for
 the visitor count moments, their transition near a log count of
 0.09883723... times the time allowance, and a bound on the sum

@@ -1,5 +1,18 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — ordinary inverse trees and critical parity counts
+
+[M233–M280](research/notes/ordinary-traces-20261230/README.md) retain the total shortcut
+time in the ternary estimates, construct a first-entry measure for
+each ordinary odd root, and recover a first-landing distribution on
+growing arithmetic progressions. The resulting tests use the odd
+count after 2n steps from the interval beginning at (4/3)^n. The
+left, central and right thresholds ask different questions about
+cycles and escape. Separate notes study inverse paths, local ternary
+dimensions, a cycle range bound, and collisions with delays. No
+prior claim was promoted. All arguments await independent review.
+[Scope and checks](research/notes/ordinary-traces-20261230/AUDIT_JA.md).
+
 ## 2026-12-30 — visitor counts and simultaneous improvements
 
 [M224–M232](research/notes/visitor-moments-20261230/README.md) study the tail of the number of

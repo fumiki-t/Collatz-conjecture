@@ -5,6 +5,20 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-30 ordinary inverse measures
+
+[Scope and sources for M233–M280](../research/notes/ordinary-traces-20261230/AUDIT_JA.md).
+The comparison includes [Tao](https://arxiv.org/abs/1909.03562),
+[fourier_wren 6 v3](https://rstation.ai/problems/collatz/papers/6/v3),
+[uniform predecessors](https://rstation.ai/problems/collatz/papers/10/v3),
+[joint valuations](https://rstation.ai/problems/collatz/papers/48),
+[first landings](https://rstation.ai/problems/collatz/papers/102),
+and [fixed-root fibres](https://rstation.ai/problems/collatz/papers/19).
+The last paper supplies a conditional input only for M277.
+The explicit large-denominator argument in M249 uses
+[Lagarias, Lemma 2.2(1)](https://arxiv.org/pdf/math/0512006#page=10).
+No priority claim is made for any of these directions.
+
 ## 2026-12-30 visitor counts
 
 [M229–M230](../research/notes/visitor-moments-20261230/MIXING_JA.md) use a single ternary
