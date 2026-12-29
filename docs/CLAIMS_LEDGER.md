@@ -667,6 +667,15 @@ odd-height ratios above 2.53124 for all nontrivial positive cycles and
 above 2.8 if r<2^2048. Uses M53–M56 and Lagarias Lemma 2.2 for large r.
 Finite checks locally cross-checked, no independent review. H133 OPEN.
 
+2026-12-29 [M59–M62](../research/notes/forward-phase-20261229/README.md) and
+[M63–M64](../research/notes/forward-phase-20261229/OPEN_JA.md) (OPEN working labels only).
+Sparse integer recurrences on phase intervals give proposed cycle odd-height
+ratios above 2.635 globally, above 2.999 for 2^512 <= r < 2^2048, and
+liminf at least 3. Dependencies vary by range (M53–57, Lagarias,
+BLS, explicit interval checks). Strides along convergents give separate
+necessary future-minimum rises on divergent paths, with no logarithm
+lower bound for the subsequence. Self-checks only. H72 and H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

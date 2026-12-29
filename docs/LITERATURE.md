@@ -7,6 +7,12 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+[M61–M62](../research/notes/forward-phase-20261229/README.md) uses the BLS theorem below
+for the asymptotic result and Lagarias for the all-denominator bound.
+[M64](../research/notes/forward-phase-20261229/OPEN_JA.md) uses BLS only for the optional estimate
+at every large height. Its subsequence statement uses elementary
+continued fractions. No algebraic height lower bound is required.
+
 Jeffrey C. Lagarias, [Ternary expansions of powers of 2](https://arxiv.org/pdf/math/0512006),
 Lemma 2.2 (1), p. 10. [M57–M58](../research/notes/cycle-phase-20261229/ALL_JA.md) uses its explicit
 lower bound for approximations to log base 3 of 2, with denominator p.

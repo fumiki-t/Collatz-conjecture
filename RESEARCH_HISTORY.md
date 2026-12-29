@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — sparse recurrences from synchronized sums
+
+[M59–M62](research/notes/forward-phase-20261229/README.md) uses a prime dilation argument
+and an independent interval implementation for 15-term sums.
+[M63–M64](research/notes/forward-phase-20261229/OPEN_JA.md) replaces the cycle average
+by shifts along convergent denominators. Seven new regressions.
+Independent mathematical review pending. proves_collatz=false.
+
 ## 2026-12-29 — stride two and small minima
 
 [M57–M58](research/notes/cycle-phase-20261229/ALL_JA.md) adds a sixteen-term argument for larger

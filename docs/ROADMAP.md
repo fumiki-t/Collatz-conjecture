@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M59–M64](../research/notes/forward-phase-20261229/README.md) bypasses the seven-slot pattern.
+Audit the sparse recurrence and [open-path argument](../research/notes/forward-phase-20261229/OPEN_JA.md).
+For wider ratios keep common phase flags across multiple simultaneous
+relations. For escape, seek control between the selected future minima.
+
 [M53–M56](../research/notes/cycle-phase-20261229/README.md) moves the cycle width problem to cancellation
 patterns involving a wrap of the reduced phase. Check the seven-slot
 pattern against actual synchronized rows. A formal cancellation alone

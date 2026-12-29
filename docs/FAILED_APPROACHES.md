@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Extending the forward bound with free controls
+
+[M59](../research/notes/forward-phase-20261229/README.md) needs a zero control on the upper interval.
+At the boundary x=1-theta, allowing u=3 takes Y=7 to 6 under f=4.
+This defeats the proposed next bound of 3 in one local step. The
+control need not be realizable by actual rows. Below the boundary
+the forced divisibility still works.
+
 ## Forbidding every adjacent nonzero digit
 
 [M53–M56](../research/notes/cycle-phase-20261229/README.md) retains the signed pair (3,-4). It cancels

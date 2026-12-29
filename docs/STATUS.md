@@ -9,6 +9,16 @@
 
 **Last updated:** 2026-12-29
 
+[M59–M62](../research/notes/forward-phase-20261229/README.md) (OPEN) proposes R>2.635 for
+all positive nontrivial cycles and liminf R>=3 for distinct cycles.
+[M63–M64](../research/notes/forward-phase-20261229/OPEN_JA.md) (OPEN) proposes infinitely many
+rises by each fixed factor below 3 within y^(1/3+epsilon) odd steps
+from future minima y of divergent paths. The seven regressions cover
+integer checks and synthetic data only. Review the prime dilation
+argument and both time orientations first. Independent control bounds
+break down at the phase cut. Seek simultaneous constraints on shared
+flags before trying wider bands. Neither branch is closed.
+
 [M57–M58](../research/notes/cycle-phase-20261229/ALL_JA.md) (OPEN) extends the finite case below
 m=2^35 and gives a proposed all-denominator bound above 2.53124
 using the explicit logarithm inequality. No cycle exclusion.
