@@ -11,7 +11,7 @@
 
 [M52](../research/notes/extra-steps-20261229/DENSITY_JA.md) (OPEN)
 bounds the share of actual integer lifts with a join within logarithmic
-extra time. The denominator includes all lifts, even outside the language.
+extra time. The same bound holds on a progression fixing the word.
 
 [M48–M51](../research/notes/extra-steps-20261229/README.md) (OPEN) treats extra odd steps beyond H.
 The uniform count concerns successful precisions H as sources vary.
