@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Counting the critical endpoint alone
+
+[M137](../research/notes/critical-prediction-20261229/LOWER_JA.md) shows why the central endpoint alone
+does not predict the worst unconditional success rate. Taking the
+odd count about a square root below its mean permits more rotations
+and gives order at least 1/n. The central endpoint on its own gives
+joint order n^(-3/2). Another loss comes from union over all thin
+windows. M134 uses two prescribed locations and a barrier crossing.
+
 ## Arbitrarily long prior words at critical drift
 
 [M130](../research/notes/frequency-blocks-20261229/FAST_JA.md) constructs an actual prior word of all

@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M133–M139](../research/notes/critical-prediction-20261229/README.md) calls for checking the first loss of
+precision, barrier crossing, stopped tilt and both endpoint laws.
+Try to track a common comparison set across successive times.
+The grids change even when the observed orbit is fixed.
+
 [M117–M131](../research/notes/frequency-blocks-20261229/README.md) asks for auditing two determinant
 arguments, averaging before and after observing the pair totals,
 and the common time in M122. Locate the transition between linear

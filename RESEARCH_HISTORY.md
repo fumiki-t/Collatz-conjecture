@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — critical prediction and consecutive odd positions
+
+[M133–M139](research/notes/critical-prediction-20261229/README.md) matches the critical lower bound from
+M131, proposes a different unconditional example and controls a sum
+over the past odd counts in any interval of length n. Nine finite
+regressions and a [self-audit](research/notes/critical-prediction-20261229/AUDIT_JA.md). OPEN,
+proves_collatz=false.
+
 ## 2026-12-29 — simultaneous frequency bounds and prior words
 
 [M117–M131](research/notes/frequency-blocks-20261229/README.md) uses a common frequency in many

@@ -9,6 +9,12 @@
 
 **Last updated:** 2026-12-29
 
+[M133–M139](../research/notes/critical-prediction-20261229/README.md) (OPEN) proposes matching upper and
+lower orders for critical prediction after an unrestricted past.
+For a sufficiently long future word the maximum is of order 1/n.
+At or above noncontraction the joint weighted probability is of
+order n^(-3/2). A fixed positive source still fits the bounds.
+
 [M117–M131](../research/notes/frequency-blocks-20261229/README.md) (OPEN) proposes an explicit power
 saving of 0.000006 from the binary entropy threshold at time 15n.
 Weaver's Theorem A already gives some power saving. An elementary

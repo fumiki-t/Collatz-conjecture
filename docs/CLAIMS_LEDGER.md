@@ -751,6 +751,13 @@ critical obstruction. The stronger bridge lower bound uses M73.
 Fifteen regressions, no independent audit or change to accepted
 claims. H72 and H133 OPEN.
 
+2026-12-29 [M133–M139](../research/notes/critical-prediction-20261229/README.md), OPEN working labels.
+One-window detection, a small rational congruence and a stopped
+change of measure give proposed matching 1/n critical prediction
+bounds for arbitrary past lengths. Joint noncontraction and success
+has worst order n^(-3/2). Includes sums over consecutive odd counts.
+Nine regression tests, self-audit only. H72 and H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;
