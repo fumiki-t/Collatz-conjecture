@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — odd-height ratios and reduced phases
+
+[M53–M56](research/notes/cycle-phase-20261229/README.md) extends the December 27 additive approach
+to adjacent ambiguities and separates its finite and asymptotic scopes.
+Five regression tests include a second denominator check and multiple
+phase representatives. Working proofs only.
+
 ## 2026-12-29 — counting actual lifts
 
 [M52](research/notes/extra-steps-20261229/DENSITY_JA.md) uses the shared

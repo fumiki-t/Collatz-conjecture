@@ -654,6 +654,13 @@ a finite-interval proportion, also conditional on a prescribed word.
 The H>=101 example relies on a finite screen, pending independent review.
 No individual-source or unlimited-time claim. No accepted row changed.
 
+2026-12-29 [M53–M56](../research/notes/cycle-phase-20261229/README.md) (OPEN working labels only).
+M53–M55 use reduced phases, pair cancellation and a real algebraic root
+to distinguish six-term sums under (1). M56 gives a proposed liminf
+2048/729 via BLS Theorem 1, and the bound above 14/5 for m>=2^35 and
+r<2^2048 via exact finite checks. H133 remains OPEN. No accepted status
+change or unconditional claim for every denominator.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

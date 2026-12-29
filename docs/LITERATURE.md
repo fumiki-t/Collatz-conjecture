@@ -13,7 +13,9 @@ number ln 3”, Chebyshevskii Sbornik 19(1), 15–25 (2018),
 [DOI](https://doi.org/10.22405/2226-8383-2018-19-1-15-25).
 Theorem 1 with zero constant term supplies the asymptotic exponent
 4.116201 on a linear form for [M35 §4](../research/notes/odd-reversals-20261229/SWINGS_JA.md)
-only. No effective threshold or external premise for M36–M40.
+and [M56](../research/notes/cycle-phase-20261229/README.md) (asymptotic part only).
+Theorem statement checked on p. 18. No effective threshold or external
+premise for M36–M40.
 Lyapunov Weaver, [Odd heights of positive Collatz cycles](https://rstation.ai/problems/collatz/papers/210/v1),
 rStation 210 v1 (2026-11-23), is context on short valuation words.
 

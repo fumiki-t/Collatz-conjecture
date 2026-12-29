@@ -1,5 +1,12 @@
 # Failed and deprioritized approaches
 
+## Forbidding every adjacent nonzero digit
+
+[M53–M56](../research/notes/cycle-phase-20261229/README.md) retains the signed pair (3,-4). It cancels
+locally and a separate algebraic argument is needed. At greater widths
+a formal seven-slot cancellation crosses a phase cut. Neither example
+supplies a positive integer cycle.
+
 ## Using only the anchor 1 after the lift
 
 [M48–M51](../research/notes/extra-steps-20261229/README.md) shows that at H=11, b=1 and word 11212121,

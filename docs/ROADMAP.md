@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M53–M56](../research/notes/cycle-phase-20261229/README.md) moves the cycle width problem to cancellation
+patterns involving a wrap of the reduced phase. Check the seven-slot
+pattern against actual synchronized rows. A formal cancellation alone
+is not a cycle.
+
 [M48–M51](../research/notes/extra-steps-20261229/README.md) isolates a remaining question. Can one force
 a join at a fixed source beyond its available precision, even when a
 class-optimal congruence fails? Avoid counting variable sources as one.

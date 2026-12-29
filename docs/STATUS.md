@@ -9,6 +9,11 @@
 
 **Last updated:** 2026-12-29
 
+[M53–M56](../research/notes/cycle-phase-20261229/README.md) (OPEN) handles adjacent cancellation for
+positive cycles. The proposed asymptotic odd-height ratio bound is
+2048/729. Its finite counterpart above 14/5 assumes m>=2^35 and reduced
+denominator r<2^2048.
+
 [M52](../research/notes/extra-steps-20261229/DENSITY_JA.md) (OPEN)
 bounds the share of actual integer lifts with a join within logarithmic
 extra time. The same bound holds on a progression fixing the word.
