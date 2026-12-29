@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Transferring a half-size join to an earlier source
+
+[M39](../research/notes/odd-reversals-20261229/PULLBACK_JA.md) halves a local odd source up to rounding.
+At 15 the first offending candidate is 17 from 35. At 25 the candidate
+9 from 19 cannot invert the previous exponent 2. These are the smallest
+odd starts for the two failures. Local joins survive, but unchanged
+exponents require ternary divisibility and admit only a bounded horizon
+from a fixed source. Do not multiply local coefficient gains.
+
 ## Assuming uniform sparsity across budgets at every site
 
 [M29](../research/notes/variable-budget-20261220/MODEL_JA.md) uses the

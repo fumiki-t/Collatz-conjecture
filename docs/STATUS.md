@@ -7,7 +7,15 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-20
+**Last updated:** 2026-12-29
+
+[M35–M40](../research/notes/odd-reversals-20261229/README.md) (OPEN working proofs)
+give disjoint excursions, positive frequency of bounded-length reversals
+under a polynomial occupancy condition, and exact limits on pulling a
+half-size competitor back through the original odd exponents. At 15 and
+25 two shortcuts fail. Next test changed exponents at the first blocked
+inverse step. No promotion, no general supply at a fixed source, and no
+cycle exclusion.
 
 [M29–M34](../research/notes/variable-budget-20261220/README.md) (working proofs):
 in the one-extra-odd model, dense success across budgets at one site forces

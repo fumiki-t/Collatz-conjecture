@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[Ordered reversals](../research/notes/odd-reversals-20261229/README.md) give local
+improvements under low-height occupancy. Determine the least cost of
+changing earlier exponents when the same-prefix pullback fails. Keep
+positivity and the first join, including the 15 and 25 controls.
+
 [Variable-budget rigidity](../research/notes/variable-budget-20261220/README.md):
 target sparse isolated improvements. Linear concentration would force a
 long short-period factor; neither its necessity for a fixed-source gain

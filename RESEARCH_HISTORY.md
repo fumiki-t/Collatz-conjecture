@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — ordered reversals and half-size joins
+
+[M35–M40](research/notes/odd-reversals-20261229/README.md) separate the number of
+local gains from their reach at a fixed root. Seven new finite controls
+and a replay of the disjoint-excursion calculations. Working proofs only.
+
 ## 2026-12-20 — variable odd budgets on a single orbit
 
 [M29–M34](research/notes/variable-budget-20261220/README.md) distinguish

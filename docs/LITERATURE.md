@@ -5,6 +5,18 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-29 working notes
+
+I. V. Bondareva, M. Yu. Luchin and V. Kh. Salikhov, “Symmetrized
+polynomials in a problem of estimating of the irrationality measure of
+number ln 3”, Chebyshevskii Sbornik 19(1), 15–25 (2018),
+[DOI](https://doi.org/10.22405/2226-8383-2018-19-1-15-25).
+Theorem 1 with zero constant term supplies the asymptotic exponent
+4.116201 on a linear form for [M35 §4](../research/notes/odd-reversals-20261229/SWINGS_JA.md)
+only. No effective threshold or external premise for M36–M40.
+Lyapunov Weaver, [Odd heights of positive Collatz cycles](https://rstation.ai/problems/collatz/papers/210/v1),
+rStation 210 v1 (2026-11-23), is context on short valuation words.
+
 ## Foundational and structural
 
 Yuri Bilu, “The many faces of the subspace theorem [after Adamczewski,

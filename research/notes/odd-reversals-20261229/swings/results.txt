@@ -1,0 +1,5 @@
+n, R, optional positions, distinct starts: 24 9/4 4 16
+n, R, optional positions, distinct starts: 24 8/3 10 1024
+n, R, optional positions, distinct starts: 24 3 14 16384
+{'gap_rows': 112722, 'chains': 44811, 'max_k': 19, 'long_chains': 44721, 'packing_dp_checks': 998, 'integer_prefixes': 3999}
+reversal extraction, paths with R, groups, successes: 26853 1791 1791

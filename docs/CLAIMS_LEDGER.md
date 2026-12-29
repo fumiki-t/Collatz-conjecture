@@ -623,6 +623,13 @@ spacing. H112, H72, H133 and accepted rows unchanged.
 working labels only. Variable-budget concentration, rational models and
 fixed-source frequency consequences. H72/H112/H133 and accepted rows unchanged.
 
+2026-12-29 [M35–M40](../research/notes/odd-reversals-20261229/README.md) (OPEN working
+labels only). M35 disjoint excursions, M36–M38 ordered markers at bounded
+total cost, M39–M40 same-prefix limits on half-size joins. First written
+and self-checked 2026-12-29. M35 §4 uses the external logarithm bound in
+LITERATURE.md. M36–M40 are elementary. Counterexamples 15 and 25 are in
+M39. H112/H72/H133 remain OPEN. No accepted row changed.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;
