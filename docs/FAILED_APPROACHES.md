@@ -1,5 +1,15 @@
 # Failed and deprioritized approaches
 
+## Uniform critical decay and matching after coalescence
+
+[M96](../research/notes/separation-20261229/PHASE_JA.md) gives an infinite family against uniform
+superpolynomial decay over all odd frequencies and bounded pair-count
+weights. At a power of three an entire bridge has a small real phase.
+This leaves the unweighted problem and the small frequencies separate.
+[M91](../research/notes/separation-20261229/MATCH_JA.md) excludes equal states in a matched pair.
+The starts 1 and 4 agree after one step, so a bound for arbitrary
+different starts with unrestricted matching is false.
+
 ## Counting a large phase as persistent cancellation
 
 [M83](../research/notes/horizon-20261229/FOURIER_JA.md) records a local drop from 1027/4096 to

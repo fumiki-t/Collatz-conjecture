@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — ordered matches and all odd frequencies
+
+[M91–M97](research/notes/separation-20261229/README.md) proposes a lower bound on deletions
+in ordered parity matches, a positive-drift Fourier bound, a critical
+obstruction and an application to arbitrary odd progressions.
+Ten exact regressions, OPEN, proves_collatz=false.
+
 ## 2026-12-29 — critical parity Fourier estimates and rapid growth
 
 [M82–M90](research/notes/horizon-20261229/README.md) proposes new log savings for translated

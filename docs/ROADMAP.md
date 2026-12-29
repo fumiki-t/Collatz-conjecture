@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M91–M97](../research/notes/separation-20261229/README.md) raises two questions. Can actual forward
+or inverse paths force enough matches between distinct states to
+contradict M91? Can critical Fourier estimates handle the unweighted
+resonant frequencies? The counterexample uses a restricted event.
+
 [M82–M90](../research/notes/horizon-20261229/README.md) calls for checking both signs in the
 critical Fourier proof and the valuation gaps for changing periods.
 If M86 stands, the dense case of M76 cannot persist at large scales.

@@ -706,6 +706,14 @@ periodic pieces with varying periods. Prior rise-group work already
 implies the even-step corollary. Twelve new regressions. No independent
 audit, no accepted claim changes. H72 and H133 OPEN.
 
+2026-12-29 [M91–M97](../research/notes/separation-20261229/README.md) (OPEN working labels only).
+M91–M94 propose a common subsequence deficit for matchings of
+distinct integer states, including off-diagonal self matches.
+M95–M97 propose all-odd-frequency bounds for increasing and critical
+Bernoulli parity weights, a critical weighted obstruction and a
+progression count. Ten finite regressions. No independent audit,
+no accepted status changes. H72 and H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

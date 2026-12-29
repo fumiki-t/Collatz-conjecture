@@ -9,6 +9,14 @@
 
 **Last updated:** 2026-12-29
 
+[M91–M97](../research/notes/separation-20261229/README.md) (OPEN) compares parity words of two
+integer trajectories allowing deletions and forbidding equal states
+in matched pairs. A separate calculation treats arbitrary odd
+frequencies and identifies an obstruction for weighted critical
+decay. Audit the two-direction elimination, the change of coordinates
+and the clipped terminal time. No positive even density, individual
+escape exclusion or cycle exclusion.
+
 [M82–M90](../research/notes/horizon-20261229/README.md) (OPEN) proposes a Fourier estimate for
 the critical Bernoulli parity law, then a translated interval count
 that would exclude the high-visit premise of M76. Audit the first
