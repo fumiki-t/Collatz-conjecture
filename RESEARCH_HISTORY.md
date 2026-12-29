@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — counting actual lifts
+
+[M52](research/notes/extra-steps-20261229/DENSITY_JA.md) uses the shared
+affine cut to sum over small inputs and exponents without a factor for
+the number of words. The logarithmic cutoff controls rounding errors.
+
 ## 2026-12-29 — extra odd steps
 
 [M48–M51](research/notes/extra-steps-20261229/README.md) gives a class minimum and a weighted count

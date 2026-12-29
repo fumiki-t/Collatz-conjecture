@@ -9,6 +9,10 @@
 
 **Last updated:** 2026-12-29
 
+[M52](../research/notes/extra-steps-20261229/DENSITY_JA.md) (OPEN)
+bounds the share of actual integer lifts with a join within logarithmic
+extra time. The denominator includes all lifts, even outside the language.
+
 [M48–M51](../research/notes/extra-steps-20261229/README.md) (OPEN) treats extra odd steps beyond H.
 The uniform count concerns successful precisions H as sources vary.
 The finite screen at eight extra steps is not an all-budget theorem.
