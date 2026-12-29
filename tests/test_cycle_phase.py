@@ -97,3 +97,51 @@ def test_independent_farey_brackets():
         assert h*u-l*v == 1
         gap = Q(h, v)-hi
         assert gap > min(Q(1, 2**36), Q(1024**6, 2**(6*i+1)))
+
+
+def test_stride_two():
+    assert [(a,b) for a in range(1,17) for b in range(-16,17)
+            if (8*a+9*b)%243 == 0] == [(9,-8)]
+    assert Q(2, 2**24) < 1-Q(253124,100000)/Q(81,32)
+    assert 24*16**16 < 32**16
+    assert 16*30+23 < 2048
+
+
+def test_small_minima_binary():
+    # Reveal low bits of S, one shortcut at a time. Test band violations
+    # only at odd inputs. A difference of affine forms has endpoint extrema.
+    stack = [(0, 0, 1, 0)]
+    direct = 0
+    while stack:
+        k, x, multiplier, y = stack.pop()
+        if k == 35:
+            direct += 1
+            while not y % 2:
+                assert y > 0
+                y //= 2
+            for _ in range(100):
+                if y < x or 5*y > 14*x:
+                    break
+                y = 3*y+1
+                while y % 2 == 0:
+                    y //= 2
+            else:
+                raise AssertionError(x)
+            continue
+        for bit in (0,1):
+            a = x+(bit << k)
+            b = y+multiplier*bit
+            if k == 0 and bit == 0:
+                continue
+            if b % 2:
+                j0 = int(a == 1)
+                j1 = (1 << (34-k))-1
+                if j0 > j1:
+                    continue
+                ends = [(a+(j << (k+1)), b+2*multiplier*j) for j in (j0,j1)]
+                if all(z < t for t,z in ends) or all(5*z > 14*t for t,z in ends):
+                    continue
+                stack.append((k+1,a,3*multiplier,(3*b+1)//2))
+            else:
+                stack.append((k+1,a,multiplier,b//2))
+    assert direct > 0

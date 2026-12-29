@@ -7,6 +7,10 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+Jeffrey C. Lagarias, [Ternary expansions of powers of 2](https://arxiv.org/pdf/math/0512006),
+Lemma 2.2 (1), p. 10. [M57–M58](../research/notes/cycle-phase-20261229/ALL_JA.md) uses its explicit
+lower bound for approximations to log base 3 of 2, with denominator p.
+
 I. V. Bondareva, M. Yu. Luchin and V. Kh. Salikhov, “Symmetrized
 polynomials in a problem of estimating of the irrationality measure of
 number ln 3”, Chebyshevskii Sbornik 19(1), 15–25 (2018),

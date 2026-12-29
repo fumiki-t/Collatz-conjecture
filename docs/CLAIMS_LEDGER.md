@@ -661,6 +661,12 @@ to distinguish six-term sums under (1). M56 gives a proposed liminf
 r<2^2048 via exact finite checks. H133 remains OPEN. No accepted status
 change or unconditional claim for every denominator.
 
+2026-12-29 [M57–M58](../research/notes/cycle-phase-20261229/ALL_JA.md) (OPEN working labels only).
+A small-minimum check and stride-two cancellation give proposed strict
+odd-height ratios above 2.53124 for all nontrivial positive cycles and
+above 2.8 if r<2^2048. Uses M53–M56 and Lagarias Lemma 2.2 for large r.
+Finite checks locally cross-checked, no independent review. H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

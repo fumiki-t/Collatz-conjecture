@@ -9,6 +9,10 @@
 
 **Last updated:** 2026-12-29
 
+[M57–M58](../research/notes/cycle-phase-20261229/ALL_JA.md) (OPEN) extends the finite case below
+m=2^35 and gives a proposed all-denominator bound above 2.53124
+using the explicit logarithm inequality. No cycle exclusion.
+
 [M53–M56](../research/notes/cycle-phase-20261229/README.md) (OPEN) handles adjacent cancellation for
 positive cycles. The proposed asymptotic odd-height ratio bound is
 2048/729. Its finite counterpart above 14/5 assumes m>=2^35 and reduced

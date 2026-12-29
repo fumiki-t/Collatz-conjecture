@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — stride two and small minima
+
+[M57–M58](research/notes/cycle-phase-20261229/ALL_JA.md) adds a sixteen-term argument for larger
+denominators. The direct odd-word screen has 1024 leaves checked by
+iteration, with an additional binary traversal in the test file.
+
 ## 2026-12-29 — odd-height ratios and reduced phases
 
 [M53–M56](research/notes/cycle-phase-20261229/README.md) extends the December 27 additive approach
