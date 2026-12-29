@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — simultaneous frequency bounds and prior words
+
+[M117–M131](research/notes/frequency-blocks-20261229/README.md) uses a common frequency in many
+separate blocks, with a proposed explicit improvement at time 15n,
+an elementary selected-scale argument, and a critical counterexample
+to arbitrary-past prediction. Fifteen regressions, OPEN,
+proves_collatz=false.
+
 ## 2026-12-29 — frequency of local peaks and reciprocal loss
 
 [M106–M116](research/notes/local-peaks-20261229/README.md) counts excursions by height,

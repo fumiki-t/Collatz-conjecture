@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+[M117–M131](../research/notes/frequency-blocks-20261229/README.md) asks for auditing two determinant
+arguments, averaging before and after observing the pair totals,
+and the common time in M122. Locate the transition between linear
+and exponential prior word lengths in the critical case. M130 rules
+out a universal extension to every past length.
+
 [M106–M116](../research/notes/local-peaks-20261229/README.md) calls for checking the variable floor,
 trimming, overlap at 9/2 and reciprocal weights. Test simultaneous
 congruences at many high positions using both flanking words.

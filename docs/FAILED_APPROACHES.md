@@ -1,5 +1,16 @@
 # Failed and deprioritized approaches
 
+## Arbitrarily long prior words at critical drift
+
+[M130](../research/notes/frequency-blocks-20261229/FAST_JA.md) constructs an actual prior word of all
+ones whose image progression cancels the factor at a chosen final
+odd count. The exponentially small upper bound in M120 cannot
+survive arbitrary such histories. In the local test, b=507 and
+pair totals 2,2,0 give identical records at frequencies zero and
+one. A separate obstruction to pointwise conditioning is a single
+00 pair with no orientation choice. Retain the average in M120
+and the strictly supercritical range in M129.
+
 ## Counting ternary positions in pairs
 
 [M107](../research/notes/local-peaks-20261229/COUNT_JA.md) must allow five pairs when the first

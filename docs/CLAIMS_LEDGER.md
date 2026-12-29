@@ -736,6 +736,16 @@ M115–M116 extend the range via overlapping pairs and finite matrices.
 Twelve regressions, no independent audit or change to accepted claims.
 H72 and H133 OPEN.
 
+2026-12-29 [M117–M131](../research/notes/frequency-blocks-20261229/README.md), OPEN working labels only.
+M117–M119 bound a sum over frequencies via Schlickewei. M120–M121
+treat prediction and large odd counts after a specified past.
+M122–M124 would improve the occupancy exponent by 0.000006.
+M125–M127 give an elementary selected-scale variant, M128–M131
+an elementary arbitrary-past result above critical drift and a
+critical obstruction. The stronger bridge lower bound uses M73.
+Fifteen regressions, no independent audit or change to accepted
+claims. H72 and H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

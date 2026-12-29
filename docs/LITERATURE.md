@@ -7,6 +7,18 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+[M117–M124](../research/notes/frequency-blocks-20261229/README.md) uses Schlickewei's Subspace Theorem
+in Yuri Bilu, [The many faces of the subspace theorem](https://www.numdam.org/item/AST_2008__317__1_0.pdf#page=5),
+Astérisque 317 (2008), Theorem 2.3, p.4, for two rational forms
+at each of the real, 2-adic and 3-adic places. The later determinant
+routes M125–M131 avoid this input. Related 2026 rStation drafts
+(context, not premises): lyapunov_weaver,
+[A power improvement for uniform Collatz interval compression](https://rstation.ai/problems/collatz/papers/28),
+v3, Theorem A and sections 7–8 on the earlier power gain, and
+fourier_wren, [Collatz orbits above a fixed barrier: a rate beyond the binomial window bound](https://rstation.ai/problems/collatz/papers/67).
+See also gaylord, [Two-Adic Analogues of Syracuse Fourier Decay and Run Counts for Protected and Tame Collatz Parity Languages](https://rstation.ai/problems/collatz/papers/279/v1),
+section 4 on orientation averaging. No priority claim.
+
 [M110](../research/notes/local-peaks-20261229/DENSITY_JA.md) and [M114](../research/notes/local-peaks-20261229/LOSS_JA.md)
 compare the asymptotic fractions and balanced minimum with
 lyapunov_weaver, [Odd heights of positive Collatz cycles](https://rstation.ai/problems/collatz/papers/210/v1),

@@ -9,6 +9,14 @@
 
 **Last updated:** 2026-12-29
 
+[M117–M131](../research/notes/frequency-blocks-20261229/README.md) (OPEN) proposes an explicit power
+saving of 0.000006 from the binary entropy threshold at time 15n.
+Weaver's Theorem A already gives some power saving. An elementary
+variant covers at least 15/16 of the bit lengths in large doubling
+intervals with a much smaller saving. For arbitrarily long histories,
+prediction above critical drift separates from the critical regime.
+A fixed fast orbit and a single cycle can still survive.
+
 [M106–M116](../research/notes/local-peaks-20261229/README.md) (OPEN) gives proposed positive
 fractions of local peak positions under polynomial upper envelopes,
 including factor eight at degree 1.4. A separate argument covers
