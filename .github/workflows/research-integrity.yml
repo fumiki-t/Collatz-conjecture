@@ -46,6 +46,9 @@ jobs:
           tests/test_synchronized_shadow.py
           tests/test_safe_root_frontier.py
           tests/test_safe_root_boundaries.py
+          tests/test_odd_reversals.py
+          tests/test_odd_transport.py
+          tests/test_prefix_audit.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS
