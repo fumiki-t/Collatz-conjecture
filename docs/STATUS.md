@@ -9,6 +9,12 @@
 
 **Last updated:** 2026-12-29
 
+[M72](../research/notes/linked-sums-20261229/FOUR_JA.md) (OPEN) supplies separate integer rows
+in bands of each fixed ratio above 4. Their pair sums agree at both
+ends despite a first reverse difference proportional to 3/8. Do not
+try to exclude this carry from local row integrality. Exploit common
+orbit membership or the size of the initial values instead.
+
 [M65–M71](../research/notes/linked-sums-20261229/README.md) (OPEN) proposes an occupancy bound
 forcing peaks by each fixed factor below 4 on divergent odd paths
 of growth O(i^2.45). The [cycle argument](../research/notes/linked-sums-20261229/PEAKS_JA.md)

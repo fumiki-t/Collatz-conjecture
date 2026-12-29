@@ -686,6 +686,12 @@ for liminf at least 4. M71 uses exact rational checks for R>4-r^(-1/12)
 when 2^512 <= r < 2^2048. Eight local tests. No independent audit, no
 change to accepted claims or the all-denominator bound. H72 and H133 OPEN.
 
+2026-12-29 [M72](../research/notes/linked-sums-20261229/FOUR_JA.md) (OPEN working label only).
+For every fixed R>4 a proposed family of distinct positive orbit fragments
+with separate starts defeats binary reverse cancellation in typical
+two-sums. Two self-tests. The same-orbit question is open. No change
+to M65–M71 or to accepted claims.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

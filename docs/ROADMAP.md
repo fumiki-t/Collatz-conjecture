@@ -1,5 +1,9 @@
 # Proof-oriented research roadmap
 
+[M72](../research/notes/linked-sums-20261229/FOUR_JA.md) realizes the three-choice obstruction
+with actual positive rows. Investigate whether the common time shifts
+of one orbit prevent the same five-step choices from recurring.
+
 [M65–M71](../research/notes/linked-sums-20261229/README.md) reaches each fixed ratio below 4
 for selected growth classes. Audit the common-root proof separately
 from the shorter cycle argument. Seek simultaneous constraints on

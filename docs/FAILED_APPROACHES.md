@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Local integrality at three exponent choices
+
+[M72](../research/notes/linked-sums-20261229/FOUR_JA.md) uses 11213, 12221 and 21113. Their
+affine constants 251,431,341 have equal pair sums, while the last
+weights differ by 3/8. Distinct positive paths can share these sums
+on both sides of many blocks for any fixed ratio above 4. This rules
+out a row-only argument. Simultaneous shifts on one path remain open.
+
 ## Applying binary cancellation with three exponent choices
 
 [M65](../research/notes/linked-sums-20261229/README.md) needs adjacent powers of two. Three levels

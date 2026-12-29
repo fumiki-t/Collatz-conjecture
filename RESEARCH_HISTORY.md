@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — integer examples across the fourfold boundary
+
+[M72](research/notes/linked-sums-20261229/FOUR_JA.md) adds an independent-start obstruction
+and checks 81 words over 86 odd transitions. All 7,047 observed
+odd values differ. The example is local. proves_collatz=false.
+
 ## 2026-12-29 — simultaneous sums and peaks in odd trajectories
 
 [M65–M71](research/notes/linked-sums-20261229/README.md) compares additive relations via common
