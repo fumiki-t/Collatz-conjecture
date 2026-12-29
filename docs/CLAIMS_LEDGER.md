@@ -885,6 +885,36 @@ No prior claim status changes. First introduced in this note series.
 The required limits are undetermined. H72, H112, H133 remain OPEN.
 proves_collatz=false.
 
+2026-12-30 [M281–M304](../research/notes/critical-moments-20261230/README.md), first introduced here.
+All OPEN. Working arguments under the hypotheses of each linked
+note, awaiting independent mathematical review. No prior status change.
+
+- [M281–M282](../research/notes/critical-moments-20261230/STOP_JA.md) use M233, M251 and the M256
+  counting argument for a marked path stopped on reaching a low odd.
+  [M283](../research/notes/critical-moments-20261230/LARGE_JA.md) bounds large deviations by multiplicity.
+  [M284–M285](../research/notes/critical-moments-20261230/PATH_JA.md) combine the two estimates for the
+  maximal deviation and apply M278 to the actual moments.
+- [M286–M289](../research/notes/critical-moments-20261230/BIT_JA.md) separate a fair half and the smoothed
+  forward traces of fixed roots using the inverse clock and M262.
+  [M290–M292](../research/notes/critical-moments-20261230/UNIFORM_JA.md) retain the real phase, exclude
+  equality on each escaping root and obtain the uniform initial
+  interval criterion. The needed upper estimate is open.
+- [M293–M294](../research/notes/critical-moments-20261230/MODERATE_JA.md) use M234 and the unmarked M282
+  error for the left tail at offsets tending to infinity below log n.
+- [M295–M297](../research/notes/critical-moments-20261230/PULSE_JA.md) study signed inverse differences and
+  the moving locations of threshold exceedances. The square case uses
+  the distinct-orbit bound. The linear case also uses M237 and M262–263.
+- [M298–M301](../research/notes/critical-moments-20261230/CYCLE_JA.md) use a factorial inequality, rational
+  integrals, an eight-term carry argument, M61, M67, M246–M248 and
+  entropy to derive an odd cycle ratio above 2.80932.
+- [M302–M303](../research/notes/critical-moments-20261230/ATOM_JA.md) use the explicit finite-product bound
+  given there, M234–M238, M252 and M276 to amplify contributions of
+  periodic points. [M304](../research/notes/critical-moments-20261230/WITNESS_JA.md) uses a single joint atom,
+  with an elementary finite equivalence as well as a limit formula.
+
+[Self-checks, scope and finite controls](../research/notes/critical-moments-20261230/AUDIT_JA.md).
+H72, H112 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

@@ -1,5 +1,17 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — one-bit tests and cycle witnesses
+
+[M281–M304](research/notes/critical-moments-20261230/README.md) compare
+observations up to the first small odd term with a random walk
+and separate the contribution of forward paths at a single time.
+They propose a criterion on the full initial interval, exact
+tracking of positive inverse differences, a stronger uniform
+range restriction on cycles, and a local count with a lower
+bound proportional to the total length of nontrivial cycles.
+[Scope and checks](research/notes/critical-moments-20261230/AUDIT_JA.md).
+All statements await independent review. proves_collatz=false.
+
 ## 2026-12-30 — ordinary inverse trees and critical parity counts
 
 [M233–M280](research/notes/ordinary-traces-20261230/README.md) retain the total shortcut

@@ -5,6 +5,15 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-30 stopped paths and output parity
+
+[Background for M281–M304](../research/notes/critical-moments-20261230/AUDIT_JA.md). See the distinct
+objectives of [first-landing atom bounds](https://rstation.ai/problems/collatz/papers/102),
+[time scales](https://rstation.ai/problems/collatz/papers/7/v3)
+and [parent and child deadline losses](https://rstation.ai/problems/collatz/papers/275).
+The new cycle argument supplies its own explicit two-logarithm estimate.
+No claim of priority or change to earlier source classifications.
+
 ## 2026-12-30 ordinary inverse measures
 
 [Scope and sources for M233–M280](../research/notes/ordinary-traces-20261230/AUDIT_JA.md).

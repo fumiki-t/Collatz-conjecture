@@ -1,5 +1,16 @@
 # Proof-oriented research roadmap
 
+[M292](../research/notes/critical-moments-20261230/UNIFORM_JA.md) asks for an upper bound on the lower limit
+of an odd count after about 4.82 shortcut steps per input bit.
+Study the exact signed discrepancy of the first 2^k inputs and
+its change when one more input bit is added. Keep the offset of
+the origin. An estimate before the last square-root time interval
+would leave the problem open. [M297](../research/notes/critical-moments-20261230/PULSE_JA.md) singles out
+the cancellation needed along a persistent positive difference.
+[M304](../research/notes/critical-moments-20261230/WITNESS_JA.md) also turns the cycle question into an
+upper bound on the frequency of one joint event. Seek a direct
+o(1/sqrt(n)) estimate, retaining the two following odd bits.
+
 [M272](../research/notes/ordinary-traces-20261230/PARITY_JA.md) isolates a one-sided
 lower bound at a single negative threshold. Test mechanisms that
 use the location of the representative in the actual initial interval.

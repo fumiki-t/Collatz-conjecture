@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-30
 
+[M281–M304](../research/notes/critical-moments-20261230/README.md) are working arguments. The central
+[one-bit criterion](../research/notes/critical-moments-20261230/UNIFORM_JA.md) uses all integers from 1
+through 2^k. It would suffice to show that the lower limit of the
+odd output fraction is at most one half. A proposed separate
+[cycle test](../research/notes/critical-moments-20261230/WITNESS_JA.md) uses one pair of odd counts.
+The [odd range bound](../research/notes/critical-moments-20261230/CYCLE_JA.md) exceeds 2.80932.
+Independent review is pending. No status changes. H72, H112 and
+H133 remain OPEN. proves_collatz=false.
+
 [M233–M280](../research/notes/ordinary-traces-20261230/README.md) are working arguments
 on ordinary inverse trees and critical parity counts. Three thresholds
 would distinguish universal convergence, eventual periodicity and

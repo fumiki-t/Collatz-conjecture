@@ -1,5 +1,18 @@
 # Failed and deprioritized approaches
 
+## Expecting a fair last bit after replacing the source weights
+
+[M290–M291](../research/notes/critical-moments-20261230/UNIFORM_JA.md) require the fractional phase
+of the arrival time. Changing the sampling law to uniform
+reweights some arrivals almost threefold relative to others.
+A lower bound on the odd frequency of an escaping path by
+itself gives exactly the trivial contribution in the worst
+arrangement. Two distinct inverse branches prevent equality.
+The reverse bound remains open. The [finite table](../research/notes/critical-moments-20261230/bit_counts.csv)
+also refutes an eventual-sign argument starting at k=5 or
+k=13. [M288](../research/notes/critical-moments-20261230/BIT_JA.md) gives a limiting distance of one half
+from fair words in the stated range even under convergence to 1.
+
 ## Inferring a short interval lower bound from all parity words
 
 [M272](../research/notes/ordinary-traces-20261230/PARITY_JA.md) uses only about 3^(-n)
