@@ -7,6 +7,15 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+[M110](../research/notes/local-peaks-20261229/DENSITY_JA.md) and [M114](../research/notes/local-peaks-20261229/LOSS_JA.md)
+compare the asymptotic fractions and balanced minimum with
+lyapunov_weaver, [Odd heights of positive Collatz cycles](https://rstation.ai/problems/collatz/papers/210/v1),
+Theorems 1–2 (rStation draft, 2026). The baseline input is
+[Bondareva, Luchin and Salikhov (2018)](https://doi.org/10.22405/2226-8383-2018-19-1-15-25),
+Theorem 1 on p.18 with constant coefficient zero. The stronger
+rows use the distinct L3 and L2 inputs described below. No priority
+claim or independent audit of the external proofs.
+
 [M104](../research/notes/difference-code-20261229/CONSEQUENCES_JA.md) imports the exponent-three statement
 for log(3)/log(2) in Gregory V. Chudnovsky,
 [Irrationality exponents of logarithmic numbers: Values, quotients, and graded approximation](https://arxiv.org/pdf/2610.28079#page=36),

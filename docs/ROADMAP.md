@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M106–M116](../research/notes/local-peaks-20261229/README.md) calls for checking the variable floor,
+trimming, overlap at 9/2 and reciprocal weights. Test simultaneous
+congruences at many high positions using both flanking words.
+A density of high positions alone supplies no contradiction.
+
 [M99–M105](../research/notes/difference-code-20261229/README.md) calls for auditing the two positive
 roots, the coincident case and the selected heights. Try to allow
 a sparse set of three-choice positions without claiming the

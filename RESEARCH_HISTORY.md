@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — frequency of local peaks and reciprocal loss
+
+[M106–M116](research/notes/local-peaks-20261229/README.md) counts excursions by height,
+controls local peaks and gives proposed asymptotic bounds on
+cycle minima. Includes arbitrary-factor estimates near the
+visit exponent. Twelve regressions, OPEN, proves_collatz=false.
+
 ## 2026-12-29 — integer differences and short denominators
 
 [M99–M105](research/notes/difference-code-20261229/README.md) combines a difference-code count with

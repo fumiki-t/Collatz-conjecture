@@ -9,6 +9,14 @@
 
 **Last updated:** 2026-12-29
 
+[M106–M116](../research/notes/local-peaks-20261229/README.md) (OPEN) gives proposed positive
+fractions of local peak positions under polynomial upper envelopes,
+including factor eight at degree 1.4. A separate argument covers
+arbitrary factors near the visit exponent. The cycle estimates with
+the 2018 logarithm bound are asymptotic, including a proposed upper
+limit 0.9653 for the minimum relative to the balanced rational
+minimum. Fast escape and nontrivial cycles remain open.
+
 [M99–M105](../research/notes/difference-code-20261229/README.md) (OPEN) proposes a selected-scale
 bound of power 0.3165 for low visits per peak. It would require
 infinitely many peaks of any fixed ratio below four under polynomial

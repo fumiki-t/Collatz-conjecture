@@ -727,6 +727,15 @@ segments with a nondecreasing endpoint and cycles (the ratio conclusion
 imports L3). M105 alone assumes L2. Eleven exact regressions. No
 independent audit or change to accepted claims. H72 and H133 OPEN.
 
+2026-12-29 [M106–M116](../research/notes/local-peaks-20261229/README.md), OPEN working labels only.
+M106–M108 count weighted valuation windows with varying floors.
+M109 bounds local peak density. M110 and M114 apply to contracting
+paths and cycles, with separate BLS, L3 and L2 inputs. M111–M113
+bound four-sided failures and occupation of moving log bands.
+M115–M116 extend the range via overlapping pairs and finite matrices.
+Twelve regressions, no independent audit or change to accepted claims.
+H72 and H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

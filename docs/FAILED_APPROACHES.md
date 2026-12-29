@@ -1,5 +1,15 @@
 # Failed and deprioritized approaches
 
+## Counting ternary positions in pairs
+
+[M107](../research/notes/local-peaks-20261229/COUNT_JA.md) must allow five pairs when the first
+symbol ranges over 0,1,2 and the second over 0,1 with no increase.
+The extra pair 21 prevents a bound of four without looking back.
+Grouping a separate predecessor works up to 9/2. Above this ratio
+the preceding position can itself end a pair, e.g. folded factor
+6/5 with predecessor 8/5 at ratio 5. [M115](../research/notes/local-peaks-20261229/WIDE_JA.md)
+retains the last-symbol proportions instead.
+
 ## Distinct pair sums on open paths
 
 [M99–M102](../research/notes/difference-code-20261229/README.md) uses a dichotomy. The trajectory from
