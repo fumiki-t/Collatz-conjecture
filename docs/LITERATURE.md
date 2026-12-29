@@ -7,6 +7,21 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+[M104](../research/notes/difference-code-20261229/CONSEQUENCES_JA.md) imports the exponent-three statement
+for log(3)/log(2) in Gregory V. Chudnovsky,
+[Irrationality exponents of logarithmic numbers: Values, quotients, and graded approximation](https://arxiv.org/pdf/2610.28079#page=36),
+arXiv:2610.28079 (2026), Theorem 11.1. External preprint, theorem
+statement checked, proof and formal build not independently audited.
+M105 separately uses the L2 hypothesis in M70. No exponent input in M103.
+
+Related work (context only): Stefano Della Fiore,
+[Sharper upper bounds for q-ary and constant-weight B2 codes](https://arxiv.org/abs/2603.27639)
+(2026), section IV on the prefix-suffix method. Compare lyapunov_weaver,
+[Source counts and additive expansion for narrow Collatz cycles](https://rstation.ai/problems/collatz/papers/145/v1)
+and [Odd heights of positive Collatz cycles](https://rstation.ai/problems/collatz/papers/210/v1)
+(rStation drafts, 2026), for the overlap in pair counting, the L3
+reference and the nondecreasing-endpoint class. No priority claim.
+
 [M82–M84](../research/notes/horizon-20261229/FOURIER_JA.md) uses Yann Bugeaud,
 [Estimates for linear forms in logarithms, Theorem G](https://www.birs.ca/workshops/2012/12ss131/files/bugeaud_LFL.pdf#page=6)
 for Yu's p-adic estimate with two rational bases, and

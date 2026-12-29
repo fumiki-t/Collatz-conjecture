@@ -58,6 +58,7 @@ jobs:
           tests/test_horizon_escape.py
           tests/test_match_phase.py
           tests/test_match_height.py
+          tests/test_difference_code.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

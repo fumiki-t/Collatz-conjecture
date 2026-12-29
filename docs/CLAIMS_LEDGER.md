@@ -719,6 +719,14 @@ Binary length and a harmonic sum bound ordered matches, with
 explicit constants and a local height estimate. Four finite
 regressions, no independent audit, no accepted status changes.
 
+2026-12-29 [M99–M105](../research/notes/difference-code-20261229/README.md), OPEN working labels only.
+M99–M100 estimate difference-injective sets in a narrow band.
+M101–M102 turn a collision into a short-denominator approximation.
+M103 counts low visits at selected scales, M104 treats contracting
+segments with a nondecreasing endpoint and cycles (the ratio conclusion
+imports L3). M105 alone assumes L2. Eleven exact regressions. No
+independent audit or change to accepted claims. H72 and H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

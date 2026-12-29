@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-29
 
+[M99–M105](../research/notes/difference-code-20261229/README.md) (OPEN) proposes a selected-scale
+bound of power 0.3165 for low visits per peak. It would require
+infinitely many peaks of any fixed ratio below four under polynomial
+odd-height growth of degree 3.15. A separate application using L3
+would give a max/min ratio above four minus a vanishing error for
+large contracting segments with nondecreasing endpoints, including
+cycles. The short-denominator filter and the repeated-root argument
+need audit. Wider cycles and fast escape remain open.
+
 [M98](../research/notes/elementary-matches-20261229/README.md) (OPEN) gives elementary bounds on ordered
 matches with actual heights. It avoids M91's external input and loses
 a double logarithm in the rapid-growth case. No escape exclusion.

@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+[M99–M105](../research/notes/difference-code-20261229/README.md) calls for auditing the two positive
+roots, the coincident case and the selected heights. Try to allow
+a sparse set of three-choice positions without claiming the
+M72 obstruction vanishes. A different route is needed for fast escape
+that eventually has few small values.
+
 [M98](../research/notes/elementary-matches-20261229/README.md) supplies an elementary comparison at low
 heights. Look for a source of many low, synchronized returns where
 the parity discrepancy is small, without presupposing convergence.

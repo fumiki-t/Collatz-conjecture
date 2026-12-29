@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — integer differences and short denominators
+
+[M99–M105](research/notes/difference-code-20261229/README.md) combines a difference-code count with
+a nonnegative polynomial filter. Selected-height peak counts need no
+external irrationality exponent. The contracting-segment ratio uses L3
+and the all-scale time bound uses L2. Eleven exact regressions, OPEN,
+proves_collatz=false.
+
 ## 2026-12-29 — elementary comparison by actual heights
 
 [M98](research/notes/elementary-matches-20261229/README.md) gives explicit estimates for two trajectories

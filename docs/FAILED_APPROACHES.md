@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Distinct pair sums on open paths
+
+[M99–M102](../research/notes/difference-code-20261229/README.md) uses a dichotomy. The trajectory from
+73 has 107+121=125+103 with different pairs, although its odd states
+through 103 lie in a band of ratio below four. A cyclic argument
+based on reduction of the slope does not certify open-path uniqueness.
+The proposed substitute takes a recurrence from every collision.
+Coincident positive roots require the separate period test in M102.
+
 ## Counting only the length of a matched stretch
 
 [M98](../research/notes/elementary-matches-20261229/README.md) uses divisibility by powers of two at entry.
