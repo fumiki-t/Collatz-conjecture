@@ -100,3 +100,29 @@ def test_shortcut_cut():
         for e in w:
             z = (3*z+1)/2**e
         assert 3**(h+n-q)*x <= z*2**sum(w)
+
+
+def test_largest_admissible_power():
+    # Recheck r=20 via the largest affordable power, with a fixed final time.
+    r = 20
+    last = (0, 0)
+    count = 0
+    for u in range(1, 30000, 2):
+        if u*2**r >= 8*3**r:
+            break
+        count += 1
+        x, a, b = u, 2**r, 3**r
+        for h in range(1, 201):
+            x = 3*x+1
+            b *= 3
+            while x % 2 == 0:
+                a *= 2
+                x //= 2
+            if a < b:
+                p = 1 << (((b-1)//a).bit_length()-1)
+                if x < 8*p:
+                    last = max(last, (h, u))
+        assert x == 1 and a >= b
+    assert u*2**r >= 8*3**r
+    assert count == 13301 and last == (100, 17673)
+    assert 3200*2**r < 3**r

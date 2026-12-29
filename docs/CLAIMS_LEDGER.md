@@ -651,8 +651,8 @@ No accepted status change. H112/H72/H133 remain OPEN.
 2026-12-29 [M52](../research/notes/extra-steps-20261229/DENSITY_JA.md)
 (OPEN working label). Combines M48–M49 with inverse stopping words for
 a finite-interval proportion, also conditional on a prescribed word.
-No individual-source or unlimited-time
-claim. No accepted row changed.
+The H>=101 example relies on a finite screen, pending independent review.
+No individual-source or unlimited-time claim. No accepted row changed.
 
 To change a row:
 

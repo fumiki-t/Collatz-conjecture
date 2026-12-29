@@ -5,6 +5,7 @@
 [M52](research/notes/extra-steps-20261229/DENSITY_JA.md) uses the shared
 affine cut to sum over small inputs and exponents without a factor for
 the number of words. The logarithmic cutoff controls rounding errors.
+A fifth regression checks the r=20 illustration for H at least 101.
 
 ## 2026-12-29 — extra odd steps
 
