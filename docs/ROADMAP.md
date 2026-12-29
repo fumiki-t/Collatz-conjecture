@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M307](../research/notes/harmonic-output-20261230/README.md) reduces the reverse estimate to a
+time-averaged signed sum with an explicit weight on one class
+modulo three. Investigate cancellation in the integral, accounting
+for contributions from small inputs. A pointwise sign rule fails.
+
 [M292](../research/notes/critical-moments-20261230/UNIFORM_JA.md) asks for an upper bound on the lower limit
 of an odd count after about 4.82 shortcut steps per input bit.
 Study the exact signed discrepancy of the first 2^k inputs and

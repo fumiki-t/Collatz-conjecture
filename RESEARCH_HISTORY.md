@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — a harmonic sum of output bits
+
+[M305–M307](research/notes/harmonic-output-20261230/README.md)
+combine reciprocal counts over all arrival times and high starting
+intervals. They give a criterion using sublinear growth of a
+single integral. The required upper estimate is open.
+
 ## 2026-12-30 — one-bit tests and cycle witnesses
 
 [M281–M304](research/notes/critical-moments-20261230/README.md) compare

@@ -9,6 +9,11 @@
 
 **Last updated:** 2026-12-30
 
+[M305–M307](../research/notes/harmonic-output-20261230/README.md) propose a weighted sum of the last
+bit over the first 2^t integers. Any counterexample forces
+a positive linear lower bound in time. A generating function
+recursion isolates the missing cancellation. Review is pending.
+
 [M281–M304](../research/notes/critical-moments-20261230/README.md) are working arguments. The central
 [one-bit criterion](../research/notes/critical-moments-20261230/UNIFORM_JA.md) uses all integers from 1
 through 2^k. It would suffice to show that the lower limit of the

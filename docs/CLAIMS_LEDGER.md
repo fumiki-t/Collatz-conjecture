@@ -915,6 +915,16 @@ note, awaiting independent mathematical review. No prior status change.
 [Self-checks, scope and finite controls](../research/notes/critical-moments-20261230/AUDIT_JA.md).
 H72, H112 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-30 [M305–M307](../research/notes/harmonic-output-20261230/README.md), first introduced here.
+All OPEN, pending independent mathematical review. M305 uses
+M234–M238, M257, M262 and the M286 counting method for the
+joint word and input scale under reciprocal weights. M306
+relates the signed average and a perturbed exponent to the
+parity frequencies of fixed representatives. M307 gives an
+exact integral formula and residue recursion with a finite sign
+obstruction at times 15 and 16. [Finite checks](../tests/test_harmonic_output.py).
+The sublinear upper bound is open. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

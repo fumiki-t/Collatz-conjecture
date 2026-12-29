@@ -78,6 +78,7 @@ jobs:
           tests/test_trace_tails.py
           tests/test_critical_moments.py
           tests/test_pulses.py
+          tests/test_harmonic_output.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

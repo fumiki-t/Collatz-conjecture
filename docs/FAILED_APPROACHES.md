@@ -1,5 +1,12 @@
 # Failed and deprioritized approaches
 
+## Pointwise sign of the generating function
+
+[M307](../research/notes/harmonic-output-20261230/README.md) gives positive values at both t=15 and
+t=16 at z=19/20. A pointwise nonpositive sign at every odd time
+or after summing adjacent times is false. Antiperiodicity alone
+also permits positive linear growth of the integral.
+
 ## Expecting a fair last bit after replacing the source weights
 
 [M290–M291](../research/notes/critical-moments-20261230/UNIFORM_JA.md) require the fractional phase
