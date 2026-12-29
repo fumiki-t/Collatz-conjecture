@@ -1,5 +1,9 @@
 # Proof-oriented research roadmap
 
+[M48–M51](../research/notes/extra-steps-20261229/README.md) isolates a remaining question. Can one force
+a join at a fixed source beyond its available precision, even when a
+class-optimal congruence fails? Avoid counting variable sources as one.
+
 [M44–M47](../research/notes/prefix-audit-20261229/README.md) separates a budget obstruction from an
 existence result. Seek first joins after the initial ternary precision
 runs out. Keep the actual source fixed.

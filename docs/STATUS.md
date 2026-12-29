@@ -9,6 +9,10 @@
 
 **Last updated:** 2026-12-29
 
+[M48–M51](../research/notes/extra-steps-20261229/README.md) (OPEN) treats extra odd steps beyond H.
+The uniform count concerns successful precisions H as sources vary.
+The finite screen at eight extra steps is not an all-budget theorem.
+
 [M44–M47](../research/notes/prefix-audit-20261229/README.md) (OPEN) gives a budget obstruction for two
 ternary classes under a suffix bound. A fixed ordinary source above 1
 has finite precision. No universal exclusion follows.

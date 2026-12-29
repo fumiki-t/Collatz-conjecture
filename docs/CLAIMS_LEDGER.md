@@ -642,6 +642,12 @@ extra-step separation on a restricted language. M47 excludes gains up
 to H extra odd steps for S congruent to 0 or 1 modulo 3^H under M44.
 Self-checked, no accepted status change. H112/H72/H133 remain OPEN.
 
+2026-12-29 [M48–M51](../research/notes/extra-steps-20261229/README.md) (OPEN working labels only).
+Under M44 and prefix expansion, M48 gives the best additional budget
+within a congruence class. M49 bounds the weighted number of successful
+precisions. M50–M51 include small self-checked calculations only.
+No accepted status change. H112/H72/H133 remain OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

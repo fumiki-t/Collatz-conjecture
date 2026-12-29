@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — extra odd steps
+
+[M48–M51](research/notes/extra-steps-20261229/README.md) gives a class minimum and a weighted count
+uniform in the word. Four forward regression tests check a screening
+calculation, a shortcut cut and an early join via 27. Working proofs.
+
 ## 2026-12-29 — odd counts and ternary lifts
 
 [M44–M47](research/notes/prefix-audit-20261229/README.md) adds five regression tests. The earlier

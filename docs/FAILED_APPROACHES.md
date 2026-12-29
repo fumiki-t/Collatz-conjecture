@@ -1,5 +1,12 @@
 # Failed and deprioritized approaches
 
+## Using only the anchor 1 after the lift
+
+[M48–M51](../research/notes/extra-steps-20261229/README.md) shows that at H=11, b=1 and word 11212121,
+a lifted trajectory starting at 27 lowers the required additional budget
+from eight to seven. The earlier prefixes do not admit this gain.
+The class optimum can fail at a particular source.
+
 ## A uniform additive odd budget
 
 [M44–M47](../research/notes/prefix-audit-20261229/README.md) rules out a uniform additive bound on the
