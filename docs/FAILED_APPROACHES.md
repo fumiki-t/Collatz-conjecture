@@ -1,5 +1,15 @@
 # Failed and deprioritized approaches
 
+## Counting all possible cut entrances separately
+
+[M225](../research/notes/visitor-moments-20261230/PASSAGE_JA.md) stops at the first gain
+crossing. Summing high-order norms over the entrances before this
+step can incur an exponential loss. A common representative bounds
+the number of resulting sources at fixed length and odd count.
+Even a sum over all times with arbitrary dependence of the
+perturbations still requires uniform marginals. A fixed integer
+need not have these marginals.
+
 ## Eventual unanimity and the uniform inverse ceiling
 
 [M208](../research/notes/cut-mass-20261230/CUT_JA.md) records the audit counterexample for every

@@ -9,6 +9,12 @@
 
 **Last updated:** 2026-12-30
 
+[M224–M232](../research/notes/visitor-moments-20261230/README.md) give working arguments for
+the visitor count moments, their transition near a log count of
+0.09883723... times the time allowance, and a bound on the sum
+over all comparison times. The new derivation of (W) uses the
+method of Weaver 146. Mathematical review is pending.
+
 [M195–M223](../research/notes/cut-mass-20261230/README.md) are unreviewed mathematical arguments.
 Key targets are [Conjecture C](../research/notes/cut-mass-20261230/TREES_JA.md), the
 [worst inverse cost](../research/notes/cut-mass-20261230/THRESHOLD_JA.md), and a

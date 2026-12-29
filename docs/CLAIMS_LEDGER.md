@@ -835,6 +835,26 @@ All new general arguments await independent mathematical review.
 Finite checks in [test_cut_mass.py](../tests/test_cut_mass.py).
 H72, H112, H133 OPEN. proves_collatz=false.
 
+2026-12-30 [M224–M232](../research/notes/visitor-moments-20261230/README.md), OPEN.
+Initial proofs and self-checks on this date. No status change to
+M186–M190. [Finite tests](../tests/test_visitor_moments.py) have
+no role as asymptotic evidence.
+
+- M224–M225 use M197 and M181 to sum improvements across all
+  times in every positive order below two. The weak second
+  moment version uses the additional bound derived in M230–M231.
+- M226–M228 give the moment exponent for all positive orders,
+  the elementary linear lower bound at order two and the tail
+  exponent in the interior. The moving target assumes a
+  nonrepeating base. The direct target has no such restriction.
+- M229 gives single-digit mixing by the entropy of an integer
+  quotient. M230 rederives (W) using Weaver 146. M231–M232 use
+  these, M186 and M225 for the second moment upper bound and
+  the square-root scale for the transition in the tail.
+
+All general results await independent review. H72, H112, H133
+remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

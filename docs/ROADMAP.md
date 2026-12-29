@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+[M225](../research/notes/visitor-moments-20261230/PASSAGE_JA.md) permits dependence across
+different times. Look for an actual common-source construction
+with enough varying ternary digits for this estimate to apply.
+Test whether the one-period sampling in [M232](../research/notes/visitor-moments-20261230/WINDOW_JA.md)
+can be shortened while keeping the same base integer.
+
 [M216–M223](../research/notes/cut-mass-20261230/README.md) need independent review of the
 conditional entropy step, adaptive selection, and actual first
 arrivals. Test the growth of [M214](../research/notes/cut-mass-20261230/LAYERS_JA.md) for

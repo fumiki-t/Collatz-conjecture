@@ -5,6 +5,16 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-30 visitor counts
+
+[M229–M230](../research/notes/visitor-moments-20261230/MIXING_JA.md) use a single ternary
+digit version of the conditioning idea in [rStation 422](https://rstation.ai/problems/collatz/papers/422).
+The cap estimate (W) and delayed overlaps of stopped cylinders
+come from [Weaver 146, sections 2–6](https://rstation.ai/problems/collatz/papers/146/v1).
+[M226](../research/notes/visitor-moments-20261230/RATES_JA.md) uses a moving target
+from [Weaver 207](https://rstation.ai/problems/collatz/papers/207) and a direct target.
+These are research manuscripts. Priority is unassessed.
+
 ## 2026-12-30 inverse costs and trees
 
 See [M195–M223 sources and dependency map](../research/notes/cut-mass-20261230/README.md) for

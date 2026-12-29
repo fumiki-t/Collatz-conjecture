@@ -68,6 +68,7 @@ jobs:
           tests/test_maximal_prefix.py
           tests/test_inverse_tails.py
           tests/test_cut_mass.py
+          tests/test_visitor_moments.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

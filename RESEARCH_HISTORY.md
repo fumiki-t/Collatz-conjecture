@@ -1,5 +1,19 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — visitor counts and simultaneous improvements
+
+[M224–M232](research/notes/visitor-moments-20261230/README.md) study the tail of the number of
+smaller visitors across copies of a fixed integer. A first crossing
+bounds the multiplicity across possible entrances. The second
+moment estimate uses a reconstruction of Weaver's cap bound with a
+single-digit mixing argument. The simultaneous comparison still
+requires random upper digits. The results await review.
+
+Maintenance commit 0c4de09 also avoids dead zero extensions in the
+Phase 15B generator. All rows through cap 12 matched the previous
+ordering, and the renewal summary at cap 17 matched the existing
+artifact. No historical artifacts changed. proves_collatz=false.
+
 ## 2026-12-30 — inverse trees, minimum mass and slow termination
 
 [M195–M223](research/notes/cut-mass-20261230/README.md) incorporate the M140–M180 review,
