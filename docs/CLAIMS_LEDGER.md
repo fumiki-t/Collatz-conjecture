@@ -714,6 +714,11 @@ Bernoulli parity weights, a critical weighted obstruction and a
 progression count. Ten finite regressions. No independent audit,
 no accepted status changes. H72 and H133 OPEN.
 
+2026-12-29 [M98](../research/notes/elementary-matches-20261229/README.md) (OPEN working label).
+Binary length and a harmonic sum bound ordered matches, with
+explicit constants and a local height estimate. Four finite
+regressions, no independent audit, no accepted status changes.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

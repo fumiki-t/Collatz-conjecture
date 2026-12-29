@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — elementary comparison by actual heights
+
+[M98](research/notes/elementary-matches-20261229/README.md) gives explicit estimates for two trajectories
+using a harmonic sum. Four new exact regressions. OPEN,
+proves_collatz=false.
+
 ## 2026-12-29 — ordered matches and all odd frequencies
 
 [M91–M97](research/notes/separation-20261229/README.md) proposes a lower bound on deletions

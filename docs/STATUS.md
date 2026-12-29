@@ -9,6 +9,10 @@
 
 **Last updated:** 2026-12-29
 
+[M98](../research/notes/elementary-matches-20261229/README.md) (OPEN) gives elementary bounds on ordered
+matches with actual heights. It avoids M91's external input and loses
+a double logarithm in the rapid-growth case. No escape exclusion.
+
 [M91–M97](../research/notes/separation-20261229/README.md) (OPEN) compares parity words of two
 integer trajectories allowing deletions and forbidding equal states
 in matched pairs. A separate calculation treats arbitrary odd

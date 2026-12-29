@@ -1,5 +1,12 @@
 # Failed and deprioritized approaches
 
+## Counting only the length of a matched stretch
+
+[M98](../research/notes/elementary-matches-20261229/README.md) uses divisibility by powers of two at entry.
+That full power need not survive each step (2 and 4 become 1 and 2).
+The total odd count gives a persistent lower bound on the bit length,
+and a harmonic sum charges even steps separately.
+
 ## Uniform critical decay and matching after coalescence
 
 [M96](../research/notes/separation-20261229/PHASE_JA.md) gives an infinite family against uniform

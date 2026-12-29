@@ -1,5 +1,9 @@
 # Proof-oriented research roadmap
 
+[M98](../research/notes/elementary-matches-20261229/README.md) supplies an elementary comparison at low
+heights. Look for a source of many low, synchronized returns where
+the parity discrepancy is small, without presupposing convergence.
+
 [M91–M97](../research/notes/separation-20261229/README.md) raises two questions. Can actual forward
 or inverse paths force enough matches between distinct states to
 contradict M91? Can critical Fourier estimates handle the unweighted
