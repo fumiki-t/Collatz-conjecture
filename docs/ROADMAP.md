@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+[M65–M71](../research/notes/linked-sums-20261229/README.md) reaches each fixed ratio below 4
+for selected growth classes. Audit the common-root proof separately
+from the shorter cycle argument. Seek simultaneous constraints on
+the few positions with three possible exponents, or a fixed-source
+obstruction in trajectories with few low visits.
+
 [M59–M64](../research/notes/forward-phase-20261229/README.md) bypasses the seven-slot pattern.
 Audit the sparse recurrence and [open-path argument](../research/notes/forward-phase-20261229/OPEN_JA.md).
 For wider ratios keep common phase flags across multiple simultaneous

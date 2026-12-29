@@ -9,6 +9,17 @@
 
 **Last updated:** 2026-12-29
 
+[M65–M71](../research/notes/linked-sums-20261229/README.md) (OPEN) proposes an occupancy bound
+forcing peaks by each fixed factor below 4 on divergent odd paths
+of growth O(i^2.45). The [cycle argument](../research/notes/linked-sums-20261229/PEAKS_JA.md)
+uses a separate recent approximation input for liminf at least 4.
+[Explicit interval](../research/notes/linked-sums-20261229/FINITE_JA.md) gives R>4-r^(-1/12)
+on 2^512 <= r < 2^2048 independently of that input. Eight local
+regressions. Audit extension endpoints, simultaneous annihilators
+and the projection count first. Three choices permit a nonzero
+control divisible by 3. Seek a way to treat rare third choices
+without assuming cancellation. Fast escape and wide cycles remain.
+
 [M59–M62](../research/notes/forward-phase-20261229/README.md) (OPEN) proposes R>2.635 for
 all positive nontrivial cycles and liminf R>=3 for distinct cycles.
 [M63–M64](../research/notes/forward-phase-20261229/OPEN_JA.md) (OPEN) proposes infinitely many

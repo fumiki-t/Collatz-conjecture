@@ -7,6 +7,16 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+OpenAI, 2026, [Arithmetic tensor geometry, periods and transcendence](https://github.com/openai/math/blob/main/lean/docs/382.md),
+[CurvePeriodApproximation statement](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/CurvePeriodApproximation.lean),
+and [MIT-hosted comparison logs](https://math.mit.edu/~drew/leopoldt/)
+for 0a7d702ba75d. Formal source, no journal status assumed. The result
+named irrationality_exponent concerns irrational real members of the
+curve-period field. [M70](../research/notes/linked-sums-20261229/PEAKS_JA.md) spells out the
+application via the multiplicative group. The local project has not
+rebuilt the proof. L2 is isolated as an external hypothesis and is
+unnecessary for M65–69 or the finite conclusion of M71.
+
 [M61–M62](../research/notes/forward-phase-20261229/README.md) uses the BLS theorem below
 for the asymptotic result and Lagarias for the all-denominator bound.
 [M64](../research/notes/forward-phase-20261229/OPEN_JA.md) uses BLS only for the optional estimate

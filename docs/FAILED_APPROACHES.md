@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Applying binary cancellation with three exponent choices
+
+[M65](../research/notes/linked-sums-20261229/README.md) needs adjacent powers of two. Three levels
+allow the signed difference 4+2-1-2=3. This local one-position
+example survives the first reverse congruence. It does not give
+an orbit. A wider result needs a new control on first nonzero
+digits or a different argument exploiting several positions.
+
 ## Extending the forward bound with free controls
 
 [M59](../research/notes/forward-phase-20261229/README.md) needs a zero control on the upper interval.

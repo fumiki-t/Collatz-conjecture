@@ -676,6 +676,16 @@ BLS, explicit interval checks). Strides along convergents give separate
 necessary future-minimum rises on divergent paths, with no logarithm
 lower bound for the subsequence. Self-checks only. H72 and H133 OPEN.
 
+2026-12-29 [M65–M66](../research/notes/linked-sums-20261229/README.md),
+[M67–M70](../research/notes/linked-sums-20261229/PEAKS_JA.md) and [M71](../research/notes/linked-sums-20261229/FINITE_JA.md)
+(OPEN working labels only). Time dilations and common roots bound additive
+multiplicity on distinct odd segments. Entropy and a peak decomposition
+give a proposed occupancy exponent 0.40816 at every fixed ratio below 4.
+M69 gives a shorter cycle argument. M70 uses the separate L2 hypothesis
+for liminf at least 4. M71 uses exact rational checks for R>4-r^(-1/12)
+when 2^512 <= r < 2^2048. Eight local tests. No independent audit, no
+change to accepted claims or the all-denominator bound. H72 and H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

@@ -52,6 +52,7 @@ jobs:
           tests/test_extra_steps.py
           tests/test_cycle_phase.py
           tests/test_forward_phase.py
+          tests/test_linked_sums.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

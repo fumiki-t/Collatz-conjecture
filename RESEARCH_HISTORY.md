@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — simultaneous sums and peaks in odd trajectories
+
+[M65–M71](research/notes/linked-sums-20261229/README.md) compares additive relations via common
+roots, then counts their sums by past exponents. The conditional
+cycle liminf and the finite denominator range have separate inputs.
+Eight new regressions include a Farey comparison. Working proofs,
+proves_collatz=false.
+
 ## 2026-12-29 — sparse recurrences from synchronized sums
 
 [M59–M62](research/notes/forward-phase-20261229/README.md) uses a prime dilation argument
