@@ -780,6 +780,14 @@ and/or the fixed-total lower bound (F) as specified there. Eleven
 regressions. No independent audit of these new claims. H72, H112,
 H133 OPEN.
 
+2026-12-29 [M161–M170](../research/notes/extra-odd-20261229/README.md), working labels.
+M161–M163, M165, M168, M170 and the direct block construction
+of M164 OPEN. Exact no-gain counts at finite horizons, a criterion
+for every lift, and localization of all synchronized starts via
+P221. M164 (central range), M166, M167, M169 CONDITIONAL on F,
+R or J as specified. Nine regressions. No independent audit or
+promotion. H72, H112 and H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

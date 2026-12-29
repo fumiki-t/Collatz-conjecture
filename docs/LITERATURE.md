@@ -7,6 +7,12 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+[M161–M170](../research/notes/extra-odd-20261229/README.md) only require the zero extra depth
+cases of J and F from rStation 48 v2 below. The shortcut inverse
+density R in M166 follows here from F. Compare rStation 12 on
+inverse density, taking care with the convention for even targets.
+M165 uses internal P221. No external result was promoted.
+
 [M156–M159](../research/notes/clock-classes-20261229/README.md) separate two external inputs. A is
 the upper half of Theorem 1 (1) with residue transport in
 [lyapunov_weaver, Square-root coalescence tails](https://rstation.ai/r/collatz/posts/20).

@@ -9,6 +9,12 @@
 
 **Last updated:** 2026-12-29
 
+[M161–M170](../research/notes/extra-odd-20261229/README.md) locate a sharp finite cutoff for
+finding one more odd input uniformly over unit endpoints. Every
+count at or above it has a failing example that reaches 1. For a
+fixed nonperiodic target all synchronized starts concentrate at
+geometric scales. Stronger summability uses draft inputs.
+
 [M150–M160](../research/notes/clock-classes-20261229/README.md) constructs many positive-deficit peers
 at a fixed source. The sign needed for height descent remains open.
 A rotation bounds simultaneous meetings using nearby pairs. With

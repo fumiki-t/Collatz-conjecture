@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Forcing one more odd input from the horizon and count alone
+
+[M162–M163](../research/notes/extra-odd-20261229/NEGATIVE_JA.md) defeat that uniform strategy at
+every count in the critical and supercritical ranges for large
+horizons, even with endpoints that are powers of two. [M170](../research/notes/extra-odd-20261229/LIFTS_JA.md)
+explains when no choice of lift helps. This does not produce an
+infinite failure with a fixed ordinary source.
+
 ## Moving to the wrong side of an odd-count difference
 
 [M160](../research/notes/clock-classes-20261229/EDGE_JA.md) constructs many late joins, each with

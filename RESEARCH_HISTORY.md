@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — extra odd inputs and a fixed clock
+
+[M161–M170](research/notes/extra-odd-20261229/README.md) separate finite shortest words from
+persistent failure. P221 gives concentration of all synchronized
+starts for a fixed nonperiodic target. With J and R, fixed target
+counts are little-o of the moving maximum scale. [Checks](research/notes/extra-odd-20261229/AUDIT_JA.md).
+No promotion, proves_collatz=false.
+
 ## 2026-12-29 — clock classes and signed differences
 
 [External audit](research/notes/clock-classes-20261229/ERRATA_JA.md) of ec032d8 and repairs to

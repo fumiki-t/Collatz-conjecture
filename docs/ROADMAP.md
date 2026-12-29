@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M161–M170](../research/notes/extra-odd-20261229/README.md) suggest studying which shortest words
+can extend indefinitely with the same ordinary input. Relate the
+successive minima of the shifted classes in M165 to that input.
+A separate argument must still address nontrivial cycles.
+
 [M150–M160](../research/notes/clock-classes-20261229/README.md) separates the sign of the odd-count
 difference from the number of peers. Seek a first join beating the
 minimum layer, or an obstruction to a positive-density component
