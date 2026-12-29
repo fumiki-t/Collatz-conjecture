@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-29
 
+[M73–M81](../research/notes/return-20261229/README.md) (OPEN) proposes occupancy bounds with
+no maximum-height hypothesis and restrictions on times and values of
+successive returns near the shell bound. The count of distinct cycle
+ratios with reduced denominator at most Q has proposed exponent
+rho/(1+rho), about 0.48717, with an additional logarithmic saving.
+No bound here excludes a single cycle. [M59–M64](../research/notes/return-20261229/AUDIT_JA.md)
+received separate AI review. The reverse control lasts 82 nonzero
+positions if truncated, 69 if completed. No human sign-off.
+
 [M72](../research/notes/linked-sums-20261229/FOUR_JA.md) (OPEN) supplies separate integer rows
 in bands of each fixed ratio above 4. Their pair sums agree at both
 ends despite a first reverse difference proportional to 3/8. Do not

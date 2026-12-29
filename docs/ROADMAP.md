@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+[M73–M81](../research/notes/return-20261229/README.md) constrains successive returns and
+cycle ratios. Test whether the output integer in M77 forces too
+many subsequent boundary bits. For rare low visits, a separate
+argument is needed. Do not infer a bound on all periods from
+a count of slopes.
+
 [M72](../research/notes/linked-sums-20261229/FOUR_JA.md) realizes the three-choice obstruction
 with actual positive rows. Investigate whether the common time shifts
 of one orbit prevent the same five-step choices from recurring.

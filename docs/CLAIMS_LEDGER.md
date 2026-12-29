@@ -692,6 +692,13 @@ with separate starts defeats binary reverse cancellation in typical
 two-sums. Two self-tests. The same-orbit question is open. No change
 to M65–M71 or to accepted claims.
 
+2026-12-29 [M73–M81](../research/notes/return-20261229/README.md) (OPEN working labels only).
+Shell counts, repeated returns and a bound on distinct reduced ratios
+over positive cycles. Only the last strengthening of the integer-pair
+count requires an extra approximation premise. [M59–M64 audit](../research/notes/return-20261229/AUDIT_JA.md)
+records a separate AI review of the earlier draft. No acceptance or
+status changes. H72 and H133 OPEN. Nine new local regressions.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — returns and joint counting of positive cycles
+
+[M73–M81](research/notes/return-20261229/README.md) records open proofs for low visits, arithmetic
+of consecutive high excursions and cycle counts. Nine regressions.
+[Audit notes](research/notes/return-20261229/AUDIT_JA.md) distinguish truncated and completed
+reverse paths and clarify M60 and M63. No accepted claim changed.
+proves_collatz=false.
+
 ## 2026-12-29 — integer examples across the fourfold boundary
 
 [M72](research/notes/linked-sums-20261229/FOUR_JA.md) adds an independent-start obstruction

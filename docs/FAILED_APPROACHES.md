@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Summing reciprocals below a shell cutoff
+
+[M78](../research/notes/return-20261229/CYCLES_JA.md) uses the reciprocal tail above a cutoff.
+Below it the weights 2^(-j) U_j decrease, so bounding their sum by
+a constant times the final term fails. Count cycles meeting the lower
+region separately. Also the small errors in [M77](../research/notes/return-20261229/BRIDGES_JA.md)
+do not justify multiplying interval widths as independent probabilities.
+
 ## Local integrality at three exponent choices
 
 [M72](../research/notes/linked-sums-20261229/FOUR_JA.md) uses 11213, 12221 and 21113. Their
