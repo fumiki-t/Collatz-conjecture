@@ -374,7 +374,10 @@ def first_upcrossing_blocks(maximum_q: int) -> list[Row]:
     for length in range(1, maximum_length + 1):
         following = []
         for code, q in frontier:
-            following.append((code + "0", q))
+            # A crossing with k ones and z zeros requires 2**z < (3/2)**k.
+            # At k <= maximum_q the largest possible z is maximum_length - maximum_q.
+            if length - q <= maximum_length - maximum_q:
+                following.append((code + "0", q))
             if q >= maximum_q:
                 continue
             candidate = code + "1"
