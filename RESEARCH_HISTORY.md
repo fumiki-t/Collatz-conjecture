@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — odd counts and ternary lifts
+
+[M44–M47](research/notes/prefix-audit-20261229/README.md) adds five regression tests. The earlier
+minus-five calculation already contained the residue 60 modulo 81.
+The new working argument includes arbitrary continuations subject to
+the language restriction and a variable extra-step obstruction.
+
 ## 2026-12-29 — changing earlier exponents
 
 [M41–M43](research/notes/odd-reversals-20261229/TRANSPORT_JA.md) extend the half-join calculation

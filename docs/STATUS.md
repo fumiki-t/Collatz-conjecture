@@ -9,6 +9,10 @@
 
 **Last updated:** 2026-12-29
 
+[M44–M47](../research/notes/prefix-audit-20261229/README.md) (OPEN) gives a budget obstruction for two
+ternary classes under a suffix bound. A fixed ordinary source above 1
+has finite precision. No universal exclusion follows.
+
 [M41–M43](../research/notes/odd-reversals-20261229/TRANSPORT_JA.md) (OPEN working proofs)
 classify the first inverse obstruction when exponents can change.
 A larger intermediate ancestor can later yield strict descent.

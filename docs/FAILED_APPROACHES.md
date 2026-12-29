@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## A uniform additive odd budget
+
+[M44–M47](../research/notes/prefix-audit-20261229/README.md) rules out a uniform additive bound on the
+specified finite prefixes as sources vary. The draft inequality for
+all small lifted orbits failed at 7 to 17 in two steps. M47 now uses
+the endpoint bound in this case. The 1275/1007 example shows why the
+three-step exclusion cannot simply be extended to four.
+
 ## Pruning a larger intermediate ancestor
 
 [M41–M43](../research/notes/odd-reversals-20261229/TRANSPORT_JA.md) show why an intermediate

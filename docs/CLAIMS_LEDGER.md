@@ -636,6 +636,12 @@ affine descent for a restricted language. Depends on M39. The 73/293
 pair and the 25-step example separate the conclusions. First written and
 self-checked 2026-12-29. No changes to accepted rows or to P279.
 
+2026-12-29 [M44–M47](../research/notes/prefix-audit-20261229/README.md) (OPEN working labels only). M44 controls
+equal odd counts under a suffix bound. M45–M46 give a sharp three/four
+extra-step separation on a restricted language. M47 excludes gains up
+to H extra odd steps for S congruent to 0 or 1 modulo 3^H under M44.
+Self-checked, no accepted status change. H112/H72/H133 remain OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

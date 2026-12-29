@@ -1,5 +1,9 @@
 # Proof-oriented research roadmap
 
+[M44–M47](../research/notes/prefix-audit-20261229/README.md) separates a budget obstruction from an
+existence result. Seek first joins after the initial ternary precision
+runs out. Keep the actual source fixed.
+
 [Affine transport](../research/notes/odd-reversals-20261229/TRANSPORT_JA.md) handles the first
 exponent change. Seek a cover by such transformations and test closure
 on their images. A strict gain at an internal boundary may not reach
