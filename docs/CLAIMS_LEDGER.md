@@ -630,6 +630,12 @@ and self-checked 2026-12-29. M35 §4 uses the external logarithm bound in
 LITERATURE.md. M36–M40 are elementary. Counterexamples 15 and 25 are in
 M39. H112/H72/H133 remain OPEN. No accepted row changed.
 
+2026-12-29 [M41–M43](../research/notes/odd-reversals-20261229/TRANSPORT_JA.md) (OPEN working
+labels only). First inverse minimum, explicit later recovery, and an
+affine descent for a restricted language. Depends on M39. The 73/293
+pair and the 25-step example separate the conclusions. First written and
+self-checked 2026-12-29. No changes to accepted rows or to P279.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

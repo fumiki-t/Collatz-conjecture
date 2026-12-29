@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Pruning a larger intermediate ancestor
+
+[M41–M43](../research/notes/odd-reversals-20261229/TRANSPORT_JA.md) show why an intermediate
+loss at the first non-unit exponent cannot prune all earlier alternatives.
+The explicit 25-step example starts at 689911095291. No minimality of
+its length is claimed. The smaller right-hand source in the infinite
+construction need not be in the original alphabet.
+
 ## Transferring a half-size join to an earlier source
 
 [M39](../research/notes/odd-reversals-20261229/PULLBACK_JA.md) halves a local odd source up to rounding.

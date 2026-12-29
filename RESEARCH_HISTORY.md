@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — changing earlier exponents
+
+[M41–M43](research/notes/odd-reversals-20261229/TRANSPORT_JA.md) extend the half-join calculation
+to other exponent strings and give finite and infinite restricted
+descent statements. Five new finite controls, no claim promotion.
+
 ## 2026-12-29 — ordered reversals and half-size joins
 
 [M35–M40](research/notes/odd-reversals-20261229/README.md) separate the number of

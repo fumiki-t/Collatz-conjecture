@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[Affine transport](../research/notes/odd-reversals-20261229/TRANSPORT_JA.md) handles the first
+exponent change. Seek a cover by such transformations and test closure
+on their images. A strict gain at an internal boundary may not reach
+the fixed source.
+
 [Ordered reversals](../research/notes/odd-reversals-20261229/README.md) give local
 improvements under low-height occupancy. Determine the least cost of
 changing earlier exponents when the same-prefix pullback fails. Keep
