@@ -1,5 +1,16 @@
 # Failed and deprioritized approaches
 
+## Eventual unanimity and the uniform inverse ceiling
+
+[M208](../research/notes/cut-mass-20261230/CUT_JA.md) records the audit counterexample for every
+fixed input and all sufficiently late cohorts, including x=1 at j=1.
+Summable exceptions can be present every time. [M210](../research/notes/cut-mass-20261230/CUT_JA.md)
+keeps the sum of squared gains at all cuts. [M219](../research/notes/cut-mass-20261230/THRESHOLD_JA.md)
+would saturate the elementary counting ceiling, which still falls
+below the rate required along a nonrepeating positive orbit.
+[Audit notes](../research/notes/cut-mass-20261230/AUDIT_JA.md) also record why complete uniform
+replacement loses control of how often it is used.
+
 ## Forgetting distance after the first parity prefix
 
 [M193](../research/notes/inverse-tails-20261230/RECURSION_JA.md) splits the even budget exactly.

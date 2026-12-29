@@ -1,5 +1,15 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — inverse trees, minimum mass and slow termination
+
+[M195–M223](research/notes/cut-mass-20261230/README.md) incorporate the M140–M180 review,
+including the disproof of eventual unanimity. New arguments bound
+all cuts, use a local correction of conditional block probabilities
+to count minimal inverse trees, and connect the proposed sharp
+inverse cost to ordinary terminating integers. The alternative
+Fourier proof reaches a smaller parameter range. General results
+await independent review. proves_collatz=false.
+
 ## 2026-12-30 — recursive inverse offsets
 
 [M193–M194](research/notes/inverse-tails-20261230/RECURSION_JA.md) sharpen the exponential rate

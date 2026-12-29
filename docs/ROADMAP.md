@@ -1,5 +1,12 @@
 # Proof-oriented research roadmap
 
+[M216–M223](../research/notes/cut-mass-20261230/README.md) need independent review of the
+conditional entropy step, adaptive selection, and actual first
+arrivals. Test the growth of [M214](../research/notes/cut-mass-20261230/LAYERS_JA.md) for
+a moving odd offset. Uniform worst-root estimates alone stop
+below the critical fraction for escape. On cycles investigate
+whether a single strict change in M213 is possible off the trivial orbit.
+
 [M193–M194](../research/notes/inverse-tails-20261230/RECURSION_JA.md) suggest studying which
 intermediate states can have a large preimage count simultaneously.
 The recursive bound uses a supremum separately at every such state.

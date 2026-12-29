@@ -5,6 +5,19 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-30 inverse costs and trees
+
+See [M195–M223 sources and dependency map](../research/notes/cut-mass-20261230/README.md) for
+the original Conjecture C, positive moment overlap, and the
+buffered argument of rStation 422 reconstructed in M199.
+Applegate and Lagarias, [Lower bounds for the total stopping time
+of 3x+1 iterates](https://arxiv.org/abs/math/0103054) (2001 preprint,
+math/0103054) supply the shortcut convention and heuristic constant.
+[Weaver 150](https://rstation.ai/problems/collatz/papers/150)
+and [Window certificates 154](https://rstation.ai/problems/collatz/papers/154)
+give memory and extremal-time comparisons. These comparisons are
+context. No external numerical certificate is used by M216–M223.
+
 ## 2026-12-29 working notes
 
 [M186–M190](../research/notes/inverse-tails-20261230/COUNT_JA.md) assume the capped density estimate

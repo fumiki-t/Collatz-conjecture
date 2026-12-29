@@ -7,7 +7,19 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-29
+**Last updated:** 2026-12-30
+
+[M195–M223](../research/notes/cut-mass-20261230/README.md) are unreviewed mathematical arguments.
+Key targets are [Conjecture C](../research/notes/cut-mass-20261230/TREES_JA.md), the
+[worst inverse cost](../research/notes/cut-mass-20261230/THRESHOLD_JA.md), and a
+[stopping-time lower bound](../research/notes/cut-mass-20261230/STOPPING_JA.md).
+The 23 new exact regressions cover finite identities and counterexamples.
+The prior M171–M180 review supported those conclusions and refuted
+eventual unanimity. [M210](../research/notes/cut-mass-20261230/CUT_JA.md) compares the actual
+disagreement fraction to a sum over all cuts. The uniform inverse
+ceiling is below the odd rate needed for escape. Study the heights
+of fixed-source odd layers in M214 and the single-switch case in M213.
+No resolution of nonrepetition or nontrivial cycles.
 
 [M193–M194](../research/notes/inverse-tails-20261230/RECURSION_JA.md) improve the elementary
 pointwise visitor bound by counting both sides of a merger.

@@ -811,6 +811,30 @@ remaining distance band. This reduces the visitor exponent below
 one quarter for a nonrepeating reference. Two finite regressions,
 no status change to prior claims. H72, H112, H133 OPEN.
 
+2026-12-30 [M195–M223](../research/notes/cut-mass-20261230/README.md), OPEN arguments except
+M215 CONDITIONAL on R. No claim promotion. The detailed audit
+history, assumptions, dependencies and scope are in the linked notes.
+
+- M195–M201 compare positive and negative power sums and give a
+  candidate proof of Applegate–Lagarias Conjecture C for pruned trees.
+- M202–M204 give a block proof up to odd fraction 0.55.
+- M205–M207 determine extremal inverse counts, offset growth and
+  the sharp exponent for visitors to copies under the stated hypotheses.
+- M208 records the supplied independent review of 5d372ef. Eventual
+  unanimity in M180's cohorts is REFUTED. M209–M211 relate actual
+  disagreement to the full sum over cuts and distinguish first moments.
+- M212–M213 constrain switches of coefficient maximizers on cycles.
+  M214–M215 tie odd count offsets across time, with a separate R input.
+- M216–M220 use adaptive block laws and two possible corrections
+  to obtain a candidate exact limit for M162 and all minimum masses.
+- M221 gives real moment rates. M222–M223 give a candidate lower
+  bound of 41.677647... for the limiting maximal ratio of finite
+  shortcut stopping time to log input on every large octave.
+
+All new general arguments await independent mathematical review.
+Finite checks in [test_cut_mass.py](../tests/test_cut_mass.py).
+H72, H112, H133 OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;
