@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Ignoring the correlation between binary and ternary coordinates
+
+[M174](../research/notes/maximal-prefix-20261229/FORMAL_JA.md) permits all-prefix maximality with positive
+probability in a formal product space. [M178](../research/notes/maximal-prefix-20261229/INTEGER_JA.md)
+shows many finite ordinary realizations. Neither decides a single
+fixed positive input. The one-step image bound used here gives
+exponent 0.96538..., so the smaller entropy exponent cannot be
+substituted directly in this transfer proof.
+
 ## Forcing one more odd input from the horizon and count alone
 
 [M162–M163](../research/notes/extra-odd-20261229/NEGATIVE_JA.md) defeat that uniform strategy at

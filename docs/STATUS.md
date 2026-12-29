@@ -9,6 +9,11 @@
 
 **Last updated:** 2026-12-29
 
+[M171–M180](../research/notes/maximal-prefix-20261229/README.md) count ordinary starts that maximize
+the coefficient against paths of every length and odd count.
+[Fixed-source transfer](../research/notes/maximal-prefix-20261229/FIXED_JA.md) compares the maximum
+itself in a shrinking residue class. No uniform failure follows.
+
 [M161–M170](../research/notes/extra-odd-20261229/README.md) locate a sharp finite cutoff for
 finding one more odd input uniformly over unit endpoints. Every
 count at or above it has a failing example that reaches 1. For a

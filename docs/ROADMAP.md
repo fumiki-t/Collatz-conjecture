@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M179–M180](../research/notes/maximal-prefix-20261229/FIXED_JA.md) motivate a lower bound on failure
+in one prescribed class modulo 6^j. Control the source x across j.
+Separate the finite comparison from the unbounded competitor
+budget. Nontrivial cycle exclusion still needs its own argument.
+
 [M161–M170](../research/notes/extra-odd-20261229/README.md) suggest studying which shortest words
 can extend indefinitely with the same ordinary input. Relate the
 successive minima of the shifted classes in M165 to that input.

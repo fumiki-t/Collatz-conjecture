@@ -788,6 +788,14 @@ P221. M164 (central range), M166, M167, M169 CONDITIONAL on F,
 R or J as specified. Nine regressions. No independent audit or
 promotion. H72, H112 and H133 OPEN.
 
+2026-12-29 [M171–M180](../research/notes/maximal-prefix-20261229/README.md), OPEN working arguments.
+M171–M174 give a transition for simultaneous coefficient maximality
+in a product space. M175–M178 transfer to ordinary integers up to
+a logarithmic horizon. M179–M180 give summable discrepancies of
+the maximum coefficient at a fixed integer and its simultaneous
+binary and ternary lifts. Ten small regressions, no acceptance
+change or independent audit. H72, H112, H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

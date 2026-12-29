@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — maximal coefficient at every prefix
+
+[M171–M180](research/notes/maximal-prefix-20261229/README.md) prove working bounds in a product space,
+for finite ordinary starts, and for an individual source compared
+to lifts modulo 6^j. [Checks](research/notes/maximal-prefix-20261229/AUDIT_JA.md) include the
+existing 703 control. Independent audit pending, proves_collatz=false.
+
 ## 2026-12-29 — extra odd inputs and a fixed clock
 
 [M161–M170](research/notes/extra-odd-20261229/README.md) separate finite shortest words from

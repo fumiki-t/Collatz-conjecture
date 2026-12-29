@@ -7,6 +7,11 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+[M171–M180](../research/notes/maximal-prefix-20261229/README.md) use the internal inverse square bound
+from [coherent ternary ancestors](../research/notes/maximal-prefix-20261229/../COHERENT_TERNARY_ANCESTORS_JA.md)
+and P219, P221, P242–P243. No external mixing or landing hypothesis.
+No claim of priority for the stopping-time or entropy estimates.
+
 [M161–M170](../research/notes/extra-odd-20261229/README.md) only require the zero extra depth
 cases of J and F from rStation 48 v2 below. The shortcut inverse
 density R in M166 follows here from F. Compare rStation 12 on
