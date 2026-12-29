@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — critical parity Fourier estimates and rapid growth
+
+[M82–M90](research/notes/horizon-20261229/README.md) proposes new log savings for translated
+intervals and a quantitative bound for moving periodic pieces.
+Twelve exact regressions. Comparisons with rStation 174 and 279
+are recorded in the notes. OPEN, proves_collatz=false.
+
 ## 2026-12-29 — returns and joint counting of positive cycles
 
 [M73–M81](research/notes/return-20261229/README.md) records open proofs for low visits, arithmetic

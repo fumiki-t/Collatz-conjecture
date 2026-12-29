@@ -7,6 +7,21 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+[M82–M84](../research/notes/horizon-20261229/FOURIER_JA.md) uses Yann Bugeaud,
+[Estimates for linear forms in logarithms, Theorem G](https://www.birs.ca/workshops/2012/12ss131/files/bugeaud_LFL.pdf#page=6)
+for Yu's p-adic estimate with two rational bases, and
+[Lagarias, Lemma 2.2(1)](https://arxiv.org/pdf/math/0512006#page=10)
+for rotation discrepancy. The pair exchange, subsequent ternary mixing
+and Fejér conversion are related to [rStation 279, §§4–6](https://rstation.ai/problems/collatz/papers/279/v1).
+The critical zero-drift argument requires a separate positive case.
+
+[M88–M90](../research/notes/horizon-20261229/FAST_JA.md) uses Evertse and Ferretti,
+[A further improvement of the quantitative Subspace Theorem, Theorem 3.1](https://arxiv.org/pdf/1008.2340#page=13).
+[Weaver 174](https://rstation.ai/problems/collatz/papers/174) already
+implies the even-step bound, and 279 §7 treats two fixed tokens.
+Rounding and determinant separation overlap with these research drafts.
+No priority claim or reliance on the rStation proofs.
+
 OpenAI, 2026, [Arithmetic tensor geometry, periods and transcendence](https://github.com/openai/math/blob/main/lean/docs/382.md),
 [CurvePeriodApproximation statement](https://github.com/openai/math/blob/main/lean/ComparatorChallenges/CurvePeriodApproximation.lean),
 and [MIT-hosted comparison logs](https://math.mit.edu/~drew/leopoldt/)

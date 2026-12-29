@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Counting a large phase as persistent cancellation
+
+[M83](../research/notes/horizon-20261229/FOURIER_JA.md) records a local drop from 1027/4096 to
+1/1024 in one pair. A first marked phase alone cannot guarantee a run
+of useful factors. The proposed proof separates passage to a real
+threshold from mixing at a ternary valuation. A uniform count over
+all starts does not establish randomness along a fixed trajectory.
+
 ## Summing reciprocals below a shell cutoff
 
 [M78](../research/notes/return-20261229/CYCLES_JA.md) uses the reciprocal tail above a cutoff.

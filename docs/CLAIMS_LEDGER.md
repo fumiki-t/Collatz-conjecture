@@ -699,6 +699,13 @@ count requires an extra approximation premise. [M59–M64 audit](../research/not
 records a separate AI review of the earlier draft. No acceptance or
 status changes. H72 and H133 OPEN. Nine new local regressions.
 
+2026-12-29 [M82–M90](../research/notes/horizon-20261229/README.md) (OPEN working labels only).
+A critical Fourier estimate would give translated occupancy savings
+beyond every fixed log power. A separate argument handles disjoint
+periodic pieces with varying periods. Prior rise-group work already
+implies the even-step corollary. Twelve new regressions. No independent
+audit, no accepted claim changes. H72 and H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

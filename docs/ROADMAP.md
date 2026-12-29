@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M82–M90](../research/notes/horizon-20261229/README.md) calls for checking both signs in the
+critical Fourier proof and the valuation gaps for changing periods.
+If M86 stands, the dense case of M76 cannot persist at large scales.
+Investigate how to control one actual source in the sparse case.
+
 [M73–M81](../research/notes/return-20261229/README.md) constrains successive returns and
 cycle ratios. Test whether the output integer in M77 forces too
 many subsequent boundary bits. For rare low visits, a separate

@@ -9,6 +9,14 @@
 
 **Last updated:** 2026-12-29
 
+[M82–M90](../research/notes/horizon-20261229/README.md) (OPEN) proposes a Fourier estimate for
+the critical Bernoulli parity law, then a translated interval count
+that would exclude the high-visit premise of M76. Audit the first
+passage and post-crossing estimates in [M83](../research/notes/horizon-20261229/FOURIER_JA.md).
+An independent route gives a bound on the remaining length after
+deleting a variable number of different periodic pieces. Fast escape
+with frequent changes and nontrivial cycles remain open.
+
 [M73–M81](../research/notes/return-20261229/README.md) (OPEN) proposes occupancy bounds with
 no maximum-height hypothesis and restrictions on times and values of
 successive returns near the shell bound. The count of distinct cycle
