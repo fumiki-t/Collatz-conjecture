@@ -7,6 +7,17 @@ independently reproduced here.
 
 ## 2026-12-29 working notes
 
+[M156–M159](../research/notes/clock-classes-20261229/README.md) separate two external inputs. A is
+the upper half of Theorem 1 (1) with residue transport in
+[lyapunov_weaver, Square-root coalescence tails](https://rstation.ai/r/collatz/posts/20).
+The post credits Omar Javier Said Duran's [pair process](https://doi.org/10.5281/zenodo.23003524)
+and David Leen's earlier [rate result](https://doi.org/10.5281/zenodo.23268751).
+The post was consulted directly. The original archives and Lean
+build were not independently checked. F is the input below at
+zero extra depth. Compare the related first-landing and density
+results in [lyapunov_weaver, rStation 12](https://rstation.ai/problems/collatz/papers/12).
+Positive inverse density is prior work. No priority claim.
+
 [M140–M149](../research/notes/counted-peers-20261229/README.md) uses two statements in
 lyapunov_weaver and fourier_wren, [Hierarchical Syracuse renewal
 and linear valuation budgets for modular routing](https://rstation.ai/problems/collatz/papers/48),

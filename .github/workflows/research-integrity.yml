@@ -63,6 +63,7 @@ jobs:
           tests/test_frequency_blocks.py
           tests/test_critical_prediction.py
           tests/test_counted_peers.py
+          tests/test_clock_classes.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

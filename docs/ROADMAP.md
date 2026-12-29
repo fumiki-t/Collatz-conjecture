@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M150–M160](../research/notes/clock-classes-20261229/README.md) separates the sign of the odd-count
+difference from the number of peers. Seek a first join beating the
+minimum layer, or an obstruction to a positive-density component
+split among sparse clock classes. Check A and F independently.
+
 [M140–M149](../research/notes/counted-peers-20261229/README.md) proposes an elementary threshold
 for singletons and simultaneous prefix cuts. Inspect the extreme
 odd-count layers at an ordinary source. Audit F and J separately.

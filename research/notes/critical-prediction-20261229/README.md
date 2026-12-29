@@ -1,6 +1,6 @@
 # 臨界の次語予測の最大値と、同じ整数の過去に沿った総和
 
-2026-12-29。基準 main 6551dac7d1e346d775c8446a14d7c6eef3e7c47f。M133–M139 は作業番号。全て OPEN。独立査読前。H72/H133 OPEN。proves_collatz=false。
+2026-12-29。基準 main 6551dac7d1e346d775c8446a14d7c6eef3e7c47f。M133–M139 は作業番号。全て OPEN。初稿への[外部監査と訂正](../clock-classes-20261229/ERRATA_JA.md)。H72/H133 OPEN。proves_collatz=false。
 
 ## 何を測ったか
 

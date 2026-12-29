@@ -9,6 +9,13 @@
 
 **Last updated:** 2026-12-29
 
+[M150–M160](../research/notes/clock-classes-20261229/README.md) constructs many positive-deficit peers
+at a fixed source. The sign needed for height descent remains open.
+A rotation bounds simultaneous meetings using nearby pairs. With
+two external inputs, positive upper density of a fixed clock class
+characterizes eventual periodicity. [Corrections](../research/notes/clock-classes-20261229/ERRATA_JA.md)
+to M130, M134 and M138 preserve the main claims as OPEN.
+
 [M140–M149](../research/notes/counted-peers-20261229/README.md) distinguishes finite eventual counted
 peer sets on nonperiodic orbits from exponential multiplicity
 for ordinary random inputs. It proposes an elementary threshold

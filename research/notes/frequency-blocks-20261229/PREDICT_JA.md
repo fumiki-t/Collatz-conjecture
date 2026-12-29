@@ -1,6 +1,6 @@
 # M120–M121　過去を指定した後の予測と速い増加の始点数
 
-2026-12-29。OPEN、独立監査前。proves_collatz=false。[M117–M119](FOURIER_JA.md) に依存する。対数は底2。
+2026-12-29。OPEN、初稿への[外部監査と訂正](../clock-classes-20261229/ERRATA_JA.md)。proves_collatz=false。[M117–M119](FOURIER_JA.md) に依存する。対数は底2。
 
 ## M120　列挙できる $2^n$ 個の始点
 

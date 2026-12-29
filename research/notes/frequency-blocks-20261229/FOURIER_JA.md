@@ -1,6 +1,6 @@
 # M117–M119　同じ周波数を離れた区間ごとに復元する
 
-2026-12-29。独立監査前の作業証明。OPEN。proves_collatz=false。
+2026-12-29。初稿への[外部監査と訂正](../clock-classes-20261229/ERRATA_JA.md)の作業証明。OPEN。proves_collatz=false。
 
 ## 設定と結論
 

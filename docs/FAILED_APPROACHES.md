@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Moving to the wrong side of an odd-count difference
+
+[M160](../research/notes/clock-classes-20261229/EDGE_JA.md) constructs many late joins, each with
+normalized height multiplied by 3 to a positive power. Counting
+these joins cannot lower the height. [Errata](../research/notes/clock-classes-20261229/ERRATA_JA.md)
+also retain the 112036-step disclosure counterexample and the
+507/508 frequency distinction.
+
 ## Replacing nested counted peers by unrestricted coincidences
 
 [M140–M149](../research/notes/counted-peers-20261229/AUDIT_JA.md) require both the clock and the

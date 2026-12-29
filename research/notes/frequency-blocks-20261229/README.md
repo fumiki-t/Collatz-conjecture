@@ -1,6 +1,6 @@
 # 離れた区間での同時合同、訪問数の冪指数、過去を指定した場合の境界
 
-2026-12-29。基準 main 0a9de8f。M117–M132 は全て作業番号、OPEN。一般証明は独立監査前。H72/H133 は OPEN。proves_collatz=false。
+2026-12-29。基準 main 0a9de8f。M117–M132 は全て作業番号、OPEN。初稿への[外部監査と訂正](../clock-classes-20261229/ERRATA_JA.md)。H72/H133 は OPEN。proves_collatz=false。
 
 短縮写像 $T$ は偶数で半分、奇数で $(3x+1)/2$。今回は偶数の時刻も数える。$\alpha=\log_2 3$、$p_*=1/\alpha$、$\rho=H_2(p_*)=0.949955527\ldots$。$H_2$ は底2の二値エントロピー。
 

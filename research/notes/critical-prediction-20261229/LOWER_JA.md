@@ -1,6 +1,6 @@
 # M137–M139　下界と固定した過去への適用
 
-2026-12-29。OPEN。proves_collatz=false。独立監査前。[上界](UPPER_JA.md) と同じ記号を使う。
+2026-12-29。OPEN。proves_collatz=false。初稿への[外部監査と訂正](../clock-classes-20261229/ERRATA_JA.md)。[上界](UPPER_JA.md) と同じ記号を使う。
 
 ## M137　同じ次数の下界
 

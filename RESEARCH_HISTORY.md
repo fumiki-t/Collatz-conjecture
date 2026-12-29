@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2026-12-29 — clock classes and signed differences
+
+[External audit](research/notes/clock-classes-20261229/ERRATA_JA.md) of ec032d8 and repairs to
+M130, M134 and M138. [M150–M160](research/notes/clock-classes-20261229/README.md) establish working
+bounds on positive-deficit first joins and compare equal-time
+classes with adjacent coalescence. The density results are
+conditional. [Checks](research/notes/clock-classes-20261229/AUDIT_JA.md), proves_collatz=false.
+
 ## 2026-12-29 — counted peers across prefix cuts
 
 [M140–M149](research/notes/counted-peers-20261229/README.md) studies true integer matches preserving

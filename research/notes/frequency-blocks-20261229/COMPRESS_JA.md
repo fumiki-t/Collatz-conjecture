@@ -1,6 +1,6 @@
 # M122–M124　線形時間での像の個数、軌道と周期への帰結
 
-2026-12-29。OPEN。一般証明は独立監査前。proves_collatz=false。[M121](PREDICT_JA.md) に依存する。$\log$ は底2。
+2026-12-29。OPEN。初稿への[外部監査と訂正](../clock-classes-20261229/ERRATA_JA.md)。proves_collatz=false。[M121](PREDICT_JA.md) に依存する。$\log$ は底2。
 $$
  \alpha=\log 3,\quad p_*=1/\alpha,\quad \rho=H_2(p_*),\quad
  \gamma=\alpha^{-1}\log(p_*/(1-p_*)),\qquad

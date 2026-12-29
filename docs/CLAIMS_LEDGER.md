@@ -766,6 +766,20 @@ M145–M146 CONDITIONAL on separate fixed-total and joint mixing
 inputs from rStation 48 v2. Ten regressions. No independent audit.
 H72, H112 and H133 OPEN.
 
+2026-12-29 [Astra audit and corrections](../research/notes/clock-classes-20261229/ERRATA_JA.md) at
+ec032d8. REFUTED auxiliary assertions only: M134 disclosure of
+the full suffix barrier, M130's old single-window example at h=1,
+and M138's unconditional wording about membership after conditioning.
+The main M117–M139 statements remain OPEN. No acceptance promotion.
+
+2026-12-29 [M150–M160](../research/notes/clock-classes-20261229/README.md), working labels.
+M150–M155 and M160 OPEN. Signed odd-count differences, explicit
+inverse constructions, a small ternary table, and a finite rotation
+bound. M156–M159 CONDITIONAL on external adjacent coalescence (A)
+and/or the fixed-total lower bound (F) as specified there. Eleven
+regressions. No independent audit of these new claims. H72, H112,
+H133 OPEN.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;
