@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — First entry and the largest simultaneous merger
+
+[M435–M439](research/notes/late-targets-20261230/PROFILE_JA.md) extend the one-time
+comparison to a whole path. The simultaneous statements concern sampling
+a start uniformly. They cannot identify a particular integer as a counterexample.
+All five remain OPEN. proves_collatz=false.
+
 ## 2026-12-30 — Initial bits and late targets
 
 [M406–M434](research/notes/late-targets-20261230/README.md) compare

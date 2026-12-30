@@ -1078,6 +1078,14 @@ All OPEN, independent review pending. No claim status change.
 
 H72, H112 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-30 [M435–M439](../research/notes/late-targets-20261230/PROFILE_JA.md), first introduced here.
+All OPEN, independent review pending. M435–M437 use M238, M257–262,
+M401 and M408. The basic threshold in M436 only needs the cycle-entry
+law, finite approximation and M401. M438–M439 add M407 and M431–M433.
+The proposed simultaneous classification is in probability over starting
+integers. The limiting mean jump has yet to be shown to equal 1/4.
+No claim status change. H72, H112 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

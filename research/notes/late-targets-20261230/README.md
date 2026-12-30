@@ -1,6 +1,11 @@
-# M406–M434　遅い時刻に多数が集まれる場所と、初期値の上位ビット
+# M406–M439　遅い時刻に多数が集まれる場所と、初期値の上位ビット
 
-2026-12-30。基準は main の d0380fe。全て OPEN、独立数学監査前。H72、H112、H133 は未解決。proves_collatz=false。
+2026-12-30。M406–434 の基準は main の d0380fe、M435–439 は 50d058e。全て OPEN、独立数学監査前。H72、H112、H133 は未解決。proves_collatz=false。
+
+## 追補　人数の増加が最大になる瞬間
+
+[M435–439](PROFILE_JA.md) は全時刻を同時に扱う。$[2^m,2^{m+1})$ の各始点について、同じ時刻に同じ点にいる人数を毎回数える。周期に入る各固定の類では、この人数が最も大きく増える時刻が、ちょうど周期に入る時刻と一意に一致する割合は1へ向かう。さらに最大増分を始点数で割った値の平均の極限が $1/4$ なら、かつそのときに限り全予想が成立する。有限計算はこの極限を示さない。
+別の判定では、人数の割合が初めて $m^{-1/3}$ 以上になる時刻を使う。全始点に対し、逃走ならどちらも無限大という場合を含めて正解率が1へ向かう。小さい $m$ では誤りが多い。
 
 ## 最初に読む結果
 
@@ -37,11 +42,12 @@ $$
 リポジトリのルートから実行する。
 
 ~~~sh
-python -m pytest -q tests/test_clock406.py tests/test_small411.py tests/test_weight416.py tests/test_record421.py tests/test_source426.py
+python -m pytest -q tests/test_clock406.py tests/test_small411.py tests/test_weight416.py tests/test_record421.py tests/test_source426.py tests/test_profile435.py
+python tests/test_profile435.py
 sha256sum --check research/notes/late-targets-20261230/SHA256SUMS
 ~~~
 
-25件を実行した。有限語の合流、差の禁止剰余、分母変更時の例外、非負流入、偶数終点での逆語、時刻を保つ有限展開、上位ビットの分割の細分化を含む。
+28件を実行した。有限語の合流、差の禁止剰余、分母変更時の例外、非負流入、偶数終点での逆語、時刻を保つ有限展開、上位ビットの分割の細分化を含む。
 別途 [M413](PAIR_JA.md) の二つの C++17 実装で $1\le u\le10^9$ の検査を再現した。
 [列挙器](check_small411.cpp) と [再検算器](verify_pairs.cpp) は係数の生成法も二桁の検査方法も別である。後者では正しい結果を受理し、一個の候補を改変した結果を棄却した。同じ研究中に行った内部点検にとどまり、一般定理の独立監査はまだ受けていない。
 

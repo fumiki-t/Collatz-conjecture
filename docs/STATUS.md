@@ -9,6 +9,13 @@
 
 **Last updated:** 2026-12-30
 
+[M435–M439](../research/notes/late-targets-20261230/PROFILE_JA.md) are OPEN.
+The largest one-step gain in the size of a synchronously merged group
+would locate cycle entry for almost all starts in each fixed periodic
+class. Its normalized mean reaches the limiting upper bound 1/4 exactly
+under full convergence. For m=16 the unique largest gain gave the exact
+entry time in 61,377 of 65,536 cases. This does not determine a limit.
+
 [M406–M434](../research/notes/late-targets-20261230/README.md) are OPEN pending independent review.
 [M425](../research/notes/late-targets-20261230/RECORD_JA.md) replaces the logarithmic loss in M405
 by a power of the height verified by step m/4. A counterexample just above this

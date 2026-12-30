@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## The finite threshold can miss the exact time
+
+In [M436–437](../research/notes/late-targets-20261230/PROFILE_JA.md), monotonicity
+of merged group size protects against false positives at early times.
+It gives no finite scale guarantee at cycle entry. At m=16 the threshold
+m^(-1/3) gave exactly 14,542 matches out of 65,536. At the other extreme,
+a threshold of order o(1/√m) would fire too soon for almost all starts.
+
 ## M406–M434 boundary checks
 
 - [M425](../research/notes/late-targets-20261230/RECORD_JA.md) needs a one-visit

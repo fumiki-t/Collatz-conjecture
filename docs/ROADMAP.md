@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M437](../research/notes/late-targets-20261230/PROFILE_JA.md) suggests a direct
+lower bound on the total of individual largest jumps. Try to exploit
+the asymmetry between the even and odd predecessor pools. Avoid assuming
+the existence of a dominant cycle when estimating the earlier mergers.
+
 [M431–M434](../research/notes/late-targets-20261230/BITS_JA.md) suggest trying to bound
 mutual information on just one subsequence, allowing very slow prefix growth.
 A bound on information as a fraction of bit length is insufficient.

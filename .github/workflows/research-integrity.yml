@@ -106,6 +106,7 @@ jobs:
           tests/test_weight416.py
           tests/test_record421.py
           tests/test_source426.py
+          tests/test_profile435.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS
