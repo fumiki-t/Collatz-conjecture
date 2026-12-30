@@ -9,6 +9,17 @@
 
 **Last updated:** 2026-12-30
 
+[M440–M474](../research/notes/merger-loss-20261230/README.md) are OPEN.
+The proposed entropy limit in [M473](../research/notes/merger-loss-20261230/TAIL_JA.md)
+uses the graph on 1 through X. Retain components containing at least
+(ln X)^2 people and sample uniformly among the retained starts.
+The limit would be the entropy of unrestricted orbit classes. Its
+vanishing is equivalent to full convergence and remains unproved.
+[M469](../research/notes/merger-loss-20261230/CAP_JA.md)
+gives an extra term of about 0.4159187843 if all starts up to X are
+retained in a graph capped at ceil(X ln X). This term persists even
+under full convergence. Finite tests check arithmetic and small examples.
+
 [M435–M439](../research/notes/late-targets-20261230/PROFILE_JA.md) are OPEN.
 The largest one-step gain in the size of a synchronously merged group
 would locate cycle entry for almost all starts in each fixed periodic

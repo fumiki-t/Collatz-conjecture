@@ -1,5 +1,24 @@
 # Failed and deprioritized approaches
 
+## Removing the cap error by taking a single difference
+
+[M474](../research/notes/merger-loss-20261230/TAIL_JA.md) gives the same
+limit for entropy differences across two fixed positive multiples of
+X ln X for all possible class distributions. The unknown constant
+cancels. Keep the absolute entropy after size selection instead.
+Taking the threshold proportional to ln X at cap X leaves a positive
+contribution from early exits. Ignoring repeated early exits also fails.
+The first two-step example is 3 and 5 exiting to 8 with X=N=5.
+[M468](../research/notes/merger-loss-20261230/CAP_JA.md) gives the exact
+two-step correction and a positive lower bound at every fixed ratio.
+
+[M455](../research/notes/merger-loss-20261230/LADDER_JA.md) must discard
+doubles of periodic points when looking for a nonperiodic odd input.
+The integer 4 is off the cycle but its next odd input is 1.
+[M464](../research/notes/merger-loss-20261230/SPECTRUM_JA.md) also exhibits
+a failure of general small-order moment convergence at time 6m, even
+when the approximation in total variation holds.
+
 ## The finite threshold can miss the exact time
 
 In [M436–437](../research/notes/late-targets-20261230/PROFILE_JA.md), monotonicity

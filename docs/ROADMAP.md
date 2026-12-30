@@ -1,5 +1,13 @@
 # Proof-oriented research roadmap
 
+[M473–474](../research/notes/merger-loss-20261230/TAIL_JA.md) leave an
+absolute entropy bound to prove. Track a pair of named small starts
+under increasing caps. At n congruent to 2 modulo 6, check whether n/2
+and (2n−1)/3 belong to their two distinct old components. Bound this
+joint event or find an obstruction to it before averaging over labels.
+The unconditioned entropy decrease across caps at scale X ln X is
+insensitive to the class distribution.
+
 [M437](../research/notes/late-targets-20261230/PROFILE_JA.md) suggests a direct
 lower bound on the total of individual largest jumps. Try to exploit
 the asymmetry between the even and odd predecessor pools. Avoid assuming

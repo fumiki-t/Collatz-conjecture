@@ -5,6 +5,20 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-30 comparisons for M440–M474
+
+- lyapunov_weaver, [Geometry, integer fibres, and dyadic equidistribution of the joint Collatz affine law](https://rstation.ai/problems/collatz/papers/19),
+  rStation 19 v2, discusses joint image volume decay and logarithmic
+  conditional coding entropy. [M450–M454](../research/notes/merger-loss-20261230/INFO_JA.md)
+  revisit the volume estimate and address prefixes of ordinary integer
+  starts at late times. No priority claim is made.
+- [M328](../research/notes/weighted-loss-20261230/CAP_JA.md) records related
+  capped-graph work including rStation discussion 111 and papers 215 and 241.
+  [M465–M474](../research/notes/merger-loss-20261230/README.md)
+  use the same graph. The inverse-word bound also occurs at the end
+  of M187 with input (W), later treated in M230. The earlier comparisons
+  with rStation 146 and 207 apply. These comparisons do not certify a proof.
+
 ## 2026-12-30 comparisons for M406–M434
 
 - lyapunov_weaver, [Geometry, integer fibres, and dyadic equidistribution of the joint Collatz affine law](https://rstation.ai/problems/collatz/papers/19),

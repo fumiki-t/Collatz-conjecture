@@ -1,5 +1,16 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — Counting finite components by size
+
+[M440–M474](research/notes/merger-loss-20261230/README.md) compare
+simultaneous mergers, phase differences across restricted cycles,
+information from initial bits and the first unsuccessful descent.
+The capped graph uses first exits and a separate estimate for later
+labels. Component counts have an inverse-square tail in the proposed
+limiting size distribution. The proof includes uniform finite errors.
+The remaining class entropy could still be positive. All OPEN.
+proves_collatz=false.
+
 ## 2026-12-30 — First entry and the largest simultaneous merger
 
 [M435–M439](research/notes/late-targets-20261230/PROFILE_JA.md) extend the one-time

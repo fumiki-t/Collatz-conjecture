@@ -1086,6 +1086,44 @@ The proposed simultaneous classification is in probability over starting
 integers. The limiting mean jump has yet to be shown to equal 1/4.
 No claim status change. H72, H112 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-30 [M440–M474](../research/notes/merger-loss-20261230/README.md),
+first introduced here. All OPEN. Internal checks only, independent
+mathematical audit pending. Assumptions, proofs and finite tests are
+linked from the respective drafts.
+
+- [M440–M444](../research/notes/merger-loss-20261230/CUT_JA.md) bound the sum
+  of the largest individual increases on a binary tree and express the
+  residual by class. Uses M257–258, M346, M401, M408 and M435–437.
+  The target simultaneous collision probability remains unknown.
+- [M445–M449](../research/notes/merger-loss-20261230/PHASE_JA.md) use
+  M365, M386–396 and M411–415. The exponent 0.413895 requires exact
+  closure at the first coefficient drop and both time and height bounds.
+  The 0.421463 bound allows a positive excess under the stated constraints.
+- [M450–M454](../research/notes/merger-loss-20261230/INFO_JA.md) identify the
+  leading mutual information of growing initial prefixes with a late
+  value. Uses M233–239, M251, M257–262, M406–410, M421–424 and M431–434.
+  The proposed coefficient is half the still unknown escape density.
+- [M455–M459](../research/notes/merger-loss-20261230/LADDER_JA.md) use
+  M181, M235, M257–263, M309, M325, M332–334, M378–380 and M421–424.
+  Mass on the first unsuccessful stage preserves orbit classes. A power
+  1/20 in the loss bound does not reach the reciprocal scale.
+- [M460–M464](../research/notes/merger-loss-20261230/SPECTRUM_JA.md) use
+  reciprocal sampling, M284, M398–403, M419 and M456. The finite return
+  correction recovers a proposed class entropy and power sums. M464
+  uses M219 for the failure at order 0.84 and time 6m.
+- [M465–M469](../research/notes/merger-loss-20261230/CAP_JA.md) use
+  M257–263 and M456–457 in the setting of M328–331. Overlapping exits
+  already occur at X=N=5 in two steps. A finite rational enclosure of
+  the overshoot constant is separate from its limiting interpretation.
+- [M470–M474](../research/notes/merger-loss-20261230/TAIL_JA.md) combine
+  M186–187 with input (W) from M230, M231 and M465–469. They compare
+  counts at all integer thresholds, entropy after selection and entropy
+  lost at each added vertex. The threshold (ln X)^25 in M473 needs only
+  the early exit bound and M467. Differences between large caps cancel
+  the unrestricted class entropy.
+
+No status transitions. H72, H112 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;
