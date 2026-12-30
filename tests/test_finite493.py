@@ -70,3 +70,71 @@ def test_harmonic_injection():
                     assert x & -x == 2**(j-i)
                     x >>= j-i
                 assert x == y
+
+
+def lower_layer(old, n, scale):
+    # Approximate scale*rho_n from below. The error bound is separate.
+    m = 3*len(old)
+    out = [-1]*m
+    for a in range(m):
+        if out[a] >= 0:
+            continue
+        orbit = [a]
+        z = (2*a) % m
+        while z != a:
+            orbit.append(z)
+            z = 2*z % m
+        # Initialise the recursion at a by unfolding 96 steps.
+        h = 0
+        for i in reversed(range(96)):
+            b = orbit[i % len(orbit)]
+            term = 3*old[((2*b-1)//3) % len(old)] if b % 3 == 2 else 0
+            h = (h+term)//2
+        for b in reversed(orbit):
+            term = 3*old[((2*b-1)//3) % len(old)] if b % 3 == 2 else 0
+            h = (h+term)//2
+            out[b] = h
+    assert scale*3**n < 2**96 and min(out) >= 0
+    return out
+
+
+def certify(nmax=12):
+    scale = 2**64
+    old, err = [scale], 0
+    for n in range(1, nmax+1):
+        new = lower_layer(old, n, scale)
+        bound = 3*err+3
+        assert sum(new) <= scale*len(new) <= sum(new)+bound*len(new)
+        winner, top, runner = 0, -10*scale, -10*scale
+        for x in range(1, 2*len(new), 2):
+            diff = new[x % len(new)]-old[x % len(old)]
+            lo = (diff-err)//x
+            hi = -(-(diff+bound)//x)
+            if lo > top:
+                runner = max(runner, top_hi if winner else -10*scale)
+                winner, top, top_hi = x, lo, hi
+            else:
+                runner = max(runner, hi)
+        assert top > max(0, runner)
+        decimal = (top*10**8+scale//2)//scale
+        assert (decimal-1)*scale < top*10**8
+        assert top_hi*10**8 < (decimal+1)*scale
+        yield n, winner, decimal
+        old, err = new, bound
+
+
+def test_max_increment():
+    rows = list(certify())
+    assert [x for _, x, _ in rows] == [5, 1, 13, 5, 1, 161, 121, 91, 137, 103, 155, 233]
+    assert [d for _, _, d in rows] == [
+        20000000, 14285714, 6360474, 9291410, 3667409, 2645875,
+        2628050, 2636314, 2611757, 2628720, 2557386, 2550653]
+    for n, x, _ in rows[5:]:
+        z = x
+        for _ in range(n):
+            z = 3*z+1
+            z //= z & -z
+            assert z != x
+        if n < len(rows):
+            w = 3*x+1
+            assert w//(w & -w) == rows[n][1]

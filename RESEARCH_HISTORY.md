@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-31 — Adjacent finite ternary depths
+
+[M497](research/notes/adjacent-labels-20261231/ESCAPE_JA.md) gives a
+proposed escape criterion. The maximizing odd representatives move
+along one actual trajectory for depths 6 through 12. The maximum
+increases twice in that interval. OPEN. proves_collatz=false.
+
 ## 2026-12-31 — Which components or ternary residues carry the mass?
 
 [M475–M496](research/notes/adjacent-labels-20261231/README.md) separate

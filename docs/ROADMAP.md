@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M497](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md)
+isolates a maximum over two adjacent depths. Track the positive
+and negative contributions to that difference over many levels.
+Single-level monotonicity fails and the maximizing point can move.
+
 [M494–496](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md)
 suggest an upper bound for the change in the weighted finite ternary
 law on adjoining depths. An escape would force a persistent positive

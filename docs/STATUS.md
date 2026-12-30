@@ -9,6 +9,11 @@
 
 **Last updated:** 2026-12-31
 
+[M497](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md) is OPEN.
+It would suffice for excluding escape to bound the maximum positive
+increase of the weighted ternary residues on adjacent depths along
+one subsequence. The maximum can increase from depth 7 to 8.
+
 [M475–M496](../research/notes/adjacent-labels-20261231/README.md) are OPEN.
 [M493–496](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md)
 use the ordinary odd representatives of the finite ternary distribution.

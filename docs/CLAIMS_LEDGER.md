@@ -1155,6 +1155,13 @@ Independent mathematical audit pending. No status transitions.
 
 H72, H112, H133 remain OPEN. proves_collatz=false.
 
+2026-12-31 [M497](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md),
+first introduced here. OPEN, based on M493–495. On excluding returns
+of odd period at most n, the maximum increase on adjacent depths
+would tend to zero without escape and stay positive in the limit
+inferior otherwise. Integer interval checks through 12 show failure
+of monotonicity. Independent audit pending. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

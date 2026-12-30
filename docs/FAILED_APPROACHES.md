@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Assuming the maximum increase decreases at each depth
+
+[M497](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md) has
+D7 < D8 and D9 < D10 even with the short return exclusion.
+The new [test](../tests/test_finite493.py) uses integer enclosures
+for every odd representative, including the winner and runner-up.
+A long-range decay bound is still possible.
+
 ## Replacing a moving ordinary target by a typical root
 
 [M480–484](../research/notes/adjacent-labels-20261231/POINT_JA.md)
