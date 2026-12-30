@@ -1,5 +1,14 @@
 # Proof-oriented research roadmap
 
+[M405](../research/notes/return-phases-20261230/STOP_JA.md) isolates an
+individual target after a random stopping time. Seek a vanishing
+fraction of the common interval that can contribute to the same
+target, or an independent bound on high repeated visits.
+The first return with a single block in
+[M388](../research/notes/return-phases-20261230/PRIMITIVE_JA.md)
+remains a separate obstruction. Test the phase seam before
+using an ordering assertion for unequal gaps.
+
 [M375](../research/notes/phase-gaps-20261230/RETURN_JA.md) leaves a single
 rational time ratio per dyadic interval under the stated cap.
 Attack the first block, where there may be no intermediate

@@ -5,6 +5,23 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-30 comparisons for M376–M405
+
+- [Power bounds for first Collatz landings and moments of ancestor labels](https://rstation.ai/problems/collatz/papers/102)
+  includes a stronger power for the first-landing failure comparison.
+  [M379](../research/notes/return-phases-20261230/MASS_JA.md) uses the internal
+  signed-weight bound. No external landing theorem is assumed here.
+- [Coalescence of orbits, natural density of invariant sets and primes for Collatz-type maps](https://arxiv.org/pdf/2611.39424)
+  gives related context on invariant sets and time mixtures. Compare
+  section 12.7, especially the binomial local bound.
+  [M397–M405](../research/notes/return-phases-20261230/CLOCK_JA.md) use internal
+  clock and residue estimates. Priority has not been established.
+- [M391 and M395](../research/notes/return-phases-20261230/SIGNED_JA.md)
+  retain the distinction between the BLS linear-form estimate and
+  the L3 preprint assumption used in M104. See also
+  [Chudnovsky, pp. 9 and 36](https://arxiv.org/pdf/2610.28079#page=9).
+  The latter proof has not been independently audited here.
+
 ## 2026-12-30 comparisons for M353–M375
 
 [De Jesús, 2612.11623v1](https://hexagonmath.org/pdf/2612.11623v1),

@@ -83,7 +83,7 @@ $$
 
 ### 外部定理なしのまとめ
 
-3の場合は $Nr|\alpha-u/r|\le CK^2/\sqrt{mN}\le C\sqrt{K^3/m}$、2の場合は $CK^3/m$ 以下。1では $CKN/m=o(1)$（(3) と $K=O(m^{0.332125})$）。結局
+3の場合は $Nr|\alpha-u/r|\le CK^2/\sqrt{mN}\le C\sqrt{K^3/m}$、2の場合は $CK^3/m$ 以下。1では $CKN/m=o(1)$（(3) と $K=O(m^{0.33221})$）。結局
 $$
  \boxed{\quad 1\le r\le K,\qquad N|r\alpha-u|=o(1).\quad} \tag{13}
 $$

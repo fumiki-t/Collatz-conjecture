@@ -25,15 +25,15 @@ def test_constants_and_integer_exponents():
     assert 2**158496 < 3**100000 < 2**158497
     assert 2**280735 < 7**100000 < 2**280736
     assert ((2-a)*d+(2*b-3)*b)/(a+c) < F('0.3266')
-    assert ((2-a)*(2*b-F(2, 3))+(2*b-3)*F(3, 2))/(3*a-F(2, 3)) < F('0.31649')
-    k = F('0.3165')
-    K = k+F(1, 64)
-    assert 1/a+F(1, 64) < F('0.647')
+    assert 3*(F(3,2)-(2-b)*(3-5*b/3))/(8*a) < F('0.319707')
+    k = F('0.31971')
+    K = k+F(1, 80)
+    assert 1/a+F(1, 80) < F('0.647')
     assert K+F('0.647') < 1
-    assert 1-3*K == F('0.003625')
+    assert 1-3*K == F('0.00337')
     assert K*F('3.005') < 1
     assert K*F('3.001') < 1 and K*F('1.501') < F(1, 2)
-    assert k*F('3.15') < 1
+    assert k*F('3.127') < 1
     assert k+F('0.647') < 1-F(1, 50) and (1-3*k)/2 > F(1, 50)
 
 
@@ -50,6 +50,11 @@ def test_pair_alphabet_and_difference_count():
     alphabet = [(0, 0), (0, 1), (1, 1)]
     diff = Counter((a-c, b-d) for (a, b), (c, d) in product(alphabet, repeat=2))
     assert diff[0, 0] == 3 and len(diff) == 7
+    # Compute entropy times nine as log_2(9^9 / prod(count^count)).
+    from math import prod
+    ratio = F(9**9, prod(n**n for n in diff.values()))
+    assert ratio == 3**15
+    assert ratio > F(3**18, 2**6)  # Former 9(2 log_2(3) - 2/3).
     # Every subset of two pairs. Keep only codes with injective differences.
     words = [u+v for u, v in product(alphabet, repeat=2)]
     for mask in range(1, 2**len(words)):

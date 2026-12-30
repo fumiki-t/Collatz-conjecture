@@ -1015,6 +1015,40 @@ All OPEN, independent review pending. No prior status changes.
 
 H72, H112 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-30 [M376–M405](../research/notes/return-phases-20261230/README.md), first introduced here.
+All OPEN, independent review pending. No claim status changes.
+
+- [M376–M380](../research/notes/return-phases-20261230/MASS_JA.md) use M233–M234, M256,
+  M309, M311, M324–M325, M332–M334, M346–M347 and M357–M359.
+  The signed incoming weights have a proposed absolute tail of order
+  X^(-9/40000). Class membership still involves unrestricted time.
+- [M381–M385](../research/notes/return-phases-20261230/HIGH_JA.md) use M234–M239,
+  M251, M257, M262, M271, M293–M294 and M371. The normal tilt
+  concerns paths sampled under early arrival. Equation (22) uses
+  the unconditional clock with a window.
+- [M386–M390](../research/notes/return-phases-20261230/PRIMITIVE_JA.md) use M365,
+  M370–M375 and the corrected M100 method. The ordering lemma
+  requires equal endpoint gaps. The small-gap certificate also needs
+  the transfer to large denominators.
+- [M391–M394](../research/notes/return-phases-20261230/SIGNED_JA.md) use M59,
+  M67, M247, M249, M365–M368 and M372. Keep the five exponent
+  rows and their arithmetic assumptions separate.
+- [M395–M396](../research/notes/return-phases-20261230/WIDTH_JA.md) combine the
+  corrected M99–M104, M370–M375 and M386. M100's former entropy
+  constant is refuted by uniform ternary input. The proposed exponents
+  are now 0.31971 and 1/80, with degree 3.127 in M103.
+- [M397–M400](../research/notes/return-phases-20261230/CLOCK_JA.md) use M234,
+  M236–M239, M257–M258 and M262. A reciprocal weight on a factor-three
+  interval removes the phase in the local clock law.
+- [M401–M404](../research/notes/return-phases-20261230/ATOM_JA.md) use M309, M262–M263
+  and M397–M399. The uniform derivative estimate concerns nonperiodic
+  targets. [M405](../research/notes/return-phases-20261230/STOP_JA.md) gives a shorter
+  route via M235–M236, M309 and M401 to the unweighted three cases.
+  No vanishing bound for the scaled maximum has been established
+  without a hypothesis on the orbits.
+
+H72, H112 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

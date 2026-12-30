@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-30
 
+[M376–M405](../research/notes/return-phases-20261230/README.md) are OPEN pending independent audit.
+For X=2^m, count starts in [X,3X) landing on each y≥3 exactly at step 6m.
+[M405](../research/notes/return-phases-20261230/STOP_JA.md) proposes three scales
+for the largest count. They are o(X/√m) under convergence to one,
+Θ(X/√m) for escape without other cycles, and Θ(X) with another cycle.
+The observed finite counts cannot distinguish these alternatives.
+[M396](../research/notes/return-phases-20261230/WIDTH_JA.md) also records the correction
+to M100 and consequences. H72 and H133 remain OPEN.
+
 [M353–M375](../research/notes/phase-gaps-20261230/README.md) are OPEN pending independent review.
 [M369](../research/notes/phase-gaps-20261230/GAP_JA.md) proposes a first drop or a
 coefficient above 1024/243−cx^(−0.001) by 2 floor(x^0.1)
@@ -147,9 +156,9 @@ limit 0.9653 for the minimum relative to the balanced rational
 minimum. Fast escape and nontrivial cycles remain open.
 
 [M99–M105](../research/notes/difference-code-20261229/README.md) (OPEN) proposes a selected-scale
-bound of power 0.3165 for low visits per peak. It would require
+bound of power 0.31971 for low visits per peak. It would require
 infinitely many peaks of any fixed ratio below four under polynomial
-odd-height growth of degree 3.15. A separate application using L3
+odd-height growth of degree 3.127. A separate application using L3
 would give a max/min ratio above four minus a vanishing error for
 large contracting segments with nondecreasing endpoints, including
 cycles. The short-denominator filter and the repeated-root argument

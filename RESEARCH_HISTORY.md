@@ -1,5 +1,15 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — Three possible sizes of a single-time maximum
+
+[M376–M405](research/notes/return-phases-20261230/README.md) combine
+power estimates for class weights, early arrival clocks and
+constraints on successive returns with fixed rational time ratio.
+The last three notes give a late distribution model and a shorter
+proof candidate for the maximum-count criterion. The M100 entropy
+and downstream rates have been corrected. Independent audit pending.
+H72, H112 and H133 remain OPEN. proves_collatz=false.
+
 ## 2026-12-30 — A coefficient above four and the next return
 
 [M353–M375](research/notes/phase-gaps-20261230/README.md) use common recurrences

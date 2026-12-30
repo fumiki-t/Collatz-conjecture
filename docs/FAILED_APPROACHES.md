@@ -1,5 +1,19 @@
 # Failed and deprioritized approaches
 
+## Two arithmetic errors and one limit issue in M376–M405
+
+In [M100](../research/notes/difference-code-20261229/CODE_JA.md) the entropy
+of differences of two uniform ternary symbols is 5 log₂(3)/3.
+Using 2 log₂(3)−2/3 gave an unsupported rate. The earlier test checked
+only the downstream arithmetic. The new test evaluates the distribution
+itself. See [the corrections](../research/notes/return-phases-20261230/WIDTH_JA.md).
+In [M387](../research/notes/return-phases-20261230/PRIMITIVE_JA.md) the terminal
+gap 7 with parameters 84 and 53 gives initial gap 5. Ignoring
+the seam invalidates the general monotonicity inference.
+In [M403](../research/notes/return-phases-20261230/ATOM_JA.md) total variation
+alone allows a spike of mass m^(-1/3) at one time. The separate
+adjacent-time estimate is needed to recover the local coefficient.
+
 ## Two restrictions in M365–M375
 
 [M366](../research/notes/phase-gaps-20261230/GAP_JA.md) allows adjacent nonzero
