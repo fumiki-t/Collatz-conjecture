@@ -5,6 +5,19 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-30 comparisons for M353–M375
+
+[De Jesús, 2612.11623v1](https://hexagonmath.org/pdf/2612.11623v1),
+abstract, addresses finite first crossings with cap 3.2395 for
+all starts at least two. [M369](../research/notes/phase-gaps-20261230/GAP_JA.md)
+requires a sufficiently large start and controls a deadline.
+[M371](../research/notes/phase-gaps-20261230/WIDE_JA.md) concerns oscillation given
+distinct odd inputs. [M373](../research/notes/phase-gaps-20261230/SCALES_JA.md)
+requires a one-sided rational exclusion. The prior
+[scale-localization comparison](https://rstation.ai/problems/collatz/papers/266)
+is also relevant to [M364](../research/notes/phase-gaps-20261230/BIAS_JA.md).
+These drafts are comparisons only. Priority remains open.
+
 ## 2026-12-30 comparisons for M328–M352
 
 These are comparisons with research drafts. Their claims are

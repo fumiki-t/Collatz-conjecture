@@ -990,6 +990,31 @@ and the relevant scope restrictions.
 
 H72 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-30 [M353–M375](../research/notes/phase-gaps-20261230/README.md), first introduced here.
+All OPEN, independent review pending. No prior status changes.
+
+- [M353–M356](../research/notes/phase-gaps-20261230/PEAK_JA.md) use M299, M336–M338
+  and M352. Common recurrences constrain multiple collisions at once.
+- [M357–M360](../research/notes/phase-gaps-20261230/TAILS_JA.md) use M197, M256,
+  M325, M346–M348 and a bound of the form M344 or M122.
+  The exceptional contribution to the first moment is localized.
+- [M361–M364](../research/notes/phase-gaps-20261230/BIAS_JA.md) use M299, M340,
+  M342–M345 and M349. The four test times and rational
+  approximation to the progression step are part of the statement.
+- [M365–M369](../research/notes/phase-gaps-20261230/GAP_JA.md) use M67, M247,
+  M298–M300 and M336. A rational floor inequality gives
+  asymptotic exponent 9.9. Annihilation on a phase interval
+  suffices for the individual alternative above the factor four.
+- [M370–M371](../research/notes/phase-gaps-20261230/WIDE_JA.md) use M336–M337, M353
+  and, in the quantitative version, M299. Distinct odd inputs are required.
+- [M372–M374](../research/notes/phase-gaps-20261230/SCALES_JA.md) use M365–M371
+  for two arithmetic sets of starts and their lower logarithmic
+  densities. [M375](../research/notes/phase-gaps-20261230/RETURN_JA.md) uses M365,
+  M369 and M370 to locate intermediate odd times for bounded
+  failures, if the denominator has intermediate multiples.
+
+H72, H112 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

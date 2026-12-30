@@ -9,6 +9,16 @@
 
 **Last updated:** 2026-12-30
 
+[M353–M375](../research/notes/phase-gaps-20261230/README.md) are OPEN pending independent review.
+[M369](../research/notes/phase-gaps-20261230/GAP_JA.md) proposes a first drop or a
+coefficient above 1024/243−cx^(−0.001) by 2 floor(x^0.1)
+steps for every sufficiently large start. For distinct odd
+inputs [M371](../research/notes/phase-gaps-20261230/WIDE_JA.md) proposes a range ratio
+above 6−cx^(−0.001) by 2 floor(x^0.464) steps.
+[M375](../research/notes/phase-gaps-20261230/RETURN_JA.md) identifies one common rational
+for bounded failures on each dyadic interval. Large peaks
+and single-block returns remain possible. H72 and H133 stay OPEN.
+
 [M328–M352](../research/notes/weighted-loss-20261230/README.md) are OPEN pending independent review.
 For sufficiently large starts, [M352](../research/notes/weighted-loss-20261230/TIMED_JA.md)
 proposes a drop at the first coefficient crossing or a prior

@@ -1,5 +1,15 @@
 # Proof-oriented research roadmap
 
+[M375](../research/notes/phase-gaps-20261230/RETURN_JA.md) leaves a single
+rational time ratio per dyadic interval under the stated cap.
+Attack the first block, where there may be no intermediate
+multiple of the denominator. Also track the next local
+maximum after a forced excursion and the return below it.
+[M371](../research/notes/phase-gaps-20261230/WIDE_JA.md) needs distinct odd inputs.
+[M359](../research/notes/phase-gaps-20261230/TAILS_JA.md) leaves the entire excess
+mean on a sparse set that may contain a full escaping path.
+A new argument must estimate that contribution.
+
 [M352](../research/notes/weighted-loss-20261230/TIMED_JA.md) shifts the local obstruction to a
 large upward excursion before any coefficient drop. Track
 the first return after that rise with the same initial integer.

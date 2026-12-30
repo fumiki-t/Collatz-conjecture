@@ -1,5 +1,16 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — A coefficient above four and the next return
+
+[M353–M375](research/notes/phase-gaps-20261230/README.md) use common recurrences
+or a restriction to phases with zero carry. The latter leads
+to a proposed deadline for a drop or a coefficient approaching
+1024/243. Distinct odd inputs permit a larger oscillation
+bound. Under a cap approaching six, a failed drop or a repeated
+odd input forces a common time ratio on a dyadic interval.
+Parallel investigations localize the inverse mass tail and
+improve elementary bounds for joint images. All await review.
+
 ## 2026-12-30 — Can individual exceptional orbits be detected at finite scales?
 
 [M328–M352](research/notes/weighted-loss-20261230/README.md) introduce a finite-time

@@ -1,5 +1,22 @@
 # Failed and deprioritized approaches
 
+## Two restrictions in M365–M375
+
+[M366](../research/notes/phase-gaps-20261230/GAP_JA.md) allows adjacent nonzero
+carries. Extending a zero relation through all positions
+would miss the local pattern 3, −4 with intermediate value 1
+when the second multiplier is 4. M367 compares two visits
+using the exact gap length. Also, a Dirichlet budget of order
+sqrt(N) only guarantees b of order N^(1/17.8) from M365.
+That exponent does not ensure many rows in bins of width
+m^(−1/128) at N of order m^0.08. M368 uses a budget of order N.
+
+[M375](../research/notes/phase-gaps-20261230/RETURN_JA.md) has no intermediate
+checkpoint when the first drop already uses the reduced pair.
+The factor approaching six in M371 does not apply across a
+repeat of an odd input. A bound on the truncated mean
+also does not control the unrestricted mean in M359.
+
 ## Removing the large-start qualification in M352
 
 The deadline 2 floor(x^(35/192)) was chosen using exponent

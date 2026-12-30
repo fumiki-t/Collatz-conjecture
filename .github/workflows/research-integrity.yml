@@ -91,6 +91,11 @@ jobs:
           tests/test_sparse_steps.py
           tests/test_arbitrary345.py
           tests/test_flux346.py
+          tests/test_peak353.py
+          tests/test_tails357.py
+          tests/test_bias361.py
+          tests/test_gap365.py
+          tests/test_wide370.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS
