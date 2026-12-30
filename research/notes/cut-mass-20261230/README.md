@@ -1,10 +1,10 @@
 # M195–M223　逆像木、奇数比率の限界と1に達するまでの手数
 
-2026-12-30。基点 [6104ce8](https://github.com/fumiki-t/Collatz-conjecture/commit/6104ce81ec2f6708914be25f4cf7f4ad6a249307)。一般論は OPEN、外部入力 R のみを使う M215 は CONDITIONAL。全て独立監査前。proves_collatz=false。
+2026-12-30。基点 [6104ce8](https://github.com/fumiki-t/Collatz-conjecture/commit/6104ce81ec2f6708914be25f4cf7f4ad6a249307)。一般論は OPEN、外部入力 R のみを使う M215 は CONDITIONAL。初稿時は全て独立監査前。[後日の監査範囲と記号の訂正](../phase-transfer-20261230/COLLISION_JA.md) を参照。proves_collatz=false。
 
 ## 今回の主張の範囲
 
-短縮コラッツ写像は奇数で $(3x+1)/2$、偶数で $x/2$ とする。単元は3の倍数でない点を指す。$N_d^*(a)$ は $T^d u=a$ を満たす単元の数で、同じ深さの異なる語に同じ $u$ は対応しない。
+短縮コラッツ写像は奇数で $(3x+1)/2$、偶数で $x/2$ とする。単元は3の倍数でない点を指す。通常整数の根に対する $N_d^*(a)$ は $T^d u=a$ を満たす単元の数で、同じ深さの異なる合法語に同じ $u$ は対応しない。一般の三進単元に拡張するときは、単元に至る合法な逆語を数える。異なる語が同一点に至ることがあるが、奇数回数も固定すれば重複しない。
 
 **二つの主要な証明候補の一つ** は [M201](TREES_JA.md)。全ての単元根で一様に
 $$

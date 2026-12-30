@@ -1,5 +1,17 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — weighted inverse counts at ordinary roots
+
+[M308–M327](research/notes/phase-transfer-20261230/README.md) record the
+scope of the review at f9d0a7c and the ternary collision at
+depth one. The signed increments now use a fixed summable
+source. The two arrival times give a formula for high odd
+fractions at moving targets. The positive weighted sum over
+ordinary roots separates cycle and escape deficits. Neither
+deficit has been shown to vanish. Finite controls cover all
+six groups in the index. All new arguments await independent
+review.
+
 ## 2026-12-30 — a harmonic sum of output bits
 
 [M305–M307](research/notes/harmonic-output-20261230/README.md)

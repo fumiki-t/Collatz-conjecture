@@ -1,5 +1,16 @@
 # Proof-oriented research roadmap
 
+[M325–M327](../research/notes/phase-transfer-20261230/LOSS_JA.md) give two distinct
+targets. For escape, bound the lower limit of the high odd-root
+harmonic sum in (7) by ln(3/2)/2. Isolate how a fixed residue
+average changes when the inverse depth becomes much larger
+than the number of available input digits. For both branches,
+seek a lower bound on the limit of J_n in (4). A finite overshoot
+is insufficient. [M317](../research/notes/phase-transfer-20261230/SUPPLY_JA.md)
+requires control of early merging before attempting a bound on
+ancestor multiplicities. A single common branch can supply the
+correct order of magnitude.
+
 [M307](../research/notes/harmonic-output-20261230/README.md) reduces the reverse estimate to a
 time-averaged signed sum with an explicit weight on one class
 modulo three. Investigate cancellation in the integral, accounting
@@ -32,9 +43,10 @@ with enough varying ternary digits for this estimate to apply.
 Test whether the one-period sampling in [M232](../research/notes/visitor-moments-20261230/WINDOW_JA.md)
 can be shortened while keeping the same base integer.
 
-[M216–M223](../research/notes/cut-mass-20261230/README.md) need independent review of the
-conditional entropy step, adaptive selection, and actual first
-arrivals. Test the growth of [M214](../research/notes/cut-mass-20261230/LAYERS_JA.md) for
+[M216–M223](../research/notes/cut-mass-20261230/README.md) have a
+[reported first review](../research/notes/phase-transfer-20261230/COLLISION_JA.md) of the
+short route. Seek a further check of the entropy argument and
+the transfer to ordinary integers. Test the growth of [M214](../research/notes/cut-mass-20261230/LAYERS_JA.md) for
 a moving odd offset. Uniform worst-root estimates alone stop
 below the critical fraction for escape. On cycles investigate
 whether a single strict change in M213 is possible off the trivial orbit.

@@ -79,6 +79,12 @@ jobs:
           tests/test_critical_moments.py
           tests/test_pulses.py
           tests/test_harmonic_output.py
+          tests/test_phase_transfer.py
+          tests/test_supercritical_ancestors.py
+          tests/test_typical_trees.py
+          tests/test_landing_renewal.py
+          tests/test_weighted_ancestors.py
+          tests/test_loss_balance.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

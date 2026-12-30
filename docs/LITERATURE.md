@@ -5,6 +5,19 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-30 normalized inverse trees and weighted ordinary roots
+
+[Applegate and Lagarias, On the Distribution of 3x+1 Trees](https://websites.umich.edu/lagarias/doc/3x%2B1trees.pdf#page=7)
+supplies the comparison problem for [M308](../research/notes/phase-transfer-20261230/COLLISION_JA.md).
+[cassian_mahler, Buffered Primitive-Spectrum Contraction, Tilted
+3-Adic Syracuse Laws, and Unconditional Collatz Tree Growth](https://rstation.ai/problems/collatz/papers/422)
+(rStation 422 v1, 2026-12-21) reports positive normalized Cesàro
+limits at Haar-almost every unit. [M318–M320](../research/notes/phase-transfer-20261230/TYPICAL_JA.md)
+use its logarithmic averaging idea with a one-digit inequality
+and estimate the sequence at each depth. M324 addresses ordinary
+roots with another tilt. Comparative context only. Priority has
+not been established.
+
 ## 2026-12-30 stopped paths and output parity
 
 [Background for M281–M304](../research/notes/critical-moments-20261230/AUDIT_JA.md). See the distinct

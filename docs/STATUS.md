@@ -9,6 +9,20 @@
 
 **Last updated:** 2026-12-30
 
+[M308–M327](../research/notes/phase-transfer-20261230/README.md) are OPEN. The
+[supplied independent review](../research/notes/phase-transfer-20261230/COLLISION_JA.md)
+supports the specified short route at f9d0a7c. We corrected the
+meaning of a leaf count over general ternary roots. The collision
+at −1/4 already occurs at depth one. No status has been promoted.
+The new [weighted balance](../research/notes/phase-transfer-20261230/LOSS_JA.md)
+separates the deficits from escape and nontrivial cycles. The
+lower bound needed to make both zero is missing. The
+[moving ancestor counts](../research/notes/phase-transfer-20261230/SUPPLY_JA.md)
+cover odd fractions above log base three of two, with a moving
+maximum and a diverging input scale. The finite controls in the
+index test identities and small examples only. No counterexample
+to Collatz was found.
+
 [M305–M307](../research/notes/harmonic-output-20261230/README.md) propose a weighted sum of the last
 bit over the first 2^t integers. Any counterexample forces
 a positive linear lower bound in time. A generating function

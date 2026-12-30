@@ -925,6 +925,34 @@ exact integral formula and residue recursion with a finite sign
 obstruction at times 15 and 16. [Finite checks](../tests/test_harmonic_output.py).
 The sublinear upper bound is open. proves_collatz=false.
 
+2026-12-30 [M308–M327](../research/notes/phase-transfer-20261230/README.md), first introduced here.
+All OPEN, self-checked, pending independent mathematical review.
+The [review at f9d0a7c](../research/notes/phase-transfer-20261230/COLLISION_JA.md)
+covers earlier candidates only. The overbroad injection wording is
+corrected with no old status changes. Dependencies and tests appear
+in the linked notes.
+
+- M308 gives collision constraints and a pair count using M201, M219.
+- M309–M310 (M233, M307) give a ternary cancellation estimate for
+  arbitrary future functions and a bound on parity increments.
+- M311–M313 use this estimate for signed increments on actual integers,
+  bounded variation at a target and the output word transition.
+- M314–M317 use the selection in M281–M282, M233, M236, M238, M256–M257
+  and M263 for two simultaneous clocks at escaping integer targets.
+  The high odd fraction criterion uses distinct visited odd points.
+- M318–M320 rederive a one-digit version of the M199 averaging step,
+  then obtain normalized tree counts at each depth and distribution
+  functions at almost every ternary root for fixed tilt in [1/4,1/2].
+- M321–M323 use M309 and the M299 log bound for quantitative landing
+  laws and two clock residues. Only the comparison with q_Y needs M256.
+- M324 uses M309, M311, M236 at every fixed ordinary positive root,
+  with leaf weight 3^q/2^n. M325–M327 use the weighted kernel to
+  separate a positive-series deficit into escape and cycle terms.
+  A one-sided lower bound sufficient to close both is OPEN. The first
+  three terms rule out monotonicity. M327 also uses M234 and M263.
+
+H72, H112, H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

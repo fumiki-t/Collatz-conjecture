@@ -1,5 +1,30 @@
 # Failed and deprioritized approaches
 
+## Extending ordinary parity inversion to all ternary roots
+
+The shared [audit and M308](../research/notes/phase-transfer-20261230/COLLISION_JA.md)
+give E(−1/4)=O(−1/4) at depth one. Integrality at 3 does not
+supply the parity test at 2. At fixed depth and odd count the
+constant term still recovers the word. At fixed rational root
+the reduced denominator bounds the multiplicity. This correction
+does not affect the fixed-count route to M201.
+
+## Using successive finite lower bounds in the weighted balance
+
+The positive summands of [M326](../research/notes/phase-transfer-20261230/LOSS_JA.md)
+suggest trying a monotone approximation. At cut n the weights
+also change with n. Already 1/8, 1/4, 31/240 cross the proposed
+limit twice. The absolute variation estimate survives. It
+does not give a one-sided bound on the limit.
+
+## Dropping the lower edge of a moving landing cut
+
+For [M322](../research/notes/phase-transfer-20261230/RENEWAL_JA.md), setting the
+observable to zero below or at Y can change its difference from
+the shifted observable even at x=Y=1, since T(1)=2. At x=Y=5
+the image is 8. Retain the full possible defect interval
+[(2Y−1)/3,2Y]. The uniform order of the error is unchanged.
+
 ## Pointwise sign of the generating function
 
 [M307](../research/notes/harmonic-output-20261230/README.md) gives positive values at both t=15 and
