@@ -5,6 +5,15 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-31 comparisons for M498–M520
+
+The [source notes](../research/notes/transport-profile-20261231/PRIOR_JA.md)
+link to Tao on mixing, Freund on a terminal parity test and signed
+differences, Valbuena and Weaver on reciprocal weights, and plasma-ai
+on first arrivals, level measures and clock coupling. The comparisons
+also qualify the novelty of M305–307 and M493–497. Priority of the
+fixed odd count and input split remains unestablished.
+
 ## 2026-12-31 comparisons for M475–M496 and earlier inverse tree claims
 
 See the [source comparison with links and scope](../research/notes/adjacent-labels-20261231/PRIOR_JA.md).

@@ -1,5 +1,12 @@
 # Proof-oriented research roadmap
 
+[M520](../research/notes/transport-profile-20261231/SPLIT_JA.md)
+focuses the escape question on a signed sum over a single odd count
+in the range from (512/243)^m to 2^(1.661m). Obtain cancellation
+at those actual magnitudes. A bounded variation estimate on the
+unit interval loses too much at the origin. Check the cutoff
+commutator and the escape endpoint before building on this reduction.
+
 [M497](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md)
 isolates a maximum over two adjacent depths. Track the positive
 and negative contributions to that difference over many levels.

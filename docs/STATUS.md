@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-31
 
+[M498–M520](../research/notes/transport-profile-20261231/README.md) are OPEN.
+[M520](../research/notes/transport-profile-20261231/SPLIT_JA.md) proposes
+two limits at the same time and odd count. Test odd starts below 2^(9m)
+with exactly 5m odd inputs in 9m shortcut steps. Add 1/x for an odd
+output and subtract it for an even one. The proposed split at
+2^(9m)/3^(5m) separates cyclic and escaping mass. Neither limit is
+known here to vanish. Earlier work already uses signed sums with the
+odd counts combined. See the [comparison](../research/notes/transport-profile-20261231/PRIOR_JA.md).
+
 [M497](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md) is OPEN.
 It would suffice for excluding escape to bound the maximum positive
 increase of the weighted ternary residues on adjacent depths along

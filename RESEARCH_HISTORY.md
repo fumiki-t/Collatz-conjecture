@@ -1,5 +1,16 @@
 # Collatz conjecture research history
 
+## 2026-12-31 — A fixed odd count and a split by starting value
+
+[M498–M520](research/notes/transport-profile-20261231/README.md)
+retain the exact duration of inverse histories. A proposed test at
+9m steps and 5m odd inputs uses the next parity of each odd start
+and the reciprocal of that start. Cutting the sum at (512/243)^m
+is proposed to separate nontrivial cycles and escapes. Comparison
+with prior work records overlap with signed tests aggregated over
+odd counts and with inverse mass formulas. The limits have no
+independent zero bound. All claims remain OPEN. proves_collatz=false.
+
 ## 2026-12-31 — Adjacent finite ternary depths
 
 [M497](research/notes/adjacent-labels-20261231/ESCAPE_JA.md) gives a

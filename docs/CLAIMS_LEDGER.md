@@ -1162,6 +1162,40 @@ would tend to zero without escape and stay positive in the limit
 inferior otherwise. Integer interval checks through 12 show failure
 of monotonicity. Independent audit pending. proves_collatz=false.
 
+2026-12-31 [M498–M520](../research/notes/transport-profile-20261231/README.md),
+first introduced here. All OPEN. General arguments await independent
+mathematical review. No claim status changes.
+
+- [M498–M501](../research/notes/transport-profile-20261231/TRANSPORT_JA.md)
+  use M233 and the elementary packing in M509. A geometric convolution
+  on the previous row keeps duration and endpoint together. M501
+  proposes a limit for the M497 maximum without a return mask.
+- [M502–M508](../research/notes/transport-profile-20261231/SLICE_JA.md)
+  use M498–500, M235 and M509 for positivity, with M257 for identifying
+  densities. At 9m steps with exactly 5m odd inputs a signed reciprocal
+  sum should converge to half log(4/3) times the density outside the
+  component of one. The central correction cannot be omitted.
+- [M509–M511](../research/notes/transport-profile-20261231/CYCLE_JA.md)
+  use elementary packing and two discounted sums. The proposed uniform
+  cycle estimates give no upper bound excluding a second cycle.
+- [M512–M513](../research/notes/transport-profile-20261231/BRIDGE_JA.md)
+  use M234–236, M481–483, M493–494 and M501 for laws on escaping
+  levels. The limit at positive infinity does not control a fixed level.
+- [M514–M515](../research/notes/transport-profile-20261231/JUMPS_JA.md)
+  use M233 and M498–506 for bounded variation and adjacent jumps.
+  The singular weight is outside the direct bounded variation estimate.
+- [M516–M517](../research/notes/transport-profile-20261231/CUTOFF_JA.md)
+  use M233 for a short ternary approximation and a smaller input range.
+- [M518–M520](../research/notes/transport-profile-20261231/SPLIT_JA.md)
+  use M238, M240, M257, M263, M498–506 and M509. Splitting the same sum
+  at the start 2^(9m)/3^(5m) would give separate limits for cycles
+  other than the trivial cycle and for escaping classes. Positive
+  weights in each limit have not been ruled out.
+
+The [source review](../research/notes/transport-profile-20261231/PRIOR_JA.md)
+records overlap on signed sums, inverse masses and first arrivals.
+H72, H112 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

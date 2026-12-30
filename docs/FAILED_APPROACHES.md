@@ -1,5 +1,16 @@
 # Failed and deprioritized approaches
 
+## Inferring reciprocal cancellation from an equal sign count
+
+For [M502–M508](../research/notes/transport-profile-20261231/SLICE_JA.md)
+at nine steps and five odd inputs, signs split 35 to 35, yet the
+reciprocal sum lies strictly between -1.119 and -1.118 by an
+[exact check](../tests/test_transport498.py). Bounded variation
+control on scaled starts also fails to cover 1/t at the origin.
+Pointwise errors for individual times cannot simply be summed.
+[M515](../research/notes/transport-profile-20261231/JUMPS_JA.md)
+takes differences before the normal approximation.
+
 ## Assuming the maximum increase decreases at each depth
 
 [M497](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md) has
