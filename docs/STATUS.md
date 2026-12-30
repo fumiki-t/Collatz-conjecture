@@ -9,6 +9,17 @@
 
 **Last updated:** 2026-12-30
 
+[M328–M352](../research/notes/weighted-loss-20261230/README.md) are OPEN pending independent review.
+For sufficiently large starts, [M352](../research/notes/weighted-loss-20261230/TIMED_JA.md)
+proposes a drop at the first coefficient crossing or a prior
+coefficient above 4−x^(−1/128) by time 2 floor(x^(35/192)).
+[M344](../research/notes/weighted-loss-20261230/AFFINE_JA.md) proposes an elementary all-scale
+power saving with a very small explicit gap. M349–M351
+characterize critical progression steps up to passage to
+subsequences and freedom of translation. M347 proves weak
+convergence in the draft but leaves the large values of the
+ordinary-root mean uncontrolled. H72 and H133 remain OPEN.
+
 [M308–M327](../research/notes/phase-transfer-20261230/README.md) are OPEN. The
 [supplied independent review](../research/notes/phase-transfer-20261230/COLLISION_JA.md)
 supports the specified short route at f9d0a7c. We corrected the

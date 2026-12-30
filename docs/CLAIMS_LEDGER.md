@@ -953,6 +953,43 @@ in the linked notes.
 
 H72, H112, H133 remain OPEN. proves_collatz=false.
 
+2026-12-30 [M328–M352](../research/notes/weighted-loss-20261230/README.md), first introduced here.
+All OPEN on 2026-12-30. Self-checks only, independent review pending.
+No prior label changes. Each linked statement includes its assumptions
+and the relevant scope restrictions.
+
+- [M328–M331](../research/notes/weighted-loss-20261230/CAP_JA.md) use M309, M321–M323, M238,
+  M241 and M262 for capped labels, a reflected walk, clock
+  residues and exit-time distribution functions.
+- [M332–M335](../research/notes/weighted-loss-20261230/POWERS_JA.md) use M234–M237, M262, M309,
+  M311 and M325. Deficits after weighting by the s-th power
+  give lower bounds per escape class and nontrivial odd cycle
+  vertex. Depth tends to infinity first.
+- [M336–M339](../research/notes/weighted-loss-20261230/FIRST_JA.md) use M67, and M299 where
+  indicated. Equal sums force recurrences on short odd segments.
+  The first coefficient crossing result is asymptotic.
+- [M340–M341](../research/notes/weighted-loss-20261230/SPARSE_JA.md) use the elementary parts
+  of M117–M120 and M126. [M342–M344](../research/notes/weighted-loss-20261230/AFFINE_JA.md)
+  use M299, M341 and the elementary part of M122 to count
+  high prefixes and bound joint images at all large scales.
+- [M345](../research/notes/weighted-loss-20261230/ARBITRARY_JA.md) uses the orientation
+  comparison of M343 for arbitrary odd slopes modulo 2^H.
+  A sparse offset example survives without early coalescence.
+- [M346–M348](../research/notes/weighted-loss-20261230/FLUX_JA.md) use M234–M236, M263 and
+  M324–M327 for the threshold and power limits and the
+  ordinary-root distribution. Weak convergence leaves the
+  upper tail of the mean open.
+- [M349–M351](../research/notes/weighted-loss-20261230/STEPS_JA.md) use M128, M340–M342,
+  M345 and, for small rational steps, M299. They characterize
+  exceptional progressions along subsequences, allowing a choice
+  of translation and a change in extension length.
+- [M352](../research/notes/weighted-loss-20261230/TIMED_JA.md) uses M336–M339 and M299 with a
+  shrinking phase interval. A drop or a coefficient above
+  4−x^(−1/128) is required by time 2 floor(x^(35/192)) for all
+  sufficiently large starts. Removing this qualification fails at 3.
+
+H72 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

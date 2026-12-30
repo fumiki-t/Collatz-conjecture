@@ -85,6 +85,12 @@ jobs:
           tests/test_landing_renewal.py
           tests/test_weighted_ancestors.py
           tests/test_loss_balance.py
+          tests/test_maxtree328.py
+          tests/test_lower332.py
+          tests/test_first336.py
+          tests/test_sparse_steps.py
+          tests/test_arbitrary345.py
+          tests/test_flux346.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

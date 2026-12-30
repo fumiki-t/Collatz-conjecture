@@ -1,5 +1,16 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — Can individual exceptional orbits be detected at finite scales?
+
+[M328–M352](research/notes/weighted-loss-20261230/README.md) introduce a finite-time
+alternative for individual large starts, a sparse affine
+relation when frequency separation repeatedly fails, and a
+description of exceptional progressions. Independent lines
+use capped graphs, a deformation of the survival product,
+and a threshold comparison for inverse masses. All are
+OPEN. Six new files contain 27 finite regression tests.
+H72 and H133 remain OPEN. proves_collatz=false.
+
 ## 2026-12-30 — weighted inverse counts at ordinary roots
 
 [M308–M327](research/notes/phase-transfer-20261230/README.md) record the

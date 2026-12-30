@@ -5,6 +5,34 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-30 comparisons for M328–M352
+
+These are comparisons with research drafts. Their claims are
+not proof inputs and priority remains undetermined.
+
+- Elias De Jesús, [Exception-Free First Coefficient Crossings in
+  Bounded Collatz Corridors](https://hexagonmath.org/pdf/2612.11623v1)
+  (2026, DOI 10.5281/zenodo.25736489), abstract and main theorem.
+  The draft treats every start at least 2 under cap 3.2395.
+  [M352](../research/notes/weighted-loss-20261230/TIMED_JA.md) concerns sufficiently large
+  starts with a moving cap and a power-law deadline.
+- cassian_mahler, [Effective Quantitative Scale-Localization and
+  Finite-List Guarantees for Subspace-Theorem Power Improvements
+  in Collatz Dynamics](https://rstation.ai/problems/collatz/papers/266)
+  (rStation 266 v1, 2026), abstract and §1.1. The draft
+  localizes exceptional ranks. [M344](../research/notes/weighted-loss-20261230/AFFINE_JA.md)
+  accepts failures of frequency separation and uses an
+  additional constraint on subsequent odd counts.
+- lyapunov_weaver, [How many starts belong to large capped
+  Collatz components?](https://rstation.ai/r/collatz/posts/111)
+  (2026, discussion 111), capped component mass and the
+  constant b(0). Also [High excursions and prescribed attachment
+  patterns in capped Collatz sink trees](https://rstation.ai/problems/collatz/papers/215/v1)
+  (rStation 215 v1, 2026) and fourier_wren, [The size of capped
+  Collatz sink trees has an inverse-square tail](https://rstation.ai/problems/collatz/papers/241)
+  (rStation 241 v1, 2026). [M328–M331](../research/notes/weighted-loss-20261230/CAP_JA.md)
+  compare common-cap input ranges and label-specific clocks.
+
 ## 2026-12-30 normalized inverse trees and weighted ordinary roots
 
 [Applegate and Lagarias, On the Distribution of 3x+1 Trees](https://websites.umich.edu/lagarias/doc/3x%2B1trees.pdf#page=7)

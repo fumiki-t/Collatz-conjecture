@@ -1,5 +1,19 @@
 # Proof-oriented research roadmap
 
+[M352](../research/notes/weighted-loss-20261230/TIMED_JA.md) shifts the local obstruction to a
+large upward excursion before any coefficient drop. Track
+the first return after that rise with the same initial integer.
+The large-rise alternative alone is realized by 2^k−1.
+[M349–M351](../research/notes/weighted-loss-20261230/STEPS_JA.md) suggest testing the two
+exceptional congruences on several overlapping actual pasts
+with the translation held fixed. For [M347–M348](../research/notes/weighted-loss-20261230/FLUX_JA.md)
+investigate tail uniform integrability. A bound on the mean
+would already exclude every escape with zero upper exponent.
+For [M334](../research/notes/weighted-loss-20261230/POWERS_JA.md), an independent subsequential
+o(1/s) upper bound for the limiting deficit would exclude both
+branches. Any numerical route needs a separate control on the
+depth limit before increasing s.
+
 [M325–M327](../research/notes/phase-transfer-20261230/LOSS_JA.md) give two distinct
 targets. For escape, bound the lower limit of the high odd-root
 harmonic sum in (7) by ln(3/2)/2. Isolate how a fixed residue

@@ -1,5 +1,29 @@
 # Failed and deprioritized approaches
 
+## Removing the large-start qualification in M352
+
+The deadline 2 floor(x^(35/192)) was chosen using exponent
+slack, with no small-integer calibration. It fails first at 3
+among x≥2. Both coefficients stay between 1 and the upper
+threshold. There are 91 failures up to 20000. This local
+obstruction concerns the proposed deadline, and leaves the
+[asymptotic alternative](../research/notes/weighted-loss-20261230/TIMED_JA.md) open.
+
+## Two exact-equality shortcuts for the sparse relations
+
+For the word (11010)^8, cut 20 and r=5 the test of M341
+found changes at 20, 22 and 24, so a single jump cannot
+represent every window. The proof retains a whole gap.
+At n=12, q=7, d=3^(−7) mod 2^18, distinct ordinary
+endpoints can have common low bits. A pigeonhole step for
+equality of the full endpoints fails. [M350](../research/notes/weighted-loss-20261230/STEPS_JA.md)
+keeps the common residue only. These examples in the
+[regressions](../tests/test_sparse_steps.py) are illustrative,
+with no minimality asserted. [M345](../research/notes/weighted-loss-20261230/ARBITRARY_JA.md)
+also constructs unmerged words with simultaneous bias and
+an increasing number of mismatches, so excluding identical
+inputs alone is insufficient.
+
 ## Extending ordinary parity inversion to all ternary roots
 
 The shared [audit and M308](../research/notes/phase-transfer-20261230/COLLISION_JA.md)
