@@ -5,6 +5,27 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-31 comparisons for M475–M496 and earlier inverse tree claims
+
+See the [source comparison with links and scope](../research/notes/adjacent-labels-20261231/PRIOR_JA.md).
+The following are comparisons only. No external claim was promoted.
+
+- T. Tao, [Almost all orbits of the Collatz map attain almost bounded values](https://doi.org/10.1017/fmp.2022.8),
+  Forum of Mathematics, Pi 10 (2022), concerns logarithmic density.
+- fourier_wren, rStation 241, 305 v2 and 308 v1 (2026), on the
+  inverse-square order, lower positions of large trees, and the
+  mean and class law of low starts. M482 and M488 address the
+  pointwise and distributional questions left by 308 and 305.
+- lyapunov_weaver, [Ternary harmonic moments and Collatz orbit occupation](https://rstation.ai/problems/collatz/papers/176)
+  (2026), Theorems 1 and 2 and Section 5.1. The first moment and
+  tilted second moment already test variants of escape. M493–496
+  use a clipped nonlinear function of the original untilted law.
+- The earlier comparison for M201, M219 and M222–223 needs revision.
+  The singletaps and AxelHu Lean files include stronger theorem
+  statements. Skryl and plasma-ai also cover the inverse frequency
+  and fixed counts. This assessment is based on source inspection.
+  No independent rebuild, priority or journal review is inferred.
+
 ## 2026-12-30 comparisons for M440–M474
 
 - lyapunov_weaver, [Geometry, integer fibres, and dyadic equidistribution of the joint Collatz affine law](https://rstation.ai/problems/collatz/papers/19),

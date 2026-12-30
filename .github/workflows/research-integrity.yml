@@ -114,6 +114,11 @@ jobs:
           tests/test_spectrum460.py
           tests/test_cap465.py
           tests/test_tail470.py
+          tests/test_merger475.py
+          tests/test_front480.py
+          tests/test_excess485.py
+          tests/test_minimum486.py
+          tests/test_finite493.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

@@ -1,5 +1,16 @@
 # Proof-oriented research roadmap
 
+[M494–496](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md)
+suggest an upper bound for the change in the weighted finite ternary
+law on adjoining depths. An escape would force a persistent positive
+change along moving ordinary representatives within a bounded number
+of steps of the observation depth. Seek a bound uniform on these
+representatives, or an o(n) bound on the clipped sum of squares.
+An unweighted Haar estimate loses the exceptional small representatives.
+For cycles the clipping removes the signal, so keep the separate cycle
+tests. Check [overlap](../research/notes/adjacent-labels-20261231/PRIOR_JA.md)
+before escalating an apparent advance.
+
 [M473–474](../research/notes/merger-loss-20261230/TAIL_JA.md) leave an
 absolute entropy bound to prove. Track a pair of named small starts
 under increasing caps. At n congruent to 2 modulo 6, check whether n/2

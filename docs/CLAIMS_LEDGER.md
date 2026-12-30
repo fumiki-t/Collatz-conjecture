@@ -1124,6 +1124,37 @@ linked from the respective drafts.
 
 No status transitions. H72, H112 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-31 [M475–M496](../research/notes/adjacent-labels-20261231/README.md),
+first introduced here. All OPEN. Proof drafts and finite checks only.
+Independent mathematical audit pending. No status transitions.
+
+- [M475–M479](../research/notes/adjacent-labels-20261231/MERGER_JA.md)
+  use M240, M257, M262, M331 and M469–474. The proposed merger loss
+  splits by unrestricted class, with growing ternary residues, incoming
+  sizes and a short parity prefix. This leaves class densities unknown.
+- [M480](../research/notes/adjacent-labels-20261231/LOW_JA.md) uses
+  M186–187, M229–230, M233 and M469 for unaveraged convergence of
+  capped counts and two fronts. [M481–M484](../research/notes/adjacent-labels-20261231/POINT_JA.md)
+  add M234–237 for rootwise extended limits and weighted errors on units.
+  The root minus one can already give infinite counts.
+- [M485](../research/notes/adjacent-labels-20261231/EXCESS_JA.md)
+  uses M230, M469, M480–481 for the excess count and tail coefficient.
+  [M486–M490](../research/notes/adjacent-labels-20261231/MINIMUM_JA.md)
+  add M186, M470–473 to obtain a conditional joint law and the
+  logarithmic threshold correction. The integer threshold in M489
+  must satisfy r=o(X^((1-H2(log_3 2))/2)).
+- [M491](../research/notes/adjacent-labels-20261231/DIMENSION_JA.md)
+  uses M229 and M481–483 for dimensions of exceptional roots.
+  [M492](../research/notes/adjacent-labels-20261231/ENERGY_JA.md)
+  derives a previously reported energy slope using M230 and M485.
+- [M493–M496](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md)
+  use M236–238, M257, M263 and M481–483. For the original geometric
+  law these identify the large weighted odd residues up to o(n) points,
+  away from threshold atoms. A clipped moment detects escape, but no
+  estimate here forces it to vanish.
+
+H72, H112, H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

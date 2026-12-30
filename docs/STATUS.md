@@ -7,7 +7,23 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-30
+**Last updated:** 2026-12-31
+
+[M475–M496](../research/notes/adjacent-labels-20261231/README.md) are OPEN.
+[M493–496](../research/notes/adjacent-labels-20261231/ESCAPE_JA.md)
+use the ordinary odd representatives of the finite ternary distribution.
+If the proof holds, the clipped second moment after dividing by these
+representatives grows linearly exactly when there is an escaping orbit.
+No independent sublinear bound is known here.
+[M485–490](../research/notes/adjacent-labels-20261231/MINIMUM_JA.md)
+give a proposed conditional limit law for the size and smallest vertex
+of large capped components. The integer estimate only covers thresholds
+up to a small power of the cap. No cycle or escaping class is excluded.
+
+The [prior work review](../research/notes/adjacent-labels-20261231/PRIOR_JA.md)
+supersedes earlier novelty assessments for M201, M219 and M222–223.
+Public theorem statements cover key conclusions and in some cases
+stronger bounds. External Lean projects were inspected at source level.
 
 [M440–M474](../research/notes/merger-loss-20261230/README.md) are OPEN.
 The proposed entropy limit in [M473](../research/notes/merger-loss-20261230/TAIL_JA.md)

@@ -1,5 +1,22 @@
 # Failed and deprioritized approaches
 
+## Replacing a moving ordinary target by a typical root
+
+[M480–484](../research/notes/adjacent-labels-20261231/POINT_JA.md)
+separate the almost everywhere argument, a version of the density
+at all roots, and finiteness for each positive integer. None supplies
+uniform convergence on the moving targets in M494. On nonunits the
+compressed front is zero while the even chain has positive size.
+For minus one the repeated inverse odd step gives infinite counts.
+
+The finite test for [M486](../research/notes/adjacent-labels-20261231/MINIMUM_JA.md)
+initially assumed ties at the minimum would occur in the shallow table.
+Only other positions repeated. The check now verifies all positions
+with their multiplicities and then restricts to the minimum.
+The [comparison](../research/notes/adjacent-labels-20261231/PRIOR_JA.md)
+also rules out treating inverse-square order, harmonic first moments
+or the collision energy slope alone as new objectives.
+
 ## Removing the cap error by taking a single difference
 
 [M474](../research/notes/merger-loss-20261230/TAIL_JA.md) gives the same

@@ -1,5 +1,18 @@
 # Collatz conjecture research history
 
+## 2026-12-31 — Which components or ternary residues carry the mass?
+
+[M475–M496](research/notes/adjacent-labels-20261231/README.md) separate
+mergers by the class of a specified root, compare low starts to the
+ternary density and mark the minimum of a capped tree. The proposed
+tail coefficient and joint limit go beyond order bounds. A separate
+criterion counts large values at ordinary odd representatives in
+the finite ternary law. The required upper bound remains open.
+[Prior work](research/notes/adjacent-labels-20261231/PRIOR_JA.md)
+includes stronger statements on inverse tree growth and extremal
+stopping times than previous comparisons had identified. All OPEN.
+proves_collatz=false.
+
 ## 2026-12-30 — Counting finite components by size
 
 [M440–M474](research/notes/merger-loss-20261230/README.md) compare
