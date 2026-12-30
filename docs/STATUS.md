@@ -9,6 +9,20 @@
 
 **Last updated:** 2026-12-30
 
+[M406–M434](../research/notes/late-targets-20261230/README.md) are OPEN pending independent review.
+[M425](../research/notes/late-targets-20261230/RECORD_JA.md) replaces the logarithmic loss in M405
+by a power of the height verified by step m/4. A counterexample just above this
+height could have mass of order its reciprocal, below the current bound.
+[M431–434](../research/notes/late-targets-20261230/BITS_JA.md) propose that any escape
+forces unbounded mutual information between a slowly growing initial bit prefix
+and the late endpoint, even though the ratio to prefix length vanishes.
+Check whether the endpoint aggregation can bound the information along a subsequence.
+For returns under the M375 cap, [M413](../research/notes/late-targets-20261230/PAIR_JA.md)
+uses a two-digit obstruction and a separate comparison of denominators.
+Two integer programs agreed through one billion possible differences.
+This checks a necessary condition only. Single-block cycles and escapes remain possible.
+H72, H112 and H133 are OPEN. proves_collatz=false.
+
 [M376–M405](../research/notes/return-phases-20261230/README.md) are OPEN pending independent audit.
 For X=2^m, count starts in [X,3X) landing on each y≥3 exactly at step 6m.
 [M405](../research/notes/return-phases-20261230/STOP_JA.md) proposes three scales

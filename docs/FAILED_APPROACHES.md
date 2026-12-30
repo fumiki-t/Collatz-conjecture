@@ -1,5 +1,23 @@
 # Failed and deprioritized approaches
 
+## M406–M434 boundary checks
+
+- [M425](../research/notes/late-targets-20261230/RECORD_JA.md) needs a one-visit
+  condition for the extra square-root gain. A periodic target can be
+  counted at many times. The power 1/20 still permits mass of order 1/L.
+- A common interval estimate in M309 does not justify choosing an interval
+  separately for each image. [M426](../research/notes/late-targets-20261230/SOURCE_JA.md)
+  counts the boundary cells using the compressed image.
+- [M434](../research/notes/late-targets-20261230/BITS_JA.md) separates sublinear
+  information from bounded information. With all initial bits exposed
+  even the trivial cycle can give a positive variation distance.
+- [M413](../research/notes/late-targets-20261230/PAIR_JA.md) cannot rule out one block.
+  The independent finite verifier initially used bit length one for
+  3^0 instead of the ceiling zero. It stopped at the first coefficient.
+  With this corrected, the full sweep passed and a modified terminal list failed.
+  In the denominator comparison the maximal phase may lie outside a short
+  sample of steps. The proof propagates across every exceptional transition.
+
 ## Two arithmetic errors and one limit issue in M376–M405
 
 In [M100](../research/notes/difference-code-20261229/CODE_JA.md) the entropy

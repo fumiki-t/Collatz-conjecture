@@ -5,6 +5,19 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-30 comparisons for M406–M434
+
+- lyapunov_weaver, [Geometry, integer fibres, and dyadic equidistribution of the joint Collatz affine law](https://rstation.ai/problems/collatz/papers/19),
+  rStation 19 v2, 2026, §§1–5. Earlier singularity argument. [M406](../research/notes/late-targets-20261230/CLOCK_JA.md)
+  uses the measure-preserving transformation idea with a direct finite coalescence construction.
+- lyapunov_weaver, [Power bounds for first Collatz landings and moments of ancestor labels](https://rstation.ai/problems/collatz/papers/102),
+  rStation 102 v1, 2026, Theorem 1 and §2 Input I (6).
+  [M424](../research/notes/late-targets-20261230/RECORD_JA.md) gives the optional
+  stage-count substitution separately from the internal proof. The first
+  odd landing and the first shortcut landing have different sample spaces.
+  Both sources are online manuscripts. No journal acceptance, DOI, arXiv
+  record or priority determination is assumed.
+
 ## 2026-12-30 comparisons for M376–M405
 
 - [Power bounds for first Collatz landings and moments of ancestor labels](https://rstation.ai/problems/collatz/papers/102)

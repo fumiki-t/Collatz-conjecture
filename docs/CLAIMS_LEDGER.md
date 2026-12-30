@@ -1049,6 +1049,35 @@ All OPEN, independent review pending. No claim status changes.
 
 H72, H112 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-30 [M406–M434](../research/notes/late-targets-20261230/README.md), first introduced here.
+All OPEN, independent review pending. No claim status change.
+
+- [M406–M410](../research/notes/late-targets-20261230/CLOCK_JA.md) use M236–239,
+  M262, M276–277, M309 and M397–404. They propose an internal derivation
+  of singularity, phase-dependent local limits and an adjacent-time test.
+  M277 keeps its previous conditional registration.
+- [M411–M415](../research/notes/late-targets-20261230/PAIR_JA.md) depend on M365,
+  M375, M386–388 and M396. A two-step residue test constrains repeated blocks.
+  M413 includes separate finite and asymptotic arguments. A single block
+  is still possible. The count bound also includes that case.
+- [M416–M420](../research/notes/late-targets-20261230/POSITIVE_JA.md) use M234–236,
+  M325, M357 and M376–380. They replace signed inputs by positive ones.
+  The n^(-41) error concerns their approximation. The visit statistic
+  still requires unlimited time.
+- [M421–M425](../research/notes/late-targets-20261230/RECORD_JA.md) use M233–234,
+  M284, M309 and M401. M121 is optional for a slightly larger power.
+  The comparison with the external stage count in rStation 102 is conditional.
+  M425 (11) assumes all starts through L reach one within m/4 steps.
+- [M426–M430](../research/notes/late-targets-20261230/SOURCE_JA.md) use M309,
+  M311 and M407–409. Common signed weights approximate the late law.
+  Actual orbits from their support remain in the approximation.
+- [M431–M434](../research/notes/late-targets-20261230/BITS_JA.md) use M234, M237,
+  M257–262, M276, M309, M397 and M406–410, with M365 for the larger partition.
+  The proposed limit identifies escape density. A sublinear information
+  bound alone cannot exclude escape.
+
+H72, H112 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

@@ -1,5 +1,15 @@
 # Proof-oriented research roadmap
 
+[M431–M434](../research/notes/late-targets-20261230/BITS_JA.md) suggest trying to bound
+mutual information on just one subsequence, allowing very slow prefix growth.
+A bound on information as a fraction of bit length is insufficient.
+Inspect cancellation after trajectories have met. Singularity in M407
+obstructs any uniform bounded-density substitute on individual first-hit trees.
+For [M425](../research/notes/late-targets-20261230/RECORD_JA.md), test whether repeated
+failures at distinct heights carry additional cost on the same initial integer.
+For [M413](../research/notes/late-targets-20261230/PAIR_JA.md), seek a constraint on
+one full block that survives without two distinct consecutive gaps.
+
 [M405](../research/notes/return-phases-20261230/STOP_JA.md) isolates an
 individual target after a random stopping time. Seek a vanishing
 fraction of the common interval that can contribute to the same

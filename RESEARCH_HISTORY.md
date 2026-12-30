@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-30 — Initial bits and late targets
+
+[M406–M434](research/notes/late-targets-20261230/README.md) compare
+adjacent unweighted laws, localize large groups near small-integer
+orbits, and study loss of information about the initial high bits.
+The arithmetic part adds a two-digit filter, independent finite sweep
+and a comparison across large denominators. All proof drafts remain
+OPEN pending independent review. proves_collatz=false.
+
 ## 2026-12-30 — Three possible sizes of a single-time maximum
 
 [M376–M405](research/notes/return-phases-20261230/README.md) combine
