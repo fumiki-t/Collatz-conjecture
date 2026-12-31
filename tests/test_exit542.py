@@ -182,6 +182,44 @@ def tabulate(m):
             sum(max(c.values()) for c in by_site.values()))
 
 
+def inverse_max(n):
+    # Split at the unique time of the maximum. Count a reversed
+    # strict-positive prefix and a strict-negative suffix separately.
+    a = [1]
+    b = [1]
+    rows = [{0: 1}, {0: 1}]
+    p3 = [3**j for j in range(n+1)]
+    for j in range(1, n+1):
+        for side in range(2):
+            new = Counter()
+            for q, num in rows[side].items():
+                for k in (q, q+1):
+                    if (p3[k] < 1 << j) == bool(side):
+                        new[k] += num
+            rows[side] = new
+        a.append(sum(num*p3[j-q] for q, num in rows[0].items()))
+        b.append(sum(rows[1].values()))
+    return F(sum((a[j]*b[n-j]*p3[n-j]) << j for j in range(n+1)), 6**n)
+
+
+def test_inverse_max_and_survival_constant():
+    for n in range(11):
+        total = F()
+        for bits in product((0, 1), repeat=n):
+            w = peak = F(1)
+            for bit in bits:
+                w *= F(3**bit, 2)
+                peak = max(peak, w)
+            total += 1/peak
+        assert total / (1 << n) == inverse_max(n)
+    assert (4*(F(29, 30)**2-F(1, 2)))**2 > 3
+    n = 1200
+    upper = F(2, 3)*inverse_max(n)
+    lower = upper-20*F(29, 30)**(n+1)
+    assert F(395321733406793, 10**15) < lower
+    assert upper < F(395321733406794, 10**15)
+
+
 if __name__ == "__main__":
     for j in (5, 8, 10, 12, 14, 16, 18):
         print(*tabulate(j))
