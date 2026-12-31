@@ -9,6 +9,12 @@
 
 **Last updated:** 2027-01-01
 
+[M721–723](../research/notes/record-clocks-20270101/ONE_PATH_JA.md) return to a single path.
+Conditional on M6, the longest stay of distinct odd sites in a
+fixed band of ratio two with boundedly many exceptions is
+asymptotic to the base-three logarithm of its lower edge.
+The lower construction does not depend on M6.
+
 [M693–720](../research/notes/record-clocks-20270101/README.md) relate a normalized first-record count
 to the number of even inputs on each fixed orbit. The vanishing
 of that count remains open. For distinct odd paths staying in

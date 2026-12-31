@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2027-01-01 — Packing odd windows on one path
+
+[M721–723](research/notes/record-clocks-20270101/ONE_PATH_JA.md) combine the earlier local complexity
+estimate with the narrow-band language and a construction at a
+prescribed height. CONDITIONAL upper bounds, OPEN lower construction.
+No independent mathematical certification. proves_collatz=false.
+
 ## 2027-01-01 — First records and exact counts for narrow odd paths
 
 [M693–720](research/notes/record-clocks-20270101/README.md) develop the early arrival estimates

@@ -171,6 +171,7 @@ jobs:
           tests/test_band711.py
           tests/test_octave715.py
           tests/test_constant718.py
+          tests/test_path721.py
       - name: Verify record clock notes
         run: sha256sum --check research/notes/record-clocks-20270101/SHA256SUMS
       - name: Verify tracked artifact manifest

@@ -5,6 +5,12 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[M721–723](../research/notes/record-clocks-20270101/ONE_PATH_JA.md) depend for their upper
+bounds on [M6](../research/notes/mixed-budget-20261216/DICTIONARY_JA.md).
+The fixed-band itinerary count overlaps L348. L16121, linked
+in [M716](../research/notes/record-clocks-20270101/OCTAVE_JA.md), treats a wider band and counts
+a union across paths. No priority claim.
+
 [Comparison for M693–720](../research/notes/record-clocks-20270101/README.md), 2027-01-01.
 [Lagarias, Lemma 2.2(1)](https://arxiv.org/pdf/math/0512006#page=10)
 supplies the separation bound in M718–720. The public

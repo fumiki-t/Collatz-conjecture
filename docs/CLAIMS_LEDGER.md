@@ -1343,6 +1343,12 @@ The multirow cycle bounds in M714 are CONDITIONAL on the stated
 analytic inputs. M718 and M720 use Lagarias, Lemma 2.2(1).
 No change to H72, H133 or any accepted claim. proves_collatz=false.
 
+2027-01-01 [M721–723](../research/notes/record-clocks-20270101/ONE_PATH_JA.md) apply the
+coefficient-one version of M6 to a single orbit. Upper bounds
+CONDITIONAL on M6, elementary fixed-band construction OPEN.
+Independent review pending. H72 and H133 remain OPEN.
+proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

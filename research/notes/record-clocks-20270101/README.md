@@ -1,8 +1,10 @@
-# M693–720　短い期限での記録更新と、狭い帯での奇数終点数
+# M693–723　短い期限での記録更新と、狭い帯での奇数終点数
 
 2027-01-01。起点 [ecd16e2](https://github.com/fumiki-t/Collatz-conjecture/commit/ecd16e2b109fb9537b5e11733aaba2fbf58837d6)。一般証明案、独立数学監査前。H72 と H133 は OPEN。周期の複数行評価は明記した解析入力の下で CONDITIONAL。proves_collatz=false。
 
-## 先に読む二つの結果
+**一本の軌道での制約。** [M721–723](ONE_PATH_JA.md) は、以前の M6 の係数1の版を条件に、固定した帯 $[U,2U]$ で固定個の外れを許す最長の奇数遷移数が $(1+o(1))\log_3 U$ であることを導く。対数の変動が小さい長い軌道では、離れた窓の合計を制限できる。固定帯での下界構成は初等的である。
+
+## 終点の個数と高速な逃走
 
 **幅2の帯。** $n+1$ 個の相異なる奇数が、奇数写像 $y\mapsto(3y+1)/2^{v_2(3y+1)}$ で順につながるとする。帯 $[U,2U]$ は各列に一つ選べる。終点は帯内、外れは $d$ 個以下。連続した $2\cdot3^n$ 個の正整数の中に、こうした終点は何種類あるか。
 
@@ -34,6 +36,7 @@ $\beta=2/(2-\log_2 3),\ b_0=1/\log_2(3/2)$。固定 $0<\rho<1/2$ で [M706](RECO
 | [M711–714](BAND_JA.md) | 外れの連続区間を数える。相異なる $L\ge U^{0.1978}$ 個の連続奇数点のうち $[U,2U]$ の外は十分大きい $U$ で 5.27% 超。周期の表の複数行評価は M627、M663 等に依存。 |
 | [M715–717](OCTAVE_JA.md) | 対数の全変動が小さい帯、二次式の例、固定した幅2での上下界。 |
 | [M718–720](CONSTANT_JA.md) | 幅2での先頭定数。有限の構成に実際の正整数が対応することの証明。 |
+| [M721–723](ONE_PATH_JA.md) | 複数の窓の合計に対する M6 の適用、固定した帯での下界、長い軌道での出現頻度。 |
 
 ## 先行研究との比較
 
@@ -48,7 +51,7 @@ $\beta=2/(2-\log_2 3),\ b_0=1/\log_2(3/2)$。固定 $0<\rho<1/2$ で [M706](RECO
 リポジトリ直下で実行する。
 
 ~~~sh
-python -m pytest -q tests/test_time693.py tests/test_clock697.py tests/test_moving707.py tests/test_carry708.py tests/test_lift709.py tests/test_band711.py tests/test_octave715.py tests/test_constant718.py
+python -m pytest -q tests/test_time693.py tests/test_clock697.py tests/test_moving707.py tests/test_carry708.py tests/test_lift709.py tests/test_band711.py tests/test_octave715.py tests/test_constant718.py tests/test_path721.py
 sha256sum -c research/notes/record-clocks-20270101/SHA256SUMS
 ~~~
 
@@ -56,4 +59,4 @@ M709 で $2^{40}$ までの奇数の最小値候補を二通りで調べた。M7
 
 ## What this result does not prove
 
-複数の軌道で達成できる個数と、実際の一軌道が達成する個数には隔たりがある。次の課題は、同じ軌道で二つの窓が重なるときの制限と、M706 の正規化後の消失を直接示すこと。非反復軌道、非自明周期とも排除できていない。
+複数の軌道で達成できる個数と、実際の一軌道が達成する個数には隔たりがある。M721–723 の次の課題は、対数の変動が大きい軌道での制限と、M706 の正規化後の消失を直接示すこと。非反復軌道、非自明周期とも排除できていない。

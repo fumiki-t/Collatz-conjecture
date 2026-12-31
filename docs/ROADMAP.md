@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M721–723](../research/notes/record-clocks-20270101/ONE_PATH_JA.md) use the coefficient-one
+bound at the end of M6. Audit that bound and test whether
+the loss between windows can be controlled when log heights
+vary by a positive fraction of their scale.
+
 [M706](../research/notes/record-clocks-20270101/RECORD_JA.md) isolates the missing upper bound on a
 finite first-record table after division by an explicit early
 arrival probability. For a different route, [M719](../research/notes/record-clocks-20270101/CONSTANT_JA.md)
