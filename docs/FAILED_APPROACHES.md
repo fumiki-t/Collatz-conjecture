@@ -1,5 +1,17 @@
 # Failed and deprioritized approaches
 
+## A first minimum can leave a forbidden zero
+
+In [M698](../research/notes/record-clocks-20270101/TILT_JA.md), take the six reverse gaps
+(2,2,2,2,2,1) and start the search at index one. The six
+values of five times the clock are 1,2,3,4,5,1. Cutting
+at the first minimum leaves a suffix ending at zero, which
+violates strict positivity. The original word is admissible
+at 244 modulo 729, with positive odd lift 973. Use the last
+minimum. In the forward direction, [M700](../research/notes/record-clocks-20270101/ROOT_JA.md) needs
+the first maximum. For 199 the height at the fifth odd iterate
+95 ties the initial maximum. The chosen output is 199.
+
 ## Monotonicity of the largest parent proportion
 
 [M692](../research/notes/local-sums-20270101/SCAN_JA.md) refutes

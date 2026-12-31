@@ -1,5 +1,12 @@
 # Proof-oriented research roadmap
 
+[M706](../research/notes/record-clocks-20270101/RECORD_JA.md) isolates the missing upper bound on a
+finite first-record table after division by an explicit early
+arrival probability. For a different route, [M719](../research/notes/record-clocks-20270101/CONSTANT_JA.md)
+separates isolated edits by the first three ternary digits at
+a disagreement. Determine which of those endpoints can occur
+in overlapping windows along one actual trajectory.
+
 [M692](../research/notes/local-sums-20270101/SCAN_JA.md) suggests
 distinguishing an isolated long crossing from a positive proportion
 arriving at one parent. A finite maximum time cannot identify

@@ -9,6 +9,15 @@
 
 **Last updated:** 2027-01-01
 
+[M693–720](../research/notes/record-clocks-20270101/README.md) relate a normalized first-record count
+to the number of even inputs on each fixed orbit. The vanishing
+of that count remains open. For distinct odd paths staying in
+one band of ratio two, [M718–720](../research/notes/record-clocks-20270101/CONSTANT_JA.md) give a
+candidate exact count of possible endpoints in every interval
+of twice three to the path length, and a leading term when a
+small number of exceptions are allowed. Independent review
+pending. The multirow cycle estimates in M714 are conditional.
+
 [M692](../research/notes/local-sums-20270101/SCAN_JA.md) records
 two finite counts of starts reaching a common next record by
 seven times the binary scale. The proportions can increase.

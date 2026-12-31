@@ -163,6 +163,16 @@ jobs:
           tests/test_speed682.py
           tests/test_law686.py
           tests/test_thin689.py
+          tests/test_time693.py
+          tests/test_clock697.py
+          tests/test_moving707.py
+          tests/test_carry708.py
+          tests/test_lift709.py
+          tests/test_band711.py
+          tests/test_octave715.py
+          tests/test_constant718.py
+      - name: Verify record clock notes
+        run: sha256sum --check research/notes/record-clocks-20270101/SHA256SUMS
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

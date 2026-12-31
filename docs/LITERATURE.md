@@ -5,6 +5,19 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[Comparison for M693–720](../research/notes/record-clocks-20270101/README.md), 2027-01-01.
+[Lagarias, Lemma 2.2(1)](https://arxiv.org/pdf/math/0512006#page=10)
+supplies the separation bound in M718–720. The public
+[L348](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/g2_divergence/div/L348_run_count_law_kernel/_index.md) gives the fixed-band itinerary bound.
+[M717](../research/notes/record-clocks-20270101/OCTAVE_JA.md) allows the band to depend on the path.
+[L14130](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/models_computation/tao_power_rate/L14130_first_hits_and_masses_of_tilted_minima/_index.md) treats masses at tilted minima,
+[L14147](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/models_computation/tao_power_rate/L14147_uniform_counts_of_strict_first_arrivals/_index.md) strict first arrivals, and
+[L15433, sections 3–4](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/models_computation/tao_power_rate/L15433_two_bias_thresholds_at_a_fixed_target/_proof.md) biased local limits
+and a last-minimum split. [M699](../research/notes/record-clocks-20270101/TILT_JA.md) studies
+biases tending to zero more slowly than any negative power.
+The overlap with L13714, L16079, L16102 and L16121 is discussed
+in the comparison. No priority claim.
+
 [M690](../research/notes/local-sums-20270101/THIN_JA.md) uses
 the fixed-prime valuation bound of Yu, as given by Bugeaud,
 [Theorem G, p. 6](https://www.birs.ca/workshops/2012/12ss131/files/bugeaud_LFL.pdf#page=6).

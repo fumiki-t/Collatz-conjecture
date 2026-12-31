@@ -1,5 +1,15 @@
 # Collatz conjecture research history
 
+## 2027-01-01 — First records and exact counts for narrow odd paths
+
+[M693–720](research/notes/record-clocks-20270101/README.md) develop the early arrival estimates
+needed to probe exceptional growth, constrain repeated differences
+of high odd points and count all endpoints in a band of ratio two
+with sparse exceptions. Includes a least-positive-lift check
+and a separate verification of the small-minimum bound. OPEN
+with specified CONDITIONAL steps, pending independent review.
+proves_collatz=false.
+
 ## 2027-01-01 — A finite deadline for the first strict rise
 
 [M692](research/notes/local-sums-20270101/SCAN_JA.md) compares

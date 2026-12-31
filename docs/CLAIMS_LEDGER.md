@@ -1334,6 +1334,15 @@ The [audit of selected results at 3172d2b](../research/notes/local-sums-20270101
 not cover M623 onward. H72 and H133 remain OPEN. No promotions.
 proves_collatz=false.
 
+2027-01-01 [M693–720](../research/notes/record-clocks-20270101/README.md). OPEN, independent review
+pending. M693–707 concern finite deadlines, biased gap sums
+and growth along fixed or moving starts. M708–710 concern
+configurations of high odd cycle values. M711–720 concern
+occupation of narrow bands and the number of possible endpoints.
+The multirow cycle bounds in M714 are CONDITIONAL on the stated
+analytic inputs. M718 and M720 use Lagarias, Lemma 2.2(1).
+No change to H72, H133 or any accepted claim. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;
