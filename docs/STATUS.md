@@ -9,6 +9,10 @@
 
 **Last updated:** 2027-01-01
 
+[M692](../research/notes/local-sums-20270101/SCAN_JA.md) records
+two finite counts of starts reaching a common next record by
+seven times the binary scale. The proportions can increase.
+
 [M689–691](../research/notes/local-sums-20270101/THIN_JA.md) quantify
 a local obstruction when the initial and final values in a
 family of segments lie in shrinking intervals. The all-length

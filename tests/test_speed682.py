@@ -106,3 +106,35 @@ def test_record_exponents():
     for a in (1, F(3, 2), 2, 3, 11):
         e = (a-1)*nu/(nu+1)
         assert e <= a-1 and 1+e == a-(a-1)/(nu+1)
+
+
+def test_scan692_table_and_tamper():
+    from pathlib import Path
+
+    source = Path(__file__).resolve().parents[1] / 'research' / 'notes'
+    table = (source/'local-sums-20270101'/'times.txt').read_text().splitlines()
+    rows = [tuple(map(int, line.split())) for line in table]
+    assert [row[0] for row in rows] == list(range(5, 28))
+
+    def check_witness(row):
+        m, total, n, delayed, count, overdue, longest, v, end = row
+        return (2**m <= v < 2**(m+1) and 0 < total <= 2**m
+                and 2**m < n <= 3*2**m and n % 3 == 2
+                and 0 <= delayed <= min(count, total) and overdue == 0
+                and longest <= 7*m and direct(v) == (end, longest))
+
+    for row in rows:
+        assert check_witness(row)
+        assert not check_witness(row[:-1]+(row[-1]+1,))
+        if row[0] > 13:
+            continue
+        m = row[0]
+        x = 2**m
+        hits = [(v, direct(v)) for v in range(x, 2*x)]
+        hits = [(v, p[0], p[1]) for v, p in hits if p]
+        all_counts = Counter(n for v, n, t in hits if t <= 7*m)
+        slow = Counter(n for v, n, t in hits if m < t <= 7*m)
+        v, end, longest = max(hits, key=lambda p: p[2])
+        n = min(all_counts, key=lambda n: (-all_counts[n], n))
+        assert row == (m, all_counts[n], n, max(slow.values()), sum(slow.values()),
+                       sum(t > 7*m for v, n, t in hits), longest, v, end)

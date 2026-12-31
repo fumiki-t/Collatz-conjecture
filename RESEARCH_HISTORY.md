@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2027-01-01 — A finite deadline for the first strict rise
+
+[M692](research/notes/local-sums-20270101/SCAN_JA.md) compares
+record jumps with direct forward iteration for 268,435,424 starts.
+The chosen deadline includes a point of equality. OPEN observation.
+
 ## 2027-01-01 — Prescribed digits and shrinking intervals
 
 [M689–691](research/notes/local-sums-20270101/THIN_JA.md) extend

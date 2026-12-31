@@ -1,5 +1,11 @@
 # Proof-oriented research roadmap
 
+[M692](../research/notes/local-sums-20270101/SCAN_JA.md) suggests
+distinguishing an isolated long crossing from a positive proportion
+arriving at one parent. A finite maximum time cannot identify
+the limiting deadline in M684. For H133 preserve a link between
+windows even if almost all digits at one end have been specified.
+
 Prioritize an upper bound on [M683](../research/notes/local-sums-20270101/SPEED_JA.md) using only the
 finite graph up to three times the lower scale. A decay result
 for every fixed linear deadline would exclude positive upper

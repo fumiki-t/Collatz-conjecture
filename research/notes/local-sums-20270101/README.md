@@ -1,4 +1,4 @@
-# M663–691　短い奇数区間の和と、同じ記録までの所要時間
+# M663–692　短い奇数区間の和と、同じ記録までの所要時間
 
 2027-01-01。基点 [585a8d7](https://github.com/fumiki-t/Collatz-conjecture/commit/585a8d79dda5ab5c2e47ffdbb0d6cdc6b2f2353d)。一般論は独立数学監査前。H72、H133 は OPEN。proves_collatz=false。
 
@@ -24,6 +24,8 @@ $$
    + \left(\sup_{x\ge1}\limsup_{j\to\infty}\frac{\log_2 T^jx}{j}\right)^{-1}.
 $$
 M683 はさらに期限を $\sqrt m$ の尺度で動かす。M685 は全ての速さの逃走をまとめて検出する。OPEN。親の個数を対数下界で減らす箇所は CONDITIONAL。M682 には M675 を経ない経路も記載した。
+
+[M692](SCAN_JA.md) に有限表の例と二つの独立な C++ 実装を収録した。上昇期限を $7m$ とし、$5\le m\le27$ の全始点を数えた。最大人数の割合は単調に減少しない。
 
 ## 有限検算
 

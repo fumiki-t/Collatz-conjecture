@@ -1313,6 +1313,11 @@ the entropy supplement are OPEN. The integer and rational checks
 do not certify general arguments. H72 and H133 remain OPEN.
 proves_collatz=false.
 
+2027-01-01 [M692](../research/notes/local-sums-20270101/SCAN_JA.md)
+is an OPEN finite observation at a chosen linear deadline.
+Two C++ calculations agreed on all 23 rows. No general crossing
+time bound is asserted. H72 remains OPEN. proves_collatz=false.
+
 2027-01-01 [M689–691](../research/notes/local-sums-20270101/THIN_JA.md).
 M689 is OPEN. M690 is CONDITIONAL on Yu's estimate used in M82.
 M691 is OPEN for the elementary input and CONDITIONAL with M690.

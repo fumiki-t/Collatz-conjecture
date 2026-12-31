@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Monotonicity of the largest parent proportion
+
+[M692](../research/notes/local-sums-20270101/SCAN_JA.md) refutes
+monotonicity at deadline 7m for the full population. The exact
+ratios 68/1024 and 144/2048 rise on consecutive scales.
+Eventual monotonicity is a separate question. [M689–691](../research/notes/local-sums-20270101/THIN_JA.md)
+also show why prescribing a common prefix of allowed bits need
+not repair the segment-only argument below.
+
 ## Inferring sparse triple sums solely from short odd segments
 
 [M672–674](../research/notes/local-sums-20270101/CUBE_JA.md) construct distinct ordinary positive

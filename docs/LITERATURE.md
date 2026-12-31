@@ -5,6 +5,12 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[M690](../research/notes/local-sums-20270101/THIN_JA.md) uses
+the fixed-prime valuation bound of Yu, as given by Bugeaud,
+[Theorem G, p. 6](https://www.birs.ca/workshops/2012/12ss131/files/bugeaud_LFL.pdf#page=6).
+This is the same input used in M82. The argument in M689 uses
+only the order of 3 modulo powers of 2 and elementary averaging.
+
 [Comparison for M663–688](../research/notes/local-sums-20270101/README.md), 2027-01-01.
 [M663](../research/notes/local-sums-20270101/MOMENT_JA.md) uses Xiangyu Wang, [A technical note on
 exponential sums and small cap decoupling](https://arxiv.org/html/2611.41762v2),
