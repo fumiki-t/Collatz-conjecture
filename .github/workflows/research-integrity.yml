@@ -139,6 +139,16 @@ jobs:
           tests/test_cycle562.py
           tests/test_scale566.py
           tests/test_reverse556.py
+          tests/test_records575.py
+          tests/test_phase590.py
+          tests/test_step594.py
+          tests/test_reverse594.py
+          tests/test_cycle597.py
+          tests/test_entropy604.py
+          tests/test_area607.py
+          tests/test_area607_add.py
+          tests/test_area607_shape.py
+          tests/test_block620.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

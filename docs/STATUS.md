@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-31
 
+[M575–M620](../research/notes/threshold-20261231/README.md) are pending review.
+[M606](../research/notes/threshold-20261231/ENTROPY_JA.md) proposes an odd maximum to minimum ratio
+above 3.0408 for every nontrivial positive cycle. [M620](../research/notes/threshold-20261231/BLOCK_JA.md)
+also treats short blocks when the ratio is at most 3.36.
+[M583](../research/notes/threshold-20261231/ENTRY_JA.md) connects peak growth to the sizes of
+record trees, and [M586–588](../research/notes/threshold-20261231/CUT_JA.md) separate escape from
+finite maxima by counting last records. Both obstructions remain OPEN.
+proves_collatz=false.
+
 [M547–M574](../research/notes/local-exit-20261231/README.md) record the review of M542–546 at
 a68ee3a. The new drafts await review. In particular,
 [M568](../research/notes/local-exit-20261231/SCALE_JA.md) reduces escape to uniform integrability

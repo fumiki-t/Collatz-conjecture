@@ -1257,6 +1257,40 @@ has changed. The M543 dependency list also requires M523 (5).
 No independent uniform integrability or frequency upper bound.
 H72 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-31 [M575–M620](../research/notes/threshold-20261231/README.md), shortcut on positive integers.
+All new claims are OPEN except M608–611 and M614–616, which are
+CONDITIONAL on the analytic inputs listed in M608 and M611.
+General proofs await independent review. No earlier row is promoted.
+
+- [M575–578](../research/notes/threshold-20261231/TREE_JA.md) count record trees, with exact recursions
+  and a sparsity bound. [M579–583](../research/notes/threshold-20261231/ENTRY_JA.md) use M234–235 for
+  two-sided first entrance and M456 for the upper bound in terms
+  of the least source. Polynomial peak growth is equivalent to a
+  power saving on every record tree size.
+- [M584–589](../research/notes/threshold-20261231/CUT_JA.md) use M257, M457, M467 and M566 for a
+  single cap, escape weights and two positive sums.
+  [M617–619](../research/notes/threshold-20261231/LARGE_JA.md) treat every macroscopic record and
+  reconstruct the weighted limit from two integers per tree.
+- [M590–596](../research/notes/threshold-20261231/PHASE_JA.md) and [M612–613](../research/notes/threshold-20261231/GLOBAL_JA.md)
+  use M541, M546, M556, M566 and the numerical part of M572.
+  They average the first time frequency over a factor 3/2 or 512
+  selected caps without X02. A joint bound covers nontrivial cycles
+  and escaping classes.
+- [M597–603](../research/notes/threshold-20261231/CYCLE_JA.md) include a four-index entropy argument,
+  the asymptotic lower limit above 3.0501 via BLS, and a separate
+  six-index calculation. [M604–606](../research/notes/threshold-20261231/ENTROPY_JA.md) combine
+  M246–248, M597–598, M602, an explicit prime estimate and a
+  signed symmetric integral for the bound above 3.0408 with no
+  denominator exceptions. [M620](../research/notes/threshold-20261231/BLOCK_JA.md) gives local
+  spread under the additional upper bound 3.36.
+- [M607](../research/notes/threshold-20261231/AREA_JA.md) compares finite truncations. M608–611 and
+  [M614–616](../research/notes/threshold-20261231/SHAPE_JA.md) depend on plasma-ai L14398 and
+  related inputs. They treat a joint tail, one large predecessor
+  and the parity law for a fixed number of preceding records.
+  This law does not control arbitrary linear-sized exceptions.
+
+H72 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

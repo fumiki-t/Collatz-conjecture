@@ -1,5 +1,15 @@
 # Failed and deprioritized approaches
 
+## Dropping the forward condition, or ignoring sparse exceptional bits
+
+[M581](../research/notes/threshold-20261231/ENTRY_JA.md) fails with inverse closure alone. The
+doubling chain of 3 has many low starts and only one in the top
+half. [M618](../research/notes/threshold-20261231/LARGE_JA.md) needs a summed error because
+individual estimates can accumulate over many records.
+[M620](../research/notes/threshold-20261231/BLOCK_JA.md) explicitly encodes the exceptions outside
+the chosen arc. Omitting those positions loses uniqueness of the
+three-row reconstruction.
+
 ## Taking a maximum strip for all lengths, or averaging all changes
 
 [M556](../research/notes/local-exit-20261231/SHORT_JA.md) needs a strip of width

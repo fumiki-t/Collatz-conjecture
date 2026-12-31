@@ -1,5 +1,13 @@
 # Proof-oriented research roadmap
 
+In [M588](../research/notes/threshold-20261231/CUT_JA.md) estimate the number of new pairs whose
+last record coalesces at a given threshold. Control is needed even
+for exceptional trees of linear size. [M617](../research/notes/threshold-20261231/LARGE_JA.md)
+gives their necessary shape. The fixed-depth law in
+[M616](../research/notes/threshold-20261231/SHAPE_JA.md) has a different quantifier. On H133,
+seek a replacement for M247 when the global width exceeds 3.36,
+and test [M620](../research/notes/threshold-20261231/BLOCK_JA.md) against feasible valuation words.
+
 Investigate [M568 (7)](../research/notes/local-exit-20261231/SCALE_JA.md) by bounding the mass
 on small sets of consecutive-threshold changes. A bound on the number
 of records alone cannot do this. Seek cancellation of the single

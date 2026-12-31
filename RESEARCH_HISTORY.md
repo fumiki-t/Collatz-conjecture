@@ -1,5 +1,15 @@
 # Collatz conjecture research history
 
+## 2026-12-31 — Last records and bounds for odd cycle widths
+
+[M575–M620](research/notes/threshold-20261231/README.md) attach counts and total jumps to
+each record. A fixed-cap partition recovers escape masses under
+the preceding density arguments. A separate symmetric integral
+and four-row conditioning give an all-denominator width candidate
+above 3.0408. Added integer checks, source comparisons and limits
+of the tail inputs. Independent mathematical review is pending.
+proves_collatz=false.
+
 ## 2026-12-31 — Adjacent upper barriers and the first time frequency
 
 [M547–M574](research/notes/local-exit-20261231/README.md) record the submitted review

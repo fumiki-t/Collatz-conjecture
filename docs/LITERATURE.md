@@ -5,6 +5,14 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-31 record trees and cycle widths
+
+[Source comparison](../research/notes/threshold-20261231/PRIOR_JA.md) for rStation 10, 113, 210
+and 305, plasma-ai L14528 and L14398, Gu's adder-channel analysis,
+and the symmetric polynomials of Bondareva, Luchin and Salikhov.
+[M604](../research/notes/threshold-20261231/ENTROPY_JA.md) uses [Broadbent et al., Corollary 15.1](https://arxiv.org/pdf/2002.11068v2#page=25).
+The new finite and asymptotic arguments use different logarithm bounds.
+
 ## 2026-12-31 first crossings and odd ranges
 
 The [comparison for M547–574](../research/notes/local-exit-20261231/PRIOR_JA.md)
