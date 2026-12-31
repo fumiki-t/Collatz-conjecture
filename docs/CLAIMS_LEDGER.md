@@ -1291,6 +1291,16 @@ General proofs await independent review. No earlier row is promoted.
 
 H72 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-31 [M621–M622](../research/notes/threshold-20261231/SPREAD_JA.md), OPEN.
+M621 counts possible terminal residues after sparse departures from
+a multiplicative interval on distinct finite odd paths. M622 uses
+the small-start calculation of M541, the rational bounds in M248
+and M602, and M605 to apply this to every nontrivial positive cycle,
+without an upper bound on its odd width. The proposed fractions
+above 2.4 and 2.466 times the minimum are greater than 3/1000
+and 1/7000, respectively. Independent mathematical review pending.
+H72 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

@@ -9,6 +9,11 @@
 
 **Last updated:** 2026-12-31
 
+[M621–M622](../research/notes/threshold-20261231/SPREAD_JA.md) propose lower bounds on the
+proportion of odd values above two higher thresholds, for cycles of
+every width. The new finite-path argument counts exceptional runs
+by the total division count between their endpoints. OPEN.
+
 [M575–M620](../research/notes/threshold-20261231/README.md) are pending review.
 [M606](../research/notes/threshold-20261231/ENTROPY_JA.md) proposes an odd maximum to minimum ratio
 above 3.0408 for every nontrivial positive cycle. [M620](../research/notes/threshold-20261231/BLOCK_JA.md)

@@ -1,5 +1,12 @@
 # Failed and deprioritized approaches
 
+## Allowing unbounded exceptional valuations at a fixed price
+
+For [M621](../research/notes/threshold-20261231/SPREAD_JA.md) an exceptional position can carry a
+large division count. Charging one bit per such position would not
+describe the word. Retain both ends of each exceptional run and
+charge two bits per position for the increasing sequence between them.
+
 ## Dropping the forward condition, or ignoring sparse exceptional bits
 
 [M581](../research/notes/threshold-20261231/ENTRY_JA.md) fails with inverse closure alone. The

@@ -1,6 +1,8 @@
-# M575–M620　新記録の逆像木と正の周期の奇数幅
+# M575–M622　新記録の逆像木と正の周期の奇数幅
 
 2026-12-31。[922b75d](https://github.com/fumiki-t/Collatz-conjecture/commit/922b75da08cd4de0e7aaeda780d5757100c9a5a2) からの続稿。H72、H133 は OPEN。M608–611、M614–616 は外部の解析入力について CONDITIONAL、その他の新しい一般証明案は OPEN。全て独立数学監査前。proves_collatz=false。
+
+[e7006d5](https://github.com/fumiki-t/Collatz-conjecture/commit/e7006d58e4c943ec8945025ae0eadb24b080e655) の後の追加稿 [M621–622](SPREAD_JA.md) は、周期幅に上限を課さず、最小奇数の 2.4 倍と 2.466 倍を超える割合を扱う。M621 は相異なる奇数の有限列にも使える。
 
 ## 最初に読む三つの結果
 
@@ -27,7 +29,7 @@
 ~~~bash
 python3 -B research/notes/threshold-20261231/records.py
 python3 -B research/notes/ordinary-traces-20261230/check_cyc233.py
-python3 -m pytest -q tests/test_records575.py tests/test_phase590.py tests/test_step594.py tests/test_reverse594.py tests/test_cycle597.py tests/test_entropy604.py tests/test_area607*.py tests/test_block620.py
+python3 -m pytest -q tests/test_records575.py tests/test_phase590.py tests/test_step594.py tests/test_reverse594.py tests/test_cycle597.py tests/test_entropy604.py tests/test_area607*.py tests/test_block620.py tests/test_spread621.py
 sha256sum -c research/notes/threshold-20261231/SHA256SUMS
 ~~~
 

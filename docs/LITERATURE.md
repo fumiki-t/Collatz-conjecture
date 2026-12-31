@@ -5,6 +5,11 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[M622](../research/notes/threshold-20261231/SPREAD_JA.md) uses short division words to constrain
+terminal residues. [rStation 210 v1](https://rstation.ai/problems/collatz/papers/210/v1)
+also uses residue counting and gives a larger fraction at the lower
+threshold of twice the minimum.
+
 ## 2026-12-31 record trees and cycle widths
 
 [Source comparison](../research/notes/threshold-20261231/PRIOR_JA.md) for rStation 10, 113, 210

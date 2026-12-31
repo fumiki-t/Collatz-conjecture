@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+Refine the exceptional-run count in [M621](../research/notes/threshold-20261231/SPREAD_JA.md) by
+enforcing constraints on successive binary choices. Test whether
+the unconstrained width result M622 can reach the local threshold
+of M620 without its assumption on the maximum.
+
 In [M588](../research/notes/threshold-20261231/CUT_JA.md) estimate the number of new pairs whose
 last record coalesces at a given threshold. Control is needed even
 for exceptional trees of linear size. [M617](../research/notes/threshold-20261231/LARGE_JA.md)

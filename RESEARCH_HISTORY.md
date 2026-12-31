@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2026-12-31 — Excursions from a multiplicative interval
+
+[M621–622](research/notes/threshold-20261231/SPREAD_JA.md) extend the block investigation
+at e7006d5 to all cycle widths at lower height ratios. The
+finite checks cover rational comparisons, small denominators and
+terminal residues. OPEN, pending independent review. proves_collatz=false.
+
 ## 2026-12-31 — Last records and bounds for odd cycle widths
 
 [M575–M620](research/notes/threshold-20261231/README.md) attach counts and total jumps to

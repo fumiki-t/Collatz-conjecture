@@ -149,6 +149,7 @@ jobs:
           tests/test_area607_add.py
           tests/test_area607_shape.py
           tests/test_block620.py
+          tests/test_spread621.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS
