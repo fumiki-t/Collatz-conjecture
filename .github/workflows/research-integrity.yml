@@ -172,6 +172,14 @@ jobs:
           tests/test_octave715.py
           tests/test_constant718.py
           tests/test_path721.py
+          tests/test_budget724.py
+          tests/test_drift729.py
+          tests/test_pressure731.py
+          tests/test_wide735.py
+          tests/test_switch737.py
+          tests/test_rank741.py
+      - name: Verify height variation notes
+        run: sha256sum --check research/notes/height-variation-20270101/SHA256SUMS
       - name: Verify record clock notes
         run: sha256sum --check research/notes/record-clocks-20270101/SHA256SUMS
       - name: Verify tracked artifact manifest

@@ -9,6 +9,15 @@
 
 **Last updated:** 2027-01-01
 
+[M724–746](../research/notes/height-variation-20270101/README.md) study individual odd paths
+and counts of possible endpoints across paths. M725 allows
+arbitrarily many overlapping intervals with a minimum relative
+length, conditional on M5–6. M744 gives a weighted bound for
+disjoint rises without an external approximation theorem in its
+first form. L14152 gives a stronger count alone. M746 uses its
+local estimate to impose a duration and an excess on each rise.
+Independent review pending. H72 and H133 remain open.
+
 [M721–723](../research/notes/record-clocks-20270101/ONE_PATH_JA.md) return to a single path.
 Conditional on M6, the longest stay of distinct odd sites in a
 fixed band of ratio two with boundedly many exceptions is

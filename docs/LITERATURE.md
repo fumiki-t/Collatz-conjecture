@@ -5,6 +5,19 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[M724–746 comparison](../research/notes/height-variation-20270101/README.md), 2027-01-01.
+The local estimate (2) of [L14152](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/g2_divergence/L14152_segment_length_from_disjoint_rising_blocks/_proof.md)
+is an explicit conditional input to M746. Its total count already
+improves on the cube-root growth of M744 alone. M744 gives a
+separate argument for distinct odd sites without a quantitative
+approximation theorem. The determinant estimates overlap L10895
+and L14152. [Voutier](https://arxiv.org/abs/1211.3110) gives a
+stronger prior bound for Mahler measure. For M724 and M730 see
+[Bilu, Theorem 2.3](https://www.numdam.org/item/AST_2008__317__1_0.pdf#page=5)
+for the Subspace Theorem used in M5–6. The comparison in the
+research note also covers L15819, L16080, L15467 and L16102.
+Public working notes are not treated as independent certification.
+
 [M721–723](../research/notes/record-clocks-20270101/ONE_PATH_JA.md) depend for their upper
 bounds on [M6](../research/notes/mixed-budget-20261216/DICTIONARY_JA.md).
 The fixed-band itinerary count overlaps L348. L16121, linked

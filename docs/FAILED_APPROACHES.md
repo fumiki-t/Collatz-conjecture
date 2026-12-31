@@ -1,5 +1,28 @@
 # Failed and deprioritized approaches
 
+## Counting arbitrarily short selected pieces without a cost
+
+[M725](../research/notes/height-variation-20270101/BUDGET_JA.md) controls the total length of
+selected pieces with linear factor complexity. One might try
+to pass from any fixed number to an unrestricted family using
+only the multiplicity-two cover. Already single edges defeat
+that argument. Start at 2^m−1, use the first floor(7m/5) steps
+and mark each edge separately. All sites tend to infinity, there
+is no gap and the initial binary logarithm is less than m.
+The excess is linear. Requiring a fixed fraction of the entry
+height before trimming overlaps makes the shifted grouping
+argument possible.
+
+## A rational tilt can accumulate a full unit on each block
+
+[M745](../research/notes/height-variation-20270101/LOCAL_JA.md) requires strict inequality
+at the denominator. For tilt 3/2 and four successive unit
+valuations (for example starting at 31), every interval of
+length at most two has tilted rise at most one, while three
+steps give 3/2. At the chosen denominator the positive gap
+between the true and tilted slopes must exceed the allowed
+margin. An approximation from the wrong side does not suffice.
+
 ## A suffix need not satisfy the original height condition
 
 [M701](../research/notes/record-clocks-20270101/ROOT_JA.md) uses a uniform limit over prefix

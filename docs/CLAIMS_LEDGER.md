@@ -1356,6 +1356,33 @@ withdrawn. Uniform convergence over fixed-length prefix events
 suffices for consistency. M697–707 remain OPEN.
 proves_collatz=false.
 
+2027-01-01 [M724–746](../research/notes/height-variation-20270101/README.md), first introduced
+after 0502e6e. Independent review pending. No prior status changes.
+The linked statements, assumptions and dependencies in each section apply.
+
+* [M724–728](../research/notes/height-variation-20270101/BUDGET_JA.md) CONDITIONAL on M5–6.
+  Count covered time on one orbit by averaging group boundaries.
+  The unrestricted short-interval variant fails on 2^m−1.
+* [M729–730](../research/notes/height-variation-20270101/DRIFT_JA.md) OPEN for the two-switch
+  bound and construction, CONDITIONAL on M6 or M725 for upper bounds.
+* [M731–734](../research/notes/height-variation-20270101/PRESSURE_JA.md) and
+  [M735–736](../research/notes/height-variation-20270101/WIDE_JA.md) OPEN. Endpoint growth
+  with an exception budget for any fixed ratio at least two. Uses
+  M718–720 for separation and the zero-exponent case. The additional
+  cycle corollary with the reduced denominator is CONDITIONAL on M636.
+* [M737–740](../research/notes/height-variation-20270101/SWITCH_JA.md) OPEN. Changes of
+  periodic reference with controlled count discrepancy. Distinctness
+  is essential in the nonpositive drift case, as shown by 1.
+* [M741–744](../research/notes/height-variation-20270101/RANK_JA.md) OPEN for the finite
+  recurrence argument, the distinct-site bound and the first part
+  of (R10). The second part and (R1) are CONDITIONAL on M6.
+  The version of M743 allowing repetitions uses the Subspace Theorem.
+* [M745–746](../research/notes/height-variation-20270101/LOCAL_JA.md) CONDITIONAL on the
+  stated approximation bound and, for M746, the local score range
+  estimate of L14152. Simultaneous length and excess at each rise.
+
+Neither H72 nor H133 is closed. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

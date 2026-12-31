@@ -1,5 +1,13 @@
 # Proof-oriented research roadmap
 
+[M724–746](../research/notes/height-variation-20270101/README.md) leave a matching question.
+On one distinct path, pair the short rises of M746 with their
+next returns below the starting height. Test whether the
+congruence for the whole pair rules out repeated compensation.
+Keep unreversed rises separate and retain the local height
+weights. Check the external score range estimate before using
+the conditional result in any acceptance argument.
+
 [M721–723](../research/notes/record-clocks-20270101/ONE_PATH_JA.md) use the coefficient-one
 bound at the end of M6. Audit that bound and test whether
 the loss between windows can be controlled when log heights

@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2027-01-01 — Overlapping orbit windows and short climbs
+
+[M724–746](research/notes/height-variation-20270101/README.md) give proofs for review on
+variable heights, exponential bands, endpoint counts, periodic
+reference changes and disjoint rises. The prior L14152 gives a
+stronger count than the elementary route. Its local bound is a
+conditional input to M746. No independent certification.
+proves_collatz=false.
+
 ## 2027-01-01 — Correction to the construction of the M701 measure
 
 [M701](research/notes/record-clocks-20270101/ROOT_JA.md)
