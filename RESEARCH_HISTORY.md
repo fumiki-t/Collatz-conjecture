@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2027-01-01 — Correction to the construction of the M701 measure
+
+[M701](research/notes/record-clocks-20270101/ROOT_JA.md)
+now uses total variation convergence of each fixed-depth marginal.
+Removed an unsupported auxiliary geometric tail estimate. OPEN,
+independent review pending. proves_collatz=false.
+
 ## 2027-01-01 — Packing odd windows on one path
 
 [M721–723](research/notes/record-clocks-20270101/ONE_PATH_JA.md) combine the earlier local complexity

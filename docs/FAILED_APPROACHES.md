@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## A suffix need not satisfy the original height condition
+
+[M701](../research/notes/record-clocks-20270101/ROOT_JA.md) uses a uniform limit over prefix
+events. At output 1, gaps (4,1) reconstruct 5 then 3. The
+original word is admissible, while its last gap on its own
+would violate the positive barrier. Bounding that unrestricted
+continuation by the kernel with its barrier restarted is unjustified.
+
 ## A first minimum can leave a forbidden zero
 
 In [M698](../research/notes/record-clocks-20270101/TILT_JA.md), take the six reverse gaps

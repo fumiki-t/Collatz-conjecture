@@ -152,3 +152,13 @@ def test_bad_first_minimum_convention():
             assert residues(w[first:],0) is None
             found = True
     assert found
+
+
+def test_no_restart_of_the_prefix_barrier():
+    assert residues((4,1),0)==1
+    assert residues((1,),0) is None
+    assert ((1<<4)-1)//3 == 5 and (2*5-1)//3 == 3
+    # Dropping restrictions at fixed N for the l-th gap tail gives
+    # 3**N * 2**(-k). With N=floor(k/3) this decays exponentially.
+    for k in range(3,100):
+        assert 3**(k//3)*4**k <= 3**k*2**k

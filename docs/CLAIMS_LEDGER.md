@@ -1349,6 +1349,13 @@ CONDITIONAL on M6, elementary fixed-band construction OPEN.
 Independent review pending. H72 and H133 remain OPEN.
 proves_collatz=false.
 
+2027-01-01 [M701 correction](../research/notes/record-clocks-20270101/ROOT_JA.md). The initial
+pointwise geometric tail argument at a52ec0e did not preserve
+the barrier after a prefix. The stronger auxiliary rate is
+withdrawn. Uniform convergence over fixed-length prefix events
+suffices for consistency. M697–707 remain OPEN.
+proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;
