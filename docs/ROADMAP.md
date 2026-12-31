@@ -1,5 +1,16 @@
 # Proof-oriented research roadmap
 
+Use [M653](../research/notes/occupancy-20261231/RECORDS645_JA.md) at the branch threshold equal to
+the binary height scale. Estimate the frequency of a short climb
+followed by a long return to a shared record without conditioning
+on membership in an escaping class. [M662](../research/notes/occupancy-20261231/SIDE661_JA.md)
+alone controls the relative proportion, leaving the underlying
+parent counts unresolved.
+
+For H133 investigate how many triple sums can coincide when a few
+very high visits interrupt [M641](../research/notes/occupancy-20261231/MASK_JA.md). The support
+estimate there uses a global odd spread at most 3.36.
+
 Refine the exceptional-run count in [M621](../research/notes/threshold-20261231/SPREAD_JA.md) by
 enforcing constraints on successive binary choices. Test whether
 the unconstrained width result M622 can reach the local threshold

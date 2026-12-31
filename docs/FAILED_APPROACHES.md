@@ -1,5 +1,21 @@
 # Failed and deprioritized approaches
 
+## Transferring the sharp threshold across regimes
+
+[M629](../research/notes/occupancy-20261231/BANDS_JA.md) leaves the example s = 0.22 compatible with
+both moment tests at the half-bit target. M633 transfers many
+short falls to the odd sequence under a fixed bound on the odd
+ratio. A single long even run can absorb many such falls without
+that condition. M643 conditions on exact phase after taking a
+weak limit. Exact phase in a single reduced block can reveal the
+entire time index.
+
+[M648](../research/notes/occupancy-20261231/RECORDS645_JA.md) needs the late arrival on the
+numerically larger predecessor. Reversing that inequality can
+erase the difference between the two earlier records after a
+restart. [M662](../research/notes/occupancy-20261231/SIDE661_JA.md) exhibits failure of uniformity
+when the parent budget reaches the number of selected odd roots.
+
 ## Allowing unbounded exceptional valuations at a fixed price
 
 For [M621](../research/notes/threshold-20261231/SPREAD_JA.md) an exceptional position can carry a

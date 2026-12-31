@@ -9,6 +9,16 @@
 
 **Last updated:** 2026-12-31
 
+[M623–662](../research/notes/occupancy-20261231/README.md) extend the work under review at 3172d2b.
+The proposed odd maximum to minimum ratio is above 3.15 at every
+period. For ratios at most 3.36, M641–644 require information even
+on a selected set of phases. The bounds for arbitrary widths in
+M627–630 and M632–634 depend on a curve decoupling estimate.
+M648 isolates a summable part of record mergers. The contribution
+of short arrivals at the critical size is still open. No claim
+promotion. See [M654](../research/notes/occupancy-20261231/SWINGS654_JA.md) for stronger precedents
+than the earlier M606.
+
 [M621–M622](../research/notes/threshold-20261231/SPREAD_JA.md) propose lower bounds on the
 proportion of odd values above two higher thresholds, for cycles of
 every width. The new finite-path argument counts exceptional runs

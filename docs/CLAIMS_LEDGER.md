@@ -1301,6 +1301,18 @@ above 2.4 and 2.466 times the minimum are greater than 3/1000
 and 1/7000, respectively. Independent mathematical review pending.
 H72 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-31 [M623–M662](../research/notes/occupancy-20261231/README.md), independent review pending.
+M623–626 and M631 are OPEN. M627–630 and M632–634 are CONDITIONAL
+on the analytic input in M627, with the extra logarithm bound
+specified for the half-bit case. M635–644 are OPEN, including
+the all-denominator odd spread, the bounded-width local estimates
+and the masked entropy of weak limits. M645–653 and M661–662
+are OPEN for late arrivals and pairs of branches at a common
+record. M654 is a comparison of prior work. M655–660 including
+the entropy supplement are OPEN. The integer and rational checks
+do not certify general arguments. H72 and H133 remain OPEN.
+proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

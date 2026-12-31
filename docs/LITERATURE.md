@@ -5,6 +5,25 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[Comparison for M623–662](../research/notes/occupancy-20261231/SWINGS654_JA.md), 2026-12-31.
+The plasma-ai public research archive at 71b53079 includes
+L15504 (adaptive slices), L15739 (prime removal and logarithmic
+forms), L14196 and L16051 (occupation), and L14351 (projection of
+differences). Their methods are credited in the relevant notes.
+The archive's internal labels carry no independent proof status.
+L15504 and L15926 give stronger stated results than M606 under
+their respective hypotheses. [M635–638](../research/notes/occupancy-20261231/ODD635_JA.md)
+uses Broadbent et al., arXiv:2002.11068v2, Corollary 15.1, and the
+prime number theorem for the asymptotic refinement.
+
+Carbery, Li, Pang and Yung, [A weighted formulation of refined
+decoupling and inequalities of Mizohata–Takeuchi-type for the moment
+curve](https://arxiv.org/pdf/2510.04345#page=27), arXiv:2510.04345,
+Theorem 6.1 (33), is the analytic input to [M627](../research/notes/occupancy-20261231/BANDS_JA.md).
+The subset version retains the dependence on the number of
+selected grid points. [rStation 210](https://rstation.ai/problems/collatz/papers/210/v1)
+is used for comparison. Priority is undetermined.
+
 [M622](../research/notes/threshold-20261231/SPREAD_JA.md) uses short division words to constrain
 terminal residues. [rStation 210 v1](https://rstation.ai/problems/collatz/papers/210/v1)
 also uses residue counting and gives a larger fraction at the lower

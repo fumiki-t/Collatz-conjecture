@@ -1,5 +1,15 @@
 # Collatz conjecture research history
 
+## 2026-12-31 — Phase selection and pairs of branches
+
+[M623–662](research/notes/occupancy-20261231/README.md) keep the audit baseline at 3172d2b.
+The new notes separate the near-minimum occupation question from
+an all-period bound on the ratio of odd extrema. A related count
+of late arrivals identifies the remaining contribution to record
+mergers. The supporting tests and intermediate-denominator
+calculation have separate reproduction commands. OPEN, with
+analytic routes marked CONDITIONAL. proves_collatz=false.
+
 ## 2026-12-31 — Excursions from a multiplicative interval
 
 [M621–622](research/notes/threshold-20261231/SPREAD_JA.md) extend the block investigation
