@@ -1313,6 +1313,12 @@ the entropy supplement are OPEN. The integer and rational checks
 do not certify general arguments. H72 and H133 remain OPEN.
 proves_collatz=false.
 
+2027-01-01 [M689–691](../research/notes/local-sums-20270101/THIN_JA.md).
+M689 is OPEN. M690 is CONDITIONAL on Yu's estimate used in M82.
+M691 is OPEN for the elementary input and CONDITIONAL with M690.
+The claims concern families of distinct segments. H133 remains
+OPEN. Independent review pending. proves_collatz=false.
+
 2027-01-01 [M663–688](../research/notes/local-sums-20270101/README.md), independent review pending.
 M663–671 are CONDITIONAL on the specified analytic estimates.
 M672–674 and M686–688 are OPEN for families of finite odd

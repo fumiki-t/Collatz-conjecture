@@ -1,4 +1,4 @@
-# M663–688　短い奇数区間の和と、同じ記録までの所要時間
+# M663–691　短い奇数区間の和と、同じ記録までの所要時間
 
 2027-01-01。基点 [585a8d7](https://github.com/fumiki-t/Collatz-conjecture/commit/585a8d79dda5ab5c2e47ffdbb0d6cdc6b2f2353d)。一般論は独立数学監査前。H72、H133 は OPEN。proves_collatz=false。
 
@@ -11,6 +11,8 @@
 [M667–671](WIDTH_JA.md) は仮想的な十分大きい正の非自明周期で、一周の奇数間の平均二除算数を既約にした分母 $q$ を使う。奇数最小値 $m$ に対して**任意の連続 $q$ 奇数のうち $q/20000$ 個を超える数が $\sqrt8\,m$ を超える**。周期全体の幅の上限は不要。ほかに15組の数値があり、帯の下端も $m^{1.000005}$ まで動かせる。この二稿は CONDITIONAL。発効点は未算出。
 
 [M672–674](CUBE_JA.md) は異なる有限軌道片で、幅が2をわずかに超えるだけでも三項和の復元が指数的に失敗する例を与える。[M686–688](LAW_JA.md) では同じ構成の和の種類数、全ての固定正次数の表現数モーメント、最大値の先頭係数まで求める。OPEN。同一周期からの抽出を要件に加えた場合を反証していない。周期の一周で付値の違いが再び接続する条件が重要になる。
+
+[M689–691](THIN_JA.md) は、上の有限軌道片の多くのビットを共通に指定し、始点・終点の帯を同時に縮めても表現数の式が残ることを示す。冒頭を指定する密度1の長さでの版と、Yu の付値上界を使って末尾を指定する全長さでの版を分けた。後者は CONDITIONAL。
 
 ## 発散の速さを整数表から検出できるか
 
@@ -28,11 +30,11 @@ M683 はさらに期限を $\sqrt m$ の尺度で動かす。M685 は全ての�
 リポジトリの根から次を実行する。
 
 ~~~sh
-python3 -m pytest -q tests/test_moment663.py tests/test_cube672.py tests/test_record675.py tests/test_speed682.py tests/test_law686.py
+python3 -m pytest -q tests/test_moment663.py tests/test_cube672.py tests/test_record675.py tests/test_speed682.py tests/test_law686.py tests/test_thin689.py
 sha256sum -c research/notes/local-sums-20270101/SHA256SUMS
 ~~~
 
-[有理数計算](../../../tests/test_moment663.py)、[軌道片](../../../tests/test_cube672.py)、[記録対](../../../tests/test_record675.py)、[時刻と記録](../../../tests/test_speed682.py)、[ラベルと係数](../../../tests/test_law686.py) を検査する。旧稿の監査とは別であり、極限や解析入力を機械認定するものではない。
+[有理数計算](../../../tests/test_moment663.py)、[軌道片](../../../tests/test_cube672.py)、[記録対](../../../tests/test_record675.py)、[時刻と記録](../../../tests/test_speed682.py)、[ラベルと係数](../../../tests/test_law686.py)、[端の指定](../../../tests/test_thin689.py) を検査する。旧稿の監査とは別であり、極限や解析入力を機械認定するものではない。
 
 ## What this result does not prove
 

@@ -9,6 +9,11 @@
 
 **Last updated:** 2027-01-01
 
+[M689–691](../research/notes/local-sums-20270101/THIN_JA.md) quantify
+a local obstruction when the initial and final values in a
+family of segments lie in shrinking intervals. The all-length
+version for a prescribed suffix depends on a valuation bound.
+
 [M663–688](../research/notes/local-sums-20270101/README.md) include a conditional eighteenth moment
 estimate and an application to odd cycles of arbitrary width.
 A local triple-sum construction shows why control of the full

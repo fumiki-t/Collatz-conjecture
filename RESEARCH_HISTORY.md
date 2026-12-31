@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2027-01-01 — Prescribed digits and shrinking intervals
+
+[M689–691](research/notes/local-sums-20270101/THIN_JA.md) extend
+the separate-segment example at 73d19e7. Terminal digits alone
+suffice for most lengths. An initial segment suffices for all
+large lengths under Yu's bound. No single-cycle counterexample.
+
 ## 2027-01-01 — Local sums and time to a common record
 
 [M663–688](research/notes/local-sums-20270101/README.md) record the audit scope at 3172d2b, a
