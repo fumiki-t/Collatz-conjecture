@@ -1,5 +1,18 @@
 # Proof-oriented research roadmap
 
+Prioritize an upper bound on [M683](../research/notes/local-sums-20270101/SPEED_JA.md) using only the
+finite graph up to three times the lower scale. A decay result
+for every fixed linear deadline would exclude positive upper
+exponential speeds. M685 also tests slower escapes. Separate the
+part of [M676](../research/notes/local-sums-20270101/RECORDS_JA.md) that passes through the other
+record after first descending to a small value.
+
+Check the two analytic inputs in [M663](../research/notes/local-sums-20270101/MOMENT_JA.md) and the
+passage from individual to sorted division counts in [M668](../research/notes/local-sums-20270101/WIDTH_JA.md).
+For triple sums retain a condition on the same period, since
+[M686–688](../research/notes/local-sums-20270101/LAW_JA.md) give a quantitative obstruction for
+disconnected windows.
+
 Use [M653](../research/notes/occupancy-20261231/RECORDS645_JA.md) at the branch threshold equal to
 the binary height scale. Estimate the frequency of a short climb
 followed by a long return to a shared record without conditioning

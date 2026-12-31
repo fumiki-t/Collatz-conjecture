@@ -157,6 +157,11 @@ jobs:
           tests/test_records645.py
           tests/test_swings654.py
           tests/test_side661.py
+          tests/test_moment663.py
+          tests/test_cube672.py
+          tests/test_record675.py
+          tests/test_speed682.py
+          tests/test_law686.py
       - name: Verify tracked artifact manifest
         working-directory: artifacts
         run: sha256sum --check SHA256SUMS

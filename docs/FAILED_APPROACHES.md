@@ -1,5 +1,19 @@
 # Failed and deprioritized approaches
 
+## Inferring sparse triple sums solely from short odd segments
+
+[M672–674](../research/notes/local-sums-20270101/CUBE_JA.md) construct distinct ordinary positive
+segments with no exceptional visits, the exact prescribed depth
+and a common endpoint sum for exponentially many triples.
+[M686–688](../research/notes/local-sums-20270101/LAW_JA.md) quantify the multiplicities. This refutes
+the extension with no link between the windows. The case of
+one period remains open. The two-moment gap at 0.22 below is
+addressed conditionally by [M667](../research/notes/local-sums-20270101/WIDTH_JA.md).
+
+[M682](../research/notes/local-sums-20270101/SPEED_JA.md) gives an error uniform in the choice of
+one parent. Adding that error over a growing list could lose
+control. M684 uses the whole class before ranking actual counts.
+
 ## Transferring the sharp threshold across regimes
 
 [M629](../research/notes/occupancy-20261231/BANDS_JA.md) leaves the example s = 0.22 compatible with

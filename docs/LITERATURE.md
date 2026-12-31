@@ -5,6 +5,19 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[Comparison for M663–688](../research/notes/local-sums-20270101/README.md), 2027-01-01.
+[M663](../research/notes/local-sums-20270101/MOMENT_JA.md) uses Xiangyu Wang, [A technical note on
+exponential sums and small cap decoupling](https://arxiv.org/html/2611.41762v2),
+Lemmas 2.2 and 2.3, with the Carbery–Li–Pang–Yung estimate cited
+below. These preprint inputs have not been audited here.
+[M670](../research/notes/local-sums-20270101/WIDTH_JA.md) compares with the public plasma-ai note
+[L14196](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/g0_cycles/L14196_occupation_on_reduced_period_blocks/_index.md).
+The special collision bound in the [M597 audit](../research/notes/local-sums-20270101/AUDIT_JA.md)
+is covered by [Gu, Proposition 3.8 (Polyanskiy)](https://arxiv.org/pdf/1809.07364#page=13).
+[M684](../research/notes/local-sums-20270101/SPEED_JA.md) uses Bondareva–Luchin–Salikhov, Theorem 1,
+for the optional improvement. M275 already treated exponential
+speed by a parity statistic. Priority for the new formulas is open.
+
 [Comparison for M623–662](../research/notes/occupancy-20261231/SWINGS654_JA.md), 2026-12-31.
 The plasma-ai public research archive at 71b53079 includes
 L15504 (adaptive slices), L15739 (prime removal and logarithmic

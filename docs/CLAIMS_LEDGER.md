@@ -1313,6 +1313,16 @@ the entropy supplement are OPEN. The integer and rational checks
 do not certify general arguments. H72 and H133 remain OPEN.
 proves_collatz=false.
 
+2027-01-01 [M663–688](../research/notes/local-sums-20270101/README.md), independent review pending.
+M663–671 are CONDITIONAL on the specified analytic estimates.
+M672–674 and M686–688 are OPEN for families of finite odd
+segments. M675–683 are OPEN for record mergers and crossing
+times. M684–685 are OPEN in the basic versions and CONDITIONAL
+for the smaller parent budgets using the external logarithm bound.
+The [audit of selected results at 3172d2b](../research/notes/local-sums-20270101/AUDIT_JA.md) does
+not cover M623 onward. H72 and H133 remain OPEN. No promotions.
+proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

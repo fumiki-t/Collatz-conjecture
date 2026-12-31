@@ -7,9 +7,18 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2026-12-31
+**Last updated:** 2027-01-01
 
-[M623–662](../research/notes/occupancy-20261231/README.md) extend the work under review at 3172d2b.
+[M663–688](../research/notes/local-sums-20270101/README.md) include a conditional eighteenth moment
+estimate and an application to odd cycles of arbitrary width.
+A local triple-sum construction shows why control of the full
+period matters. M683 recovers a second-order escape parameter
+from deadlines for a single next record. The necessary decay
+of the observed proportions is open. An [audit](../research/notes/local-sums-20270101/AUDIT_JA.md)
+of selected results through M622 supplied an elementary variant
+for M597. All new arguments await independent review.
+
+[M623–662](../research/notes/occupancy-20261231/README.md) extend the work at 3172d2b.
 The proposed odd maximum to minimum ratio is above 3.15 at every
 period. For ratios at most 3.36, M641–644 require information even
 on a selected set of phases. The bounds for arbitrary widths in

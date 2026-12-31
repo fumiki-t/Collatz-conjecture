@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2027-01-01 — Local sums and time to a common record
+
+[M663–688](research/notes/local-sums-20270101/README.md) record the audit scope at 3172d2b, a
+conditional bound on the frequency of high odd values, and a
+counterexample to transferring triple-sum uniqueness to arbitrary
+families of short segments. A second route extracts growth
+parameters from finite record tables. OPEN with specified
+CONDITIONAL steps. No general proof certification. proves_collatz=false.
+
 ## 2026-12-31 — Phase selection and pairs of branches
 
 [M623–662](research/notes/occupancy-20261231/README.md) keep the audit baseline at 3172d2b.
