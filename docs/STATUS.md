@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-31
 
+[M547–M574](../research/notes/local-exit-20261231/README.md) record the review of M542–546 at
+a68ee3a. The new drafts await review. In particular,
+[M568](../research/notes/local-exit-20261231/SCALE_JA.md) reduces escape to uniform integrability
+of the positive changes in a mean logarithmic overshoot.
+[M570–M572](../research/notes/local-exit-20261231/ONE_JA.md) use only first-exit dates.
+The one-frequency versions assume the external convergence computation.
+[M565](../research/notes/local-exit-20261231/CYCLE_JA.md) proposes an all-denominator
+odd ratio bound of 2.847655. Neither open problem is settled.
+
 [M521–M546](../research/notes/signed-windows-20261231/README.md) are OPEN. The submitted review of 571e664
 supports the main signed tests. The [source correction](../research/notes/signed-windows-20261231/AUDIT_JA.md)
 documents an exact precedent for 9m and 5m and a derivation of the split.

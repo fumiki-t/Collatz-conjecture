@@ -5,6 +5,19 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-31 first crossings and odd ranges
+
+The [comparison for M547–574](../research/notes/local-exit-20261231/PRIOR_JA.md)
+separates the fixed-target profile, L15645, L15451 and rStation
+175, 210, 223 and 249 from the moving upper boundary here.
+[M547](../research/notes/local-exit-20261231/AUDIT_JA.md) applies Spitzer's combinatorial
+lemma. [M564](../research/notes/local-exit-20261231/CYCLE_JA.md) uses explicit Chebyshev
+function estimates by [Broadbent et al.](https://arxiv.org/pdf/2002.11068v2)
+and [Fiori et al.](https://arxiv.org/abs/2204.02588).
+[M571–572](../research/notes/local-exit-20261231/ONE_JA.md) use the published
+[Barina calculation](https://doi.org/10.1007/s11227-025-07337-0)
+as external evidence only. No priority conclusion.
+
 ## 2026-12-31 correction and M521–M546
 
 [The revised comparison](../research/notes/signed-windows-20261231/AUDIT_JA.md) supersedes the previous

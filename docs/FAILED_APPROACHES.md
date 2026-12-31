@@ -1,5 +1,17 @@
 # Failed and deprioritized approaches
 
+## Taking a maximum strip for all lengths, or averaging all changes
+
+[M556](../research/notes/local-exit-20261231/SHORT_JA.md) needs a strip of width
+2^(10-a) for each final length a. Charging the same width 1/2048 at
+every length costs over 0.1 and invalidates the proposed numerical
+budget. The [reverse check](../tests/test_reverse556.py) now tests both sums.
+[M563](../research/notes/local-exit-20261231/CYCLE_JA.md) includes a counterexample to the
+abstract carry argument at the endpoint. For [M568](../research/notes/local-exit-20261231/SCALE_JA.md),
+the uncut changes telescope, and bounded first moments do not ensure
+uniform integrability. Large amplitudes among the late arrivals can
+coexist with convergence of every start tested.
+
 ## Removing the boundary term or estimating one signed row at a time
 
 At (s,n,X)=(4,1,3), keeping only the output cutoff introduces a spurious

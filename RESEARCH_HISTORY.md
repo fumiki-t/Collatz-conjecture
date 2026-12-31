@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-31 — Adjacent upper barriers and the first time frequency
+
+[M547–M574](research/notes/local-exit-20261231/README.md) record the submitted review
+of a68ee3a, a second integer calculation of eta, a local profile
+with growing prefixes, and a test using positive changes in mean
+logarithmic overshoot. A separate six-index argument treats positive
+cycles. The boundary-width calculation was corrected during self-review.
+All new general arguments await independent review. proves_collatz=false.
+
 ## 2026-12-31 — First exit dates and positive counts
 
 [M521–M546](research/notes/signed-windows-20261231/README.md) record the review of 571e664,

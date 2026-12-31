@@ -1226,6 +1226,37 @@ The standard positive shortcut and its odd return are used throughout.
 The date counts have no independent vanishing bound. H72 and H133
 remain OPEN. proves_collatz=false.
 
+2026-12-31 [M547–M574](../research/notes/local-exit-20261231/README.md), positive shortcut,
+all OPEN except the application of M571 to escaping paths and M572,
+which are CONDITIONAL on the external convergence calculation X02.
+The submitted review supports M542–M546 at a68ee3a only. No status
+has changed. The M543 dependency list also requires M523 (5).
+
+- [M547](../research/notes/local-exit-20261231/AUDIT_JA.md) records the weighted summability,
+  order of limits, and the separate Spitzer recurrence for eta.
+- [M548–M551](../research/notes/local-exit-20261231/LOCAL_JA.md) use M309, M407–408 and M543
+  for late first crossings, with the prefix retained in both norms.
+  [M552–M555](../research/notes/local-exit-20261231/SPECTRUM_JA.md) invert the selected profile
+  and use M406–407 for the qualitative time-only tests.
+- [M556–M558](../research/notes/local-exit-20261231/SHORT_JA.md) use M541 and short
+  prefix replacements for a joint time and height restriction.
+  [M570–M572](../research/notes/local-exit-20261231/ONE_JA.md) use the common arc to reduce
+  the number of time frequencies to three. The one-frequency tests
+  use X02. M572 bypasses the new local law.
+- [M559–M561](../research/notes/local-exit-20261231/LAG_JA.md) use M546 for multiple
+  barriers and single heights. [M566–M569](../research/notes/local-exit-20261231/SCALE_JA.md)
+  recover escape density via clipped differences, using M123 for
+  sparse records. [M573–M574](../research/notes/local-exit-20261231/RECORD_JA.md) use M299
+  or M564 and M338 for record counts and intervening falls.
+- [M562–M565](../research/notes/local-exit-20261231/CYCLE_JA.md) propose an all-denominator
+  odd maximum to minimum ratio above 2.847655 on any nontrivial
+  positive cycle using M61, M246–248, M299, three-row collisions
+  and explicit prime estimates. The abstract carry test fails at
+  equality. Wider cycles remain possible.
+
+No independent uniform integrability or frequency upper bound.
+H72 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

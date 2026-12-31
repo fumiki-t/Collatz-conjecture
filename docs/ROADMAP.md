@@ -1,5 +1,12 @@
 # Proof-oriented research roadmap
 
+Investigate [M568 (7)](../research/notes/local-exit-20261231/SCALE_JA.md) by bounding the mass
+on small sets of consecutive-threshold changes. A bound on the number
+of records alone cannot do this. Seek cancellation of the single
+signed projection in [M572](../research/notes/local-exit-20261231/ONE_JA.md) independently of
+the upper-barrier law. On cycles, check which actual column relations
+exclude the boundary carry in [M563](../research/notes/local-exit-20261231/CYCLE_JA.md).
+
 Use [M542–545](../research/notes/signed-windows-20261231/EXIT_JA.md) to seek a bound smaller than
 Y/sqrt(log Y) on the largest number of starts first exiting on
 one date after log2 Y. Test the concentration of prefixes that return
