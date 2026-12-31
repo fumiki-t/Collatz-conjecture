@@ -5,6 +5,16 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+## 2026-12-31 correction and M521–M546
+
+[The revised comparison](../research/notes/signed-windows-20261231/AUDIT_JA.md) supersedes the previous
+assessment of the signed tests. The plasma-ai research wiki L13783
+has the same numerical test, and L15526 supplies the moving cutoff
+after removing even inputs. Compare L15445, L15451 and L15645 for
+large groups and high crossings. The [product bound](../research/notes/signed-windows-20261231/SHARP_JA.md)
+is weaker than L13889 and Theorem 2.22 in the public manuscript by
+Nikzad, Frinkle and Bagherzadeh. Priority remains unassigned.
+
 ## 2026-12-31 comparisons for M498–M520
 
 The [source notes](../research/notes/transport-profile-20261231/PRIOR_JA.md)

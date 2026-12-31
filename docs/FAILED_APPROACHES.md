@@ -1,5 +1,14 @@
 # Failed and deprioritized approaches
 
+## Removing the boundary term or estimating one signed row at a time
+
+At (s,n,X)=(4,1,3), keeping only the output cutoff introduces a spurious
+2/5. The [regression](../tests/test_min521.py) checks the missing -2/5.
+For upward exits [M542](../research/notes/signed-windows-20261231/EXIT_JA.md) first groups the boundary
+terms by convolution depth to recover a sign. Individual beta terms
+need not have that sign. [M540](../research/notes/signed-windows-20261231/SHAPE_JA.md) gives a further
+obstruction to inferring an absolute error from its signed sum.
+
 ## Inferring reciprocal cancellation from an equal sign count
 
 For [M502–M508](../research/notes/transport-profile-20261231/SLICE_JA.md)

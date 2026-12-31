@@ -1196,6 +1196,36 @@ The [source review](../research/notes/transport-profile-20261231/PRIOR_JA.md)
 records overlap on signed sums, inverse masses and first arrivals.
 H72, H112 and H133 remain OPEN. proves_collatz=false.
 
+2026-12-31 [M521–M546](../research/notes/signed-windows-20261231/README.md), all OPEN. The submitted
+independent review concerns 571e664 only. Its scope and a correction
+to earlier source comparisons are in [the review notes](../research/notes/signed-windows-20261231/AUDIT_JA.md).
+The standard positive shortcut and its odd return are used throughout.
+
+- [M521–M526](../research/notes/signed-windows-20261231/MIN_JA.md) use M498–499, M509 for a bound uniform
+  in the separate balanced durations chosen at surviving minima.
+  M235 supplies positivity. M257 and M263 identify the minimum law.
+- [M527–M530](../research/notes/signed-windows-20261231/RECORD_JA.md) use these estimates to test a linear
+  record after the minimum and the critical date floor(n log2 3).
+  The latter yields a proposed equivalence for existence of speeds.
+- [M531–M534](../research/notes/signed-windows-20261231/POSITIVE_JA.md) use M498–502 and M509 to recover
+  individual cycle sites in absolute sum at a fixed off-center count.
+- [M535–M538](../research/notes/signed-windows-20261231/KILLED_JA.md) use M498–499 and M514–515 for
+  first downward crossings at all depths and variation of signed
+  sums before a crossing. [M540](../research/notes/signed-windows-20261231/SHAPE_JA.md) uses the first
+  crossing estimates and a finite residue calculation for a strict
+  increase in the first error coefficient when retaining the endpoint.
+- [M539](../research/notes/signed-windows-20261231/CERT_JA.md) and [M541](../research/notes/signed-windows-20261231/SHARP_JA.md) use two forward
+  counts and finite integer recursions. Distinct odd inputs above
+  one would give correction product below two in M541. Stronger
+  constants appear in prior work. No computational claim is promoted.
+- [M542–M545](../research/notes/signed-windows-20261231/EXIT_JA.md) use M235, M498–499 and M509 to
+  separate escape by late first exits from [1,2Y) for starts in
+  [Y,2Y). [M546](../research/notes/signed-windows-20261231/LAW_JA.md) uses M238, M240, M257 and M263 to
+  identify their asymptotic fraction and moving cumulative date law.
+
+The date counts have no independent vanishing bound. H72 and H133
+remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

@@ -1,5 +1,12 @@
 # Proof-oriented research roadmap
 
+Use [M542–545](../research/notes/signed-windows-20261231/EXIT_JA.md) to seek a bound smaller than
+Y/sqrt(log Y) on the largest number of starts first exiting on
+one date after log2 Y. Test the concentration of prefixes that return
+from a small site. Uniform control for independent parity bits covers
+only the early part. For cycles, [M534](../research/notes/signed-windows-20261231/POSITIVE_JA.md) leaves a
+positive witness problem even with [M541](../research/notes/signed-windows-20261231/SHARP_JA.md).
+
 [M520](../research/notes/transport-profile-20261231/SPLIT_JA.md)
 focuses the escape question on a signed sum over a single odd count
 in the range from (512/243)^m to 2^(1.661m). Obtain cancellation

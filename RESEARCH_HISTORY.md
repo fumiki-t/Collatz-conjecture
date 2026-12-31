@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2026-12-31 — First exit dates and positive counts
+
+[M521–M546](research/notes/signed-windows-20261231/README.md) record the review of 571e664,
+correct the earlier literature comparison and develop positive tests
+via a minimum, individual terminal sites and first crossings. The
+largest late count is proposed to detect escape even when terminal
+sites are pooled. The finite recursions check only supporting numerical
+inequalities. All claims remain OPEN. proves_collatz=false.
+
 ## 2026-12-31 — A fixed odd count and a split by starting value
 
 [M498–M520](research/notes/transport-profile-20261231/README.md)

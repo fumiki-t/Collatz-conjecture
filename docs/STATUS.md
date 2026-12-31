@@ -9,6 +9,15 @@
 
 **Last updated:** 2026-12-31
 
+[M521–M546](../research/notes/signed-windows-20261231/README.md) are OPEN. The submitted review of 571e664
+supports the main signed tests. The [source correction](../research/notes/signed-windows-20261231/AUDIT_JA.md)
+documents an exact precedent for 9m and 5m and a derivation of the split.
+[M542–545](../research/notes/signed-windows-20261231/EXIT_JA.md) propose a test using just the number of
+starts in [Y,2Y) first reaching 2Y or higher on each late date.
+The maximum would distinguish escape at scale Y/sqrt(log Y).
+[M546](../research/notes/signed-windows-20261231/LAW_JA.md) adds an endpoint and date law. The necessary
+little-oh bound and exclusion of extra cycles remain open.
+
 [M498–M520](../research/notes/transport-profile-20261231/README.md) are OPEN.
 [M520](../research/notes/transport-profile-20261231/SPLIT_JA.md) proposes
 two limits at the same time and odd count. Test odd starts below 2^(9m)
