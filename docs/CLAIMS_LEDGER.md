@@ -1412,6 +1412,12 @@ M693–723 report and the shorter CONDITIONAL M722 upper bound via M721.
 
 H72 and H133 remain OPEN. proves_collatz=false.
 
+2027-01-01 [M774](../research/notes/paired-swings-20270101/ALL_MODULI_JA.md) OPEN.
+Under M771's frequency hypothesis, a fixed modulus coprime to six
+has uniform frequencies even within a specified finite word and
+time class. Combining this with M773 gives the law for every fixed
+modulus. Review pending. H72 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

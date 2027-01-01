@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## A finite congruence law does not locate a particular integer
+
+Even exact limiting frequencies for every fixed modulus in
+[M774](../research/notes/paired-swings-20270101/ALL_MODULI_JA.md) give no uniform
+control when the modulus grows with time. The exchange argument
+loses a factor depending on that modulus. It cannot imply a visit
+to 1 by passing to a sequence of larger moduli.
+
 ## Crossing half the peak does not imply a return below the start
 
 The odd path 1095, 1643, 2465, 1849, 1387, 2081, 1561, 1171

@@ -121,3 +121,66 @@ def test_joint_residues_from_direct_past_future():
         assert len(set(residues)) == d+r
         if (r, b) == (2, 2):
             assert residues == [26, 2, 29, 13, 31, 19]
+
+
+def test_adjacent_phases_and_output_permutations():
+    from functools import cmp_to_key
+    from math import gcd
+    def boundary(i):
+        return ((prefix(i)+1) if i else 0, -i)
+    def compare(a, b):
+        return sign(a[0]-b[0], b[1]-a[1])
+    def affine(word):
+        a, b, c = 1, 0, 1
+        for bit in word:
+            if bit:
+                a, b = 3*a, 3*b+c
+            c *= 2
+        return a, b, c
+    checked = 0
+    for n in range(2, 43):
+        points = sorted(map(boundary, range(n+1)), key=cmp_to_key(compare))
+        words = []
+        for c, k in points:
+            nums = [c+(prefix(j+k) if j+k >= 0 else -1-prefix(-j-k))
+                    for j in range(n+1)]
+            words.append(tuple(b-a for a, b in zip(nums, nums[1:])))
+        for i, (_, k) in enumerate(points):
+            if k in (0, -n):
+                continue
+            j = -k
+            old, new = words[i-1], words[i]
+            assert old[:j-1] == new[:j-1] and old[j+1:] == new[j+1:]
+            assert old[j-1:j+1] == (0, 1) and new[j-1:j+1] == (1, 0)
+            a, b, c = affine(old)
+            aa, bb, cc = affine(new)
+            assert (a, c) == (aa, cc)
+            assert b-bb == 2**(j-1)*3**sum(old[j+1:])
+            for mod in (5, 7, 11, 25, 35, 49, 55):
+                e = (b-bb)*pow(c, -1, mod) % mod
+                assert len({u*e % mod for u in range(mod)}) == mod
+                assert gcd(a*c, mod) == 1
+            checked += 1
+    assert checked == 41*42//2
+
+
+def test_record_grid_lengths():
+    # Given u=c+k*p, sign(c*alpha+k) compares u with zero.
+    from functools import cmp_to_key
+    def compare(a, b):
+        return sign(a[0]-b[0], b[1]-a[1])
+    best = Fraction(3)
+    records = []
+    for q in range(1, 251):
+        c = prefix(q)
+        distance = min(Fraction(2**q, 3**c), Fraction(3**(c+1), 2**q))
+        if distance >= best:
+            continue
+        best = distance
+        records.append(q)
+        grid = [(0, 0), (1, 0)]+[(prefix(i)+1, -i) for i in range(1, q)]
+        grid.sort(key=cmp_to_key(compare))
+        for (x, y), (u, v) in zip(grid, grid[1:]):
+            assert sign(2*q*(u-x)-1, 2*q*(y-v)) >= 0
+            assert sign(q*(u-x)-3, q*(y-v)) <= 0
+    assert len(records) >= 5

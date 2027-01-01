@@ -5,6 +5,12 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[M774](../research/notes/paired-swings-20270101/ALL_MODULI_JA.md) uses two permutation
+maps over an irrational rotation. For related finite group extensions
+see [Density of group languages in shift spaces, section 9](https://www.cambridge.org/core/journals/ergodic-theory-and-dynamical-systems/article/density-of-group-languages-in-shift-spaces/6DCB163AD7D46951DC88394B27BEA71B).
+The argument in the note uses finite partitions and adjacent
+exchanges directly. No claim of priority for unique ergodicity.
+
 [M747–773 comparison](../research/notes/paired-swings-20270101/README.md), 2027-01-01.
 [The proof of L14152](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/g2_divergence/L14152_segment_length_from_disjoint_rising_blocks/_proof.md)
 is the source of the polynomial and resultant method. M747 handles several

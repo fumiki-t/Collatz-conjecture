@@ -9,6 +9,10 @@
 
 **Last updated:** 2027-01-01
 
+[M774](../research/notes/paired-swings-20270101/ALL_MODULI_JA.md) extends the mechanical
+frequency criterion to arbitrary fixed moduli. The empirical
+distribution hypothesis is essential. Review pending.
+
 [M747–773](../research/notes/paired-swings-20270101/README.md) distinguish a fall
 below half a peak from a fall below the start of an earlier rise.
 M754 pairs short rises and falls under a local occupation condition.

@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M774](../research/notes/paired-swings-20270101/ALL_MODULI_JA.md) uses a bounded sum of
+squared differences of conditional distributions. Quantify the loss
+when the modulus grows or when a small proportion of words are
+outside the mechanical language.
+
 [M747–773](../research/notes/paired-swings-20270101/README.md) leave two tests on one path.
 Can the zero-density exceptional words in M771 prevent a mechanical
 window at every fixed fraction of the bit length, as M772 requires?

@@ -1,5 +1,12 @@
 # Collatz conjecture research history
 
+## 2027-01-01 — Frequencies for arbitrary fixed moduli
+
+[M774](research/notes/paired-swings-20270101/ALL_MODULI_JA.md) follows the joint
+two- and three-power distribution of M773 with a finite permutation
+argument using adjacent exchanges. No previous claim changes.
+Independent review pending. proves_collatz=false.
+
 ## 2027-01-01 — Paired rises and returns
 
 [M747–773](research/notes/paired-swings-20270101/README.md) record the M693–723 review,
