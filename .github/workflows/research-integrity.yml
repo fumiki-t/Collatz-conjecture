@@ -178,6 +178,15 @@ jobs:
           tests/test_wide735.py
           tests/test_switch737.py
           tests/test_rank741.py
+          tests/test_strips747.py
+          tests/test_pairs751.py
+          tests/test_peaks755.py
+          tests/test_returns756.py
+          tests/test_affine760.py
+          tests/test_profile765.py
+          tests/test_rotation770.py
+      - name: Verify paired swing notes
+        run: sha256sum --check research/notes/paired-swings-20270101/SHA256SUMS
       - name: Verify height variation notes
         run: sha256sum --check research/notes/height-variation-20270101/SHA256SUMS
       - name: Verify record clock notes

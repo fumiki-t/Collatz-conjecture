@@ -1383,6 +1383,35 @@ The linked statements, assumptions and dependencies in each section apply.
 
 Neither H72 nor H133 is closed. proves_collatz=false.
 
+2027-01-01 [M747–773](../research/notes/paired-swings-20270101/README.md), first introduced
+after 8f13814. Independent review pending. No prior status changes.
+The [review note](../research/notes/paired-swings-20270101/AUDIT_JA.md) records the
+M693–723 report and the shorter CONDITIONAL M722 upper bound via M721.
+
+* [M747–750](../research/notes/paired-swings-20270101/STRIPS_JA.md) OPEN. Fixed extra narrow
+  intervals. Uses the stated logarithm and Mahler measure bounds.
+* [M751–754](../research/notes/paired-swings-20270101/PAIRS_JA.md) CONDITIONAL on M747–750.
+  Localized rise and rapid fall below the original start. No short
+  bound on the time separating the two motions.
+* [M755–756](../research/notes/paired-swings-20270101/PEAK_CRT_JA.md) OPEN except for the
+  duration upper bound CONDITIONAL on M722. Counts over many starts.
+* [M757–759](../research/notes/paired-swings-20270101/PEAKS_JA.md) OPEN for M757 and the
+  first bound of M758. Its little-o variant is CONDITIONAL on M6.
+  The second bound and M759 are CONDITIONAL on M747–750.
+* [M760–764](../research/notes/paired-swings-20270101/AFFINE_JA.md) CONDITIONAL on M4–6.
+  Small signed jumps and affine constants can share coefficients.
+  M764 assumes vanishing mean absolute slope.
+* [M765–769](../research/notes/paired-swings-20270101/PROFILE_JA.md) CONDITIONAL on M5.
+  The explicit improvements (3) and (5) also require L16198 §5.
+* [M770–772](../research/notes/paired-swings-20270101/ROTATION_JA.md) OPEN for the
+  frequency criterion and the bounded drawdown observation.
+  Long-window exclusion in M772 is CONDITIONAL on M725.
+* [M773](../research/notes/paired-swings-20270101/RESIDUES_JA.md) OPEN. Exact joint
+  support and frequencies at each fixed modulus under the mechanical
+  frequency condition. No estimate for growing moduli.
+
+H72 and H133 remain OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

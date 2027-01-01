@@ -1,5 +1,13 @@
 # Proof-oriented research roadmap
 
+[M747–773](../research/notes/paired-swings-20270101/README.md) leave two tests on one path.
+Can the zero-density exceptional words in M771 prevent a mechanical
+window at every fixed fraction of the bit length, as M772 requires?
+Use the joint congruences in M773 and seek a lower bound from M764 without assuming
+uniformity in the word length. On fast paths, charge the time between
+a short climb and a later fall, including the climbs with no return.
+Audit the separation of centers in M747 before using M754.
+
 [M724–746](../research/notes/height-variation-20270101/README.md) leave a matching question.
 On one distinct path, pair the short rises of M746 with their
 next returns below the starting height. Test whether the

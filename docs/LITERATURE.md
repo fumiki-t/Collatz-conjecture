@@ -5,6 +5,18 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[M747–773 comparison](../research/notes/paired-swings-20270101/README.md), 2027-01-01.
+[The proof of L14152](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/g2_divergence/L14152_segment_length_from_disjoint_rising_blocks/_proof.md)
+is the source of the polynomial and resultant method. M747 handles several
+centers and M749 uses M742's lattice argument for bounded integer prefixes.
+[Bondareva, Luchin and Salikhov, Theorem 1, p.18](https://www.mathnet.ru/eng/cheb619)
+gives the exponent 4.116201 for the linear form, with constant term set
+to zero here. [Lagarias, Lemma 2.2](https://arxiv.org/pdf/math/0512006#page=10)
+gives an alternative exponent 13.3. [Voutier](https://arxiv.org/pdf/1211.3110#page=3)
+supplies the Mahler measure lower bound. M765 overlaps L14201. Further
+links and dependencies on L14346, L15818–19 and L16198 are distinguished
+in the notes. Priority of the extensions has not been established.
+
 [M724–746 comparison](../research/notes/height-variation-20270101/README.md), 2027-01-01.
 The local estimate (2) of [L14152](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/g2_divergence/L14152_segment_length_from_disjoint_rising_blocks/_proof.md)
 is an explicit conditional input to M746. Its total count already

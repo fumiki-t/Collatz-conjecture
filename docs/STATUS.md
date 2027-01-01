@@ -9,6 +9,14 @@
 
 **Last updated:** 2027-01-01
 
+[M747–773](../research/notes/paired-swings-20270101/README.md) distinguish a fall
+below half a peak from a fall below the start of an earlier rise.
+M754 pairs short rises and falls under a local occupation condition.
+M770–771 characterize sparse returns on zero mean absolute drift
+horizons by all fixed word frequencies. The gap to growing word
+lengths remains. Independent review pending. H72 and H133 stay OPEN.
+proves_collatz=false.
+
 [M724–746](../research/notes/height-variation-20270101/README.md) study individual odd paths
 and counts of possible endpoints across paths. M725 allows
 arbitrarily many overlapping intervals with a minimum relative

@@ -1,5 +1,17 @@
 # Failed and deprioritized approaches
 
+## Crossing half the peak does not imply a return below the start
+
+The odd path 1095, 1643, 2465, 1849, 1387, 2081, 1561, 1171
+has 2465 greater than twice either endpoint. Both low endpoints
+are required to witness a rise and a fall of this size in this
+window, yet 1171 exceeds 1095. [M754](../research/notes/paired-swings-20270101/PAIRS_JA.md)
+uses a record of completed rises. [M756](../research/notes/paired-swings-20270101/PEAK_CRT_JA.md)
+also gives phase-dependent failures across large centers.
+Separately, a signed jump expansion with uncontrolled cancellation
+between different powers of two fails by the second example in
+[M761](../research/notes/paired-swings-20270101/AFFINE_JA.md).
+
 ## Counting arbitrarily short selected pieces without a cost
 
 [M725](../research/notes/height-variation-20270101/BUDGET_JA.md) controls the total length of

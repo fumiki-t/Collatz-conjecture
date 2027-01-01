@@ -1,5 +1,14 @@
 # Collatz conjecture research history
 
+## 2027-01-01 — Paired rises and returns
+
+[M747–773](research/notes/paired-swings-20270101/README.md) record the M693–723 review,
+extend the narrow interval analysis, and study a fall below the start
+of a short rise. The fixed-word criterion in M770–771 is independent
+of that extension. Includes exact peak congruences, small signed
+jumps and periodic switch bounds. General arguments await review.
+No prior status changes. H72 and H133 OPEN. proves_collatz=false.
+
 ## 2027-01-01 — Overlapping orbit windows and short climbs
 
 [M724–746](research/notes/height-variation-20270101/README.md) give proofs for review on
