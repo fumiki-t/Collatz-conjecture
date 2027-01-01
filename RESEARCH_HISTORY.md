@@ -1,5 +1,11 @@
 # Collatz conjecture research history
 
+## 2027-01-01 — Finite errors in the residue law
+
+[M775](research/notes/paired-swings-20270101/FINITE_MODULI_JA.md) records the prior
+interval exchange setting and a finite estimate in terms of the
+parity discrepancy. Independent review pending. proves_collatz=false.
+
 ## 2027-01-01 — Frequencies for arbitrary fixed moduli
 
 [M774](research/notes/paired-swings-20270101/ALL_MODULI_JA.md) follows the joint

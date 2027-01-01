@@ -1418,6 +1418,12 @@ has uniform frequencies even within a specified finite word and
 time class. Combining this with M773 gives the law for every fixed
 modulus. Review pending. H72 and H133 remain OPEN. proves_collatz=false.
 
+2027-01-01 [M775](../research/notes/paired-swings-20270101/FINITE_MODULI_JA.md) OPEN.
+Finite total variation bound (17) with measured parity word error.
+The qualitative uniqueness input has a prior general route via
+Ferenczi and Hubert. No rate on the word error is assumed true for
+a specific orbit. Review pending. H72 and H133 OPEN. proves_collatz=false.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

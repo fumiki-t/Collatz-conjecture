@@ -184,3 +184,61 @@ def test_record_grid_lengths():
             assert sign(2*q*(u-x)-1, 2*q*(y-v)) >= 0
             assert sign(q*(u-x)-3, q*(y-v)) <= 0
     assert len(records) >= 5
+
+
+def test_two_partitions_keep_half_in_every_cell():
+    # Compare circular lengths u by comparing 3**u exactly.  A boundary
+    # at {-j*p} is represented by the rational value 3**ceil(j*p)/2**j.
+    from bisect import bisect_right
+    for a, q in [(3, 485), (8, 1054)]:
+        x, c, points = 1, 1, {}
+        for j in range(q):
+            while c < x:
+                c *= 3
+            points[j] = Fraction(c, x)
+            x *= 2
+        endpoints = sorted((v, j) for j, v in points.items())
+        endpoints.append((Fraction(3), 0))
+        left = sorted(points[j] for j in range(a))
+        right = sorted(points[q-1-j] for j in range(a))
+        for grid in (left, right):
+            kept = [Fraction(1) for _ in range(a)]
+            lengths = kept.copy()
+            for (v, _), (w, j) in zip(endpoints, endpoints[1:]):
+                label = bisect_right(grid, v)-1
+                lengths[label] *= w/v
+                if a <= j <= q-1-a:
+                    kept[label] *= w/v
+            assert all(x*x >= y > 1 for x, y in zip(kept, lengths))
+
+
+def test_finite_past_future_total_variation_error():
+    # At both ends of a block, compare the measured law with a direct
+    # transport. The inequality is finite and also holds on nonmechanical words.
+    from collections import Counter
+    def distance(a, b):
+        return sum(abs(a[k]-b[k]) for k in a.keys() | b.keys()) / 2
+    words = sorted(mechanical(6))
+    for mod in (5, 9, 35):
+        for size in (13, 51):
+            exact = []
+            for i in range(size):
+                # A consistent actual orbit; make some artificial phase labels.
+                if i == 0:
+                    z = 27
+                path, bits = [z], []
+                for _ in range(6):
+                    bits.append(path[-1] % 2)
+                    path.append((3*path[-1]+1)//2 if bits[-1] else path[-1]//2)
+                w = tuple(bits) if i % 5 else words[i % len(words)]
+                exact.append((z % mod, path[-1] % mod, w, tuple(bits)))
+                z = path[1]
+            rho = Fraction(sum(w != b for _, _, w, b in exact), size)
+            for n in range(7):
+                a, b = Counter(), Counter()
+                for start, end, w, _ in exact:
+                    for bit in w[:n]:
+                        start = ((1+2*bit)*start+bit)*pow(2, -1, mod) % mod
+                    a[w[:n], start] += Fraction(1, size)
+                    b[w[6-n:], end] += Fraction(1, size)
+                assert distance(a, b) <= 2*rho+Fraction(6-n, size)

@@ -1,5 +1,10 @@
 # Proof-oriented research roadmap
 
+[M775](../research/notes/paired-swings-20270101/FINITE_MODULI_JA.md) handles finite
+word discrepancy. The next input is a bound for exceptional windows
+on one orbit. Compare their actual spacing with M772 before
+increasing the modulus.
+
 [M774](../research/notes/paired-swings-20270101/ALL_MODULI_JA.md) uses a bounded sum of
 squared differences of conditional distributions. Quantify the loss
 when the modulus grows or when a small proportion of words are

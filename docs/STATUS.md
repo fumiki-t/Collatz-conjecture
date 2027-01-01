@@ -9,6 +9,10 @@
 
 **Last updated:** 2027-01-01
 
+[M775](../research/notes/paired-swings-20270101/FINITE_MODULI_JA.md) bounds finite
+residue errors with the parity word discrepancy as input. A
+qualitative fixed-modulus law alone cannot reach the height scale.
+
 [M774](../research/notes/paired-swings-20270101/ALL_MODULI_JA.md) extends the mechanical
 frequency criterion to arbitrary fixed moduli. The empirical
 distribution hypothesis is essential. Review pending.

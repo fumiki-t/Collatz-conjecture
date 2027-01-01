@@ -5,6 +5,13 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[M775 comparison](../research/notes/paired-swings-20270101/FINITE_MODULI_JA.md).
+[Ferenczi and Hubert, Definition 11, Proposition 4 and Remark 5](https://arxiv.org/pdf/1702.05989#page=6)
+give a general route to qualitative uniqueness in M774. On residue
+and time classes the permutations act transitively by the two-step
+exchange. The finite estimate in M775 uses an elementary argument
+on two partitions. Priority of the quantitative estimate is open.
+
 [M774](../research/notes/paired-swings-20270101/ALL_MODULI_JA.md) uses two permutation
 maps over an irrational rotation. For related finite group extensions
 see [Density of group languages in shift spaces, section 9](https://www.cambridge.org/core/journals/ergodic-theory-and-dynamical-systems/article/density-of-group-languages-in-shift-spaces/6DCB163AD7D46951DC88394B27BEA71B).

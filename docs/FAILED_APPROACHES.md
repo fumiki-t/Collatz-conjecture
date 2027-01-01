@@ -1,5 +1,13 @@
 # Failed and deprioritized approaches
 
+## Dropping all errors at boundaries of two partitions
+
+Small total boundary length does not suffice for a multiplicative
+energy bound. Energy might concentrate in the affected cells.
+[M775](../research/notes/paired-swings-20270101/FINITE_MODULI_JA.md) retains at least
+half the length of every coarse cell on both sides. Even this leaves
+the measured word error in (17).
+
 ## A finite congruence law does not locate a particular integer
 
 Even exact limiting frequencies for every fixed modulus in
