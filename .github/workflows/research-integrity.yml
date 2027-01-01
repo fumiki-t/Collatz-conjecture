@@ -185,6 +185,13 @@ jobs:
           tests/test_affine760.py
           tests/test_profile765.py
           tests/test_rotation770.py
+          tests/test_stack776.py
+          tests/test_pieces785.py
+          tests/test_fast790.py
+          tests/test_valleys795.py
+          tests/test_order800.py
+      - name: Verify one sided trajectory notes
+        run: sha256sum --check research/notes/one-sided-20270102/SHA256SUMS
       - name: Verify paired swing notes
         run: sha256sum --check research/notes/paired-swings-20270101/SHA256SUMS
       - name: Verify height variation notes

@@ -1,5 +1,12 @@
 # Proof-oriented research roadmap
 
+[M776–803](../research/notes/one-sided-20270102/README.md) allow the number of
+returns in a chain to grow while retaining a fixed total loss.
+Study the connecting climbs between disjoint chains. Can the same
+integer satisfy the incoming congruences of M780 and the outgoing
+constraints of M790 at each recovery? A recovery of constant factor
+alone falls short of the log-height growth required by M790.
+
 [M775](../research/notes/paired-swings-20270101/FINITE_MODULI_JA.md) handles finite
 word discrepancy. The next input is a bound for exceptional windows
 on one orbit. Compare their actual spacing with M772 before

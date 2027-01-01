@@ -1424,6 +1424,35 @@ The qualitative uniqueness input has a prior general route via
 Ferenczi and Hubert. No rate on the word error is assumed true for
 a specific orbit. Review pending. H72 and H133 OPEN. proves_collatz=false.
 
+2027-01-02 [M776–803](../research/notes/one-sided-20270102/README.md), independent review pending.
+H72 and H133 remain OPEN. No previous status changes. proves_collatz=false.
+
+* [M776–781](../research/notes/one-sided-20270102/STACK_JA.md) OPEN.
+  Within fixed log width greater than one, the logarithm of the number
+  of valuation words with at most d disjoint returns has order
+  min(n/q+(d+1)q) over convergent denominators of log2(3).
+  M781 at the smaller start threshold is CONDITIONAL on M747 (A).
+* [M782–784](../research/notes/one-sided-20270102/VISITS_JA.md) OPEN.
+  Distinct visits to any translated interval require disjoint returns
+  or large truncated variation. The bound depends on both quantities.
+* [M785–789](../research/notes/one-sided-20270102/PIECES_JA.md).
+  M785–787 OPEN for splitting into mechanical words and total word
+  discrepancy. M788 for general moduli and M789 CONDITIONAL on the
+  stated M775, M747 (A) or M772 inputs. Keep the slope hypothesis.
+* [M790–794](../research/notes/one-sided-20270102/FAST_JA.md) OPEN.
+  M738 applied to integers recovered from cuts of a signed affine
+  expansion. The bound requires control of its transverse width.
+* [M795–799](../research/notes/one-sided-20270102/VALLEYS_JA.md).
+  M795 and the finite path estimates M798–799 OPEN, using M658
+  for the latter. M796–797 and the cyclic application of M799 are
+  CONDITIONAL on M667 and its analytic inputs. The return factor
+  for these fixed-length chains can depend on the required length.
+* [M800–803](../research/notes/one-sided-20270102/ORDER_JA.md).
+  M800–802 OPEN. Dense selections of odd sites admit prescribed
+  changes in height. M803 requires the stated supply of short rises.
+  Its cycle version and numerical rate are CONDITIONAL on M667
+  and M747 (A), respectively. Growing chains allow shrinking gaps.
+
 To change a row:
 
 1. open a `claim-audit` issue naming the ID;

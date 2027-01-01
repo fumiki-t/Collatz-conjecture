@@ -1,5 +1,13 @@
 # Collatz conjecture research history
 
+## 2027-01-02 — Counting returns and ordering the starts of climbs
+
+[M776–803](research/notes/one-sided-20270102/README.md) give matching orders
+for word counts on a log scale and for the worst number of mechanical
+pieces. Further notes cover visits, signed affine expansions and
+growing chains of lower valleys. M693–723 was the scope of the
+resubmitted audit. No earlier claim changes. proves_collatz=false.
+
 ## 2027-01-01 — Finite errors in the residue law
 
 [M775](research/notes/paired-swings-20270101/FINITE_MODULI_JA.md) records the prior

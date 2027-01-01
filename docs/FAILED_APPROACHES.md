@@ -1,5 +1,16 @@
 # Failed and deprioritized approaches
 
+## Inferring a mechanical itinerary from absence of returns
+
+[M778–781](../research/notes/one-sided-20270102/STACK_JA.md) construct ordinary
+odd inputs with no disjoint return at all in a finite window, yet
+the logarithm of the number of possible words has order sqrt(n)
+at squares of convergent denominators. The span can be any fixed
+number above one. A falling strip may allow large falls but no
+large rise. An advancing strip reverses this asymmetry.
+[M803](../research/notes/one-sided-20270102/ORDER_JA.md) also leaves the gaps
+between descending chains uncontrolled.
+
 ## Dropping all errors at boundaries of two partitions
 
 Small total boundary length does not suffice for a multiplicative

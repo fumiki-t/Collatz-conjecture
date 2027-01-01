@@ -7,7 +7,13 @@
 > Older artifact status snapshots are historical, not current claim authority.
 
 
-**Last updated:** 2027-01-01
+**Last updated:** 2027-01-02
+
+[M776–803](../research/notes/one-sided-20270102/README.md) count finite words with
+few disjoint returns and bound the number of mechanical pieces.
+Short climbs can be ordered into growing chains of descending starts
+given sufficient low visits. The climbs between chains may still
+offset every loss. Independent review pending. proves_collatz=false.
 
 [M775](../research/notes/paired-swings-20270101/FINITE_MODULI_JA.md) bounds finite
 residue errors with the parity word discrepancy as input. A

@@ -5,6 +5,18 @@ records, author-hosted copies, or arXiv. An `EXTERNAL_THEOREM` label means the
 result is external to this repository; it does not mean its proof has been
 independently reproduced here.
 
+[M776–803 comparison](../research/notes/one-sided-20270102/README.md), 2027-01-02.
+[Fagnot and Vuillon (2002)](https://doi.org/10.1016/S0166-218X(01)00247-5)
+study individual factor counts in Sturmian words. M787 sums absolute
+errors over all cells. [Liechty and Petersen, Theorem 3](https://arxiv.org/pdf/2107.11515#page=5)
+present the Boyd and Steele bounds for monotone subsequences of a
+rotation, relevant to M802. M800–801 include selected sites, height
+corrections, gaps and prescribed signs. Compare the AI research drafts
+[rStation 84](https://rstation.ai/problems/collatz/papers/84) on matching a mechanical itinerary and
+[rStation 259](https://rstation.ai/problems/collatz/papers/259/v1) on cycle discrepancy.
+M791 follows M738 and L15467. M798 uses the short rises from M658.
+No priority claim.
+
 [M775 comparison](../research/notes/paired-swings-20270101/FINITE_MODULI_JA.md).
 [Ferenczi and Hubert, Definition 11, Proposition 4 and Remark 5](https://arxiv.org/pdf/1702.05989#page=6)
 give a general route to qualitative uniqueness in M774. On residue
